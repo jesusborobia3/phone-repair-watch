@@ -15,3 +15,7 @@ td.miss{color:#b91c1c}
 .note{color:#555;font-size:13px}
 footer{max-width:1100px;margin:2rem auto;padding:0 1.2rem;color:#555;font-size:13px}
 @media (max-width:700px){table{display:block;overflow-x:auto}}
+.st{font-size:.8em;padding:0 .3em;border-radius:3px;white-space:nowrap}
+.st-ok{background:#e3f4e3}.st-not_found,.st-http_error,.st-unreachable{background:#f8dcdc}
+.st-blocked,.st-unchecked{background:#eee}
+.st-unconfirmed{background:#fdf0d5}

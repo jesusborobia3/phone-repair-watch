@@ -8,7 +8,7 @@ It only describes what manufacturers declared. It does not claim that any compan
 
 ## Status
 
-Work in progress. Done: download, normalisation and link classification (piece 1); per-brand totals and the static site (piece 2). Next: checking whether the URLs actually open.
+Work in progress. Done: download, normalisation and link classification (piece 1); per-brand totals and the static site (piece 2); link checker and brand aliases (piece 3). Next: weekly history.
 
 First snapshot (2026-11-27): 2,554 sheets, 1,128 of them smartphones. For the spare-part prices field, 508 phones give a URL, 513 give a placeholder such as `/` or `-`, 95 say "See Manual" and 5 point to a marketplace.
 
@@ -16,6 +16,7 @@ First snapshot (2026-11-27): 2,554 sheets, 1,128 of them smartphones. For the sp
 
 ```
 python3 -m prw.fetch            # writes data/snapshot.json
+python3 -m prw.checklinks       # checks every distinct URL, cache in data/linkcheck.json
 python3 -m prw.build            # writes the static site to site/
 python3 -m unittest             # tests, standard library only
 ```
@@ -25,6 +26,16 @@ No dependencies beyond Python 3.10+.
 ## Site
 
 `site/index.html` (smartphones) and `site/tablets.html` rank brands by the share of models with a URL in all three fields, then by average repairability index. Brands with fewer than 3 models are listed apart. Each brand has a page with its models, linked to the official EPREL sheet. `site/data/brands.json` has the same numbers. Plain HTML, readable without JavaScript; `sort.js` only adds column sorting.
+
+## Link check
+
+`prw/checklinks.py` requests each distinct URL once (HEAD, then GET), two seconds apart per site, and caches the result for a week. States: `ok` (2xx), `not_found` (404/410), `blocked` (401/403/429 or a redirect loop: the site refuses robots, so it is not verifiable), `http_error` and `unreachable` (DNS, TLS, timeout). A failure is only counted as broken after two checks at least 20 hours apart.
+
+First run (2026-11-27): 287 distinct URLs; 228 open, 27 return 404, 21 are not verifiable, 10 do not respond and 1 is a redirect loop.
+
+## Brand names
+
+EPREL brand names are free text, so one maker shows up as "DOOGEE" and "Shenzhen DOOGEE Hengtong Technology CO.,LTD". `prw/brands.py` merges names ignoring case, punctuation and legal suffixes, plus a short reviewed alias table. Sub-brands with their own name (POCO, REDMI) stay separate. 346 raw keys become 334.
 
 ## Data and privacy
 

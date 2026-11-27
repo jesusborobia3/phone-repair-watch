@@ -11,12 +11,18 @@ import shutil
 import sys
 from html import escape
 
-from .aggregate import LINK_KEYS, MIN_MODELS_RANKED, aggregate, totals
+from .aggregate import LINK_KEYS, MIN_MODELS_RANKED, aggregate, link_state, totals
+from .normalize import refresh
 
 EPREL_SHEET = "https://eprel.ec.europa.eu/screen/product/smartphonestablets20231669/{}"
 KIND_LABEL = {
     "url": "URL", "marketplace": "Marketplace", "manual": "“See manual”",
     "placeholder": "Placeholder (/, -, N/A)", "empty": "Empty", "other": "Other text",
+}
+STATE_LABEL = {
+    "ok": "opens", "not_found": "404", "blocked": "not verifiable", "http_error": "HTTP error",
+    "unreachable": "no response", "unchecked": "not checked yet",
+    "unconfirmed": "failed once, recheck pending",
 }
 LINK_LABEL = {"prices": "Spare-part prices", "repair": "Repair instructions", "parts": "Parts availability"}
 PAGES = (("SMARTPHONE", "index.html", "Smartphones"), ("TABLET", "tablets.html", "Tablets"))
@@ -51,23 +57,31 @@ def page(title, body, root=""):
 """
 
 
-def brand_table(brands, root=""):
+def brand_table(brands, root="", checked=False):
     head = ("<tr><th>Brand</th><th data-type=num>Models</th><th data-type=num>Avg. index</th>"
             + "".join(f"<th data-type=num>{e(LINK_LABEL[k])}: URL</th>" for k in LINK_KEYS)
-            + "<th data-type=num>All three</th><th data-type=num>None</th></tr>")
+            + "<th data-type=num>All three</th><th data-type=num>None</th>"
+            + ("<th data-type=num>All three open</th><th data-type=num>Broken link</th>" if checked else "")
+            + "</tr>")
     rows = []
     for b in brands:
         cells = [f'<td><a href="{root}brand/{e(b["brand_key"])}.html">{e(b["brand"])}</a></td>',
                  f'<td>{b["models"]}</td>', f'<td>{_fmt(b["avg_index"])}</td>']
         cells += [f'<td>{b["link_url_pct"][k]}%</td>' for k in LINK_KEYS]
         cells += [f'<td>{b["all_three_pct"]}%</td>', f'<td>{b["none_pct"]}%</td>']
+        if checked:
+            cells += [f'<td>{b["all_three_ok_pct"]}%</td>', f'<td>{b["broken_pct"]}%</td>']
         rows.append("<tr>" + "".join(cells) + "</tr>")
     return f'<table class="sortable"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table>'
 
 
-def ranking_page(records, device_type, label, fetched_at):
-    brands = aggregate(records, device_type)
-    t = totals(records, device_type)
+def ranking_page(records, device_type, label, fetched_at, checks=None, checked_at=None):
+    brands = aggregate(records, device_type, checks)
+    t = totals(records, device_type, checks)
+    ck = bool(checks)
+    check_line = (f'<p class="stats"><b>{t["all_three_ok_pct"]}%</b> have all three URLs opening · '
+                  f'<b>{t["broken_pct"]}%</b> have at least one broken link (404, other error or no response) · '
+                  f'links checked {e((checked_at or "")[:10])}</p>') if ck else ""
     ranked = [b for b in brands if b["ranked"]]
     small = [b for b in brands if not b["ranked"]]
     body = f"""<h1>{e(label)}: what brands declare in EPREL</h1>
@@ -75,15 +89,17 @@ def ranking_page(records, device_type, label, fetched_at):
 spare-part prices, repair instructions and spare-part availability. This table shows, by brand, how many sheets give an actual URL in each field.</p>
 <p class="stats"><b>{t["models"]}</b> models from <b>{t["brands"]}</b> brands ·
 <b>{t["all_three_pct"]}%</b> give a URL in all three fields · <b>{t["none_pct"]}%</b> give none · snapshot {e(fetched_at[:10])}</p>
+{check_line}
 <h2>Brands with {MIN_MODELS_RANKED} or more models</h2>
-{brand_table(ranked)}
+{brand_table(ranked, checked=ck)}
 <h2>Brands with fewer than {MIN_MODELS_RANKED} models</h2>
-{brand_table(small)}
-<p class="note">A URL here means the field contains something that looks like a web address. Whether it opens is a separate check.</p>"""
+{brand_table(small, checked=ck)}
+<p class="note">“URL” means the field contains something that looks like a web address. “Open” means it answered with HTTP 2xx when checked.
+Servers that refuse automated requests (401, 403, 429, login redirects) count as “not verifiable”, not as broken. See <a href="about.html">Method</a>.</p>"""
     return page(label, body), brands
 
 
-def brand_page(key, recs):
+def brand_page(key, recs, checks=None):
     name = aggregate(recs)[0]["brand"]
     rows = []
     for r in sorted(recs, key=lambda r: (r["device_type"] or "", r["model"] or "")):
@@ -93,7 +109,9 @@ def brand_page(key, recs):
         for k in LINK_KEYS:
             ln = r["links"][k]
             if ln["url"]:
-                cells.append(f'<td><a href="{e(ln["url"])}" rel="nofollow noopener">{e(KIND_LABEL[ln["kind"]])}</a></td>')
+                st = link_state(r, k, checks) if checks else None
+                tag = f' <span class="st st-{e(st)}">{e(STATE_LABEL[st])}</span>' if st else ""
+                cells.append(f'<td><a href="{e(ln["url"])}" rel="nofollow noopener">{e(KIND_LABEL[ln["kind"]])}</a>{tag}</td>')
             else:
                 cells.append(f'<td class="miss">{e(KIND_LABEL[ln["kind"]])}</td>')
         cells.append(f'<td>{"yes" if r.get("battery_user_replaceable") else "no"}</td>')
@@ -112,32 +130,49 @@ ABOUT = """<h1>Method</h1>
 <code>webLinkPretaxPrices</code>, <code>webLinkRepairInstructions</code> and <code>webLinkInfoSparePartsAvailability</code>.</p>
 <p>Each value is classified as: URL, marketplace (a link to Amazon, AliExpress, Temu…), “see manual”, placeholder
 (<code>/</code>, <code>-</code>, <code>N/A</code>), empty, or other text. “All three” counts models with a URL or marketplace link in the three fields.</p>
+<p>Each distinct URL is then requested once a week (HEAD, then GET if needed, following redirects, two seconds apart per site).
+It counts as “opens” with HTTP 2xx, “404” with 404 or 410, “not verifiable” with 401, 403, 429 or a redirect loop (many shops block robots),
+“HTTP error” with any other error code and “no response” on DNS, TLS or timeout errors. A failure only counts once it repeats on two checks at least 20 hours apart; until then it shows as “failed once”.
+“Broken link” counts models with at least one confirmed 404, HTTP error or no response.
+A URL that opens may still not show the information the rule asks for; this check does not read the page.</p>
+<p>Brand names are typed by hand in EPREL, so the same maker can appear as “DOOGEE” and “Shenzhen DOOGEE Hengtong Technology Co., Ltd”.
+Names are merged ignoring case, punctuation and legal suffixes, plus a short reviewed alias list in <code>prw/brands.py</code>.</p>
 <p>The ranking orders brands by “All three”, then by average repairability index. Brands with fewer than three models are listed separately.</p>
 <p>EPREL sheets include the contact details of the person who registered them. This project drops them before saving anything.</p>
 <p>This site describes what manufacturers declared. It does not check compliance and does not say that any company breaks the law.
 Source code and data: see the repository.</p>"""
 
 
-def build(snapshot_path, out_dir):
+def load_checks(path):
+    if not path or not os.path.exists(path):
+        return None, None
+    from .checklinks import load_cache
+    c = load_cache(path)
+    return c.get("checked") or None, c.get("updated_at")
+
+
+def build(snapshot_path, out_dir, checks_path=None):
     with open(snapshot_path, encoding="utf-8") as f:
         snap = json.load(f)
-    records = snap["records"]
+    records = refresh(snap["records"])
+    checks, checked_at = load_checks(checks_path)
     if os.path.isdir(out_dir):
         shutil.rmtree(out_dir)
     os.makedirs(os.path.join(out_dir, "brand"))
     os.makedirs(os.path.join(out_dir, "data"))
-    data = {"fetched_at": snap["fetched_at"], "source": snap["source"], "device_types": {}}
+    data = {"fetched_at": snap["fetched_at"], "links_checked_at": checked_at,
+            "source": snap["source"], "device_types": {}}
     for dtype, fname, label in PAGES:
-        html, brands = ranking_page(records, dtype, label, snap["fetched_at"])
+        html, brands = ranking_page(records, dtype, label, snap["fetched_at"], checks, checked_at)
         with open(os.path.join(out_dir, fname), "w", encoding="utf-8") as f:
             f.write(html)
-        data["device_types"][dtype] = {"totals": totals(records, dtype), "brands": brands}
+        data["device_types"][dtype] = {"totals": totals(records, dtype, checks), "brands": brands}
     by_brand = {}
     for r in records:
         by_brand.setdefault(r["brand_key"], []).append(r)
     for key, recs in by_brand.items():
         with open(os.path.join(out_dir, "brand", f"{key}.html"), "w", encoding="utf-8") as f:
-            f.write(brand_page(key, recs))
+            f.write(brand_page(key, recs, checks))
     with open(os.path.join(out_dir, "about.html"), "w", encoding="utf-8") as f:
         f.write(page("Method", ABOUT))
     with open(os.path.join(out_dir, "data", "brands.json"), "w", encoding="utf-8") as f:
@@ -150,5 +185,6 @@ def build(snapshot_path, out_dir):
 if __name__ == "__main__":
     snap = sys.argv[1] if len(sys.argv) > 1 else "data/snapshot.json"
     out = sys.argv[2] if len(sys.argv) > 2 else "site"
-    n = build(snap, out)
+    chk = sys.argv[3] if len(sys.argv) > 3 else "data/linkcheck.json"
+    n = build(snap, out, chk)
     print(f"site/ built: {n} brand pages")

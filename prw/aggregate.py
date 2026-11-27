@@ -8,6 +8,12 @@ Métricas por marca (solo lo declarado en EPREL):
 - none_pct: % de modelos sin URL en ninguno de los tres;
 - battery_user_pct: % con batería sustituible por el usuario.
 
+Si se pasa checks (data/linkcheck.json → "checked"), además:
+- all_three_ok_pct: % de modelos cuyas tres URL respondieron 2xx;
+- broken_pct: % de modelos con al menos una URL que da 404/410, otro error HTTP
+  o no responde en dos comprobaciones seguidas (los 401/403/429 cuentan como
+  «no verificable» y un primer fallo como «unconfirmed»; ninguno de los dos es roto).
+
 El orden del ranking: all_three_pct (desc), avg_index (desc), models (desc).
 """
 from collections import Counter, defaultdict
@@ -19,6 +25,23 @@ MIN_MODELS_RANKED = 3  # las marcas con menos modelos salen aparte
 
 def has_url(rec, key):
     return rec["links"][key]["kind"] in URLISH
+
+
+BROKEN = ("not_found", "http_error", "unreachable")
+CONFIRM_STREAK = 2  # igual que checklinks.CONFIRM_STREAK
+
+
+def link_state(rec, key, checks):
+    """Estado de la URL de un campo: None si no hay URL; «unchecked» si no está en caché."""
+    url = rec["links"][key].get("url")
+    if not url or rec["links"][key]["kind"] not in URLISH:
+        return None
+    if not checks or url not in checks:
+        return "unchecked"
+    c = checks[url]
+    if c["state"] in BROKEN and c.get("fail_streak", 1) < CONFIRM_STREAK:
+        return "unconfirmed"
+    return c["state"]
 
 
 def _pct(n, total):
@@ -34,7 +57,7 @@ def _display_name(names):
     return sorted(n for n, k in c.items() if k == top)[0]
 
 
-def aggregate(records, device_type=None):
+def aggregate(records, device_type=None, checks=None):
     groups = defaultdict(list)
     for r in records:
         if device_type and r.get("device_type") != device_type:
@@ -58,17 +81,27 @@ def aggregate(records, device_type=None):
             "battery_user_pct": _pct(sum(bool(r.get("battery_user_replaceable")) for r in recs), n),
             "ranked": n >= MIN_MODELS_RANKED,
         })
+        if checks:
+            st = [[link_state(r, k, checks) for k in LINK_KEYS] for r in recs]
+            brands[-1]["all_three_ok_pct"] = _pct(sum(all(x == "ok" for x in s3) for s3 in st), n)
+            brands[-1]["broken_pct"] = _pct(sum(any(x in BROKEN for x in s3) for s3 in st), n)
     brands.sort(key=lambda b: (-b["all_three_pct"], -(b["avg_index"] or 0), -b["models"], b["brand_key"]))
     return brands
 
 
-def totals(records, device_type=None):
+def totals(records, device_type=None, checks=None):
     recs = [r for r in records if not device_type or r.get("device_type") == device_type]
     n = len(recs)
-    return {
+    out = {
         "models": n,
         "brands": len({r["brand_key"] for r in recs}),
         "all_three_pct": _pct(sum(all(has_url(r, k) for k in LINK_KEYS) for r in recs), n),
         "none_pct": _pct(sum(not any(has_url(r, k) for k in LINK_KEYS) for r in recs), n),
         "link_kinds": {k: dict(Counter(r["links"][k]["kind"] for r in recs)) for k in LINK_KEYS},
     }
+    if checks:
+        st = [[link_state(r, k, checks) for k in LINK_KEYS] for r in recs]
+        out["all_three_ok_pct"] = _pct(sum(all(x == "ok" for x in s3) for s3 in st), n)
+        out["broken_pct"] = _pct(sum(any(x in BROKEN for x in s3) for s3 in st), n)
+        out["url_states"] = dict(Counter(x for s3 in st for x in s3 if x))
+    return out

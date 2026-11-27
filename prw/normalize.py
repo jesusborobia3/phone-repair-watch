@@ -7,6 +7,8 @@ no se afirma ningún incumplimiento.
 """
 import re
 
+from .brands import brand_key
+
 LINK_FIELDS = {
     "prices": "webLinkPretaxPrices",
     "repair": "webLinkRepairInstructions",
@@ -32,6 +34,8 @@ KEEP = {
 }
 
 MARKETPLACES = ("temu.", "aliexpress.", "amazon.", "ebay.", "shein.", "alibaba.")
+# Dominios reservados para ejemplos (RFC 2606): son un relleno, no un enlace.
+PLACEHOLDER_HOSTS = {"example.com", "www.example.com", "example.org", "www.example.org", "example.net", "www.example.net"}
 URL_RE = re.compile(r"^(https?://)?([a-z0-9-]+\.)+[a-z]{2,}(/\S*)?$", re.I)
 
 
@@ -54,14 +58,15 @@ def classify_link(value):
     if URL_RE.match(v):
         url = v if low.startswith("http") else "https://" + v
         host = url.split("/")[2].lower()
+        if host.split(":")[0] in PLACEHOLDER_HOSTS:
+            return "placeholder", None
         if any(m in host for m in MARKETPLACES):
             return "marketplace", url
         return "url", url
     return "other", None
 
 
-def _brand_key(name):
-    return re.sub(r"[^a-z0-9]+", "", (name or "").lower()) or "unknown"
+_brand_key = brand_key
 
 
 def normalize(hits):
@@ -86,3 +91,18 @@ def normalize(hits):
         out.append(rec)
     out.sort(key=lambda r: (r["brand_key"], r["model"] or "", str(r["eprel_id"])))
     return out
+
+
+def refresh(records):
+    """Reaplica la clave de marca y la clasificación de URL a una instantánea ya
+    guardada, para que los cambios de alias o de reglas no exijan descargar otra vez."""
+    for r in records:
+        r["brand_key"] = brand_key(r.get("brand"))
+        for ln in r["links"].values():
+            if ln.get("url"):
+                kind, url = classify_link(ln["url"])
+                if kind in ("url", "marketplace"):
+                    ln["kind"], ln["url"] = kind, url
+                else:
+                    ln["kind"], ln["url"] = kind, None
+    return records

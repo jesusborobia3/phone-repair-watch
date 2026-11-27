@@ -17,8 +17,11 @@ class ClassifyLink(unittest.TestCase):
         self.assertEqual(classify_link("Please refer to the user manual")[0], "manual")
 
     def test_url(self):
-        self.assertEqual(classify_link("https://example.com/parts"), ("url", "https://example.com/parts"))
-        self.assertEqual(classify_link("www.example.com"), ("url", "https://www.example.com"))
+        self.assertEqual(classify_link("https://acme.eu/parts"), ("url", "https://acme.eu/parts"))
+        self.assertEqual(classify_link("www.acme.eu"), ("url", "https://www.acme.eu"))
+
+    def test_example_domain_is_placeholder(self):
+        self.assertEqual(classify_link("https://www.example.com/parts")[0], "placeholder")
 
     def test_marketplace(self):
         self.assertEqual(classify_link("https://www.aliexpress.com/store/1")[0], "marketplace")
