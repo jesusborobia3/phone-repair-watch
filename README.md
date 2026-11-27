@@ -8,7 +8,7 @@ It only describes what manufacturers declared. It does not claim that any compan
 
 ## Status
 
-Work in progress. Done: download, normalisation and link classification (piece 1); per-brand totals and the static site (piece 2); link checker and brand aliases (piece 3); weekly history and trend charts (piece 4). Next: weekly workflow and launch.
+Ready to publish. A GitHub Actions workflow (`.github/workflows/weekly.yml`) runs every Monday and Tuesday: tests, download, link check, weekly history, build, commit of `data/` and deploy of `site/` to GitHub Pages. The Tuesday run re-checks links that failed on Monday, so failures are confirmed within the same week. See `LAUNCH.md`.
 
 First snapshot (2026-11-27): 2,554 sheets, 1,128 of them smartphones. For the spare-part prices field, 508 phones give a URL, 513 give a placeholder such as `/` or `-`, 95 say "See Manual" and 5 point to a marketplace.
 
@@ -23,6 +23,10 @@ python3 -m unittest             # tests, standard library only
 ```
 
 No dependencies beyond Python 3.10+.
+
+## Contributing
+
+See `ISSUES.md` for starter tasks: tumble dryers, translations, CSV export, brand aliases.
 
 ## Site
 
@@ -45,6 +49,8 @@ EPREL brand names are free text, so one maker shows up as "DOOGEE" and "Shenzhen
 ## Data and privacy
 
 - Source: [EPREL](https://eprel.ec.europa.eu/). Regulation (EU) 2017/1369 requires the public part of the database to be machine readable and free for third-party use. Commission data is reusable with attribution (Decision 2011/833/EU).
+- EPREL's own disclaimer: the information for each model is provided by the suppliers, who are solely responsible for its accuracy. To report a wrong sheet, EPREL points to [the competent national authorities](https://ec.europa.eu/docsroom/documents/48955).
+- The listing is read from the public endpoint the EPREL website uses (about 30 requests a week). If the `EPREL_API_KEY` environment variable or repository secret is set, `prw/fetch.py` sends it instead (header `x-api-key`, not yet tested with a real key).
 - EPREL records include contact details of the person who registered the product. **This project drops them**: the snapshot keeps only the fields listed in `prw/normalize.py` (`KEEP`), and a test checks it.
 
 ## Licence

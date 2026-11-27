@@ -178,7 +178,15 @@ The charts and the “Week Δ” column (change in “All three”, in percentag
 <p>The ranking orders brands by “All three”, then by average repairability index. Brands with fewer than three models are listed separately.</p>
 <p>EPREL sheets include the contact details of the person who registered them. This project drops them before saving anything.</p>
 <p>This site describes what manufacturers declared. It does not check compliance and does not say that any company breaks the law.
-Source code and data: see the repository.</p>"""
+Source code and data: see the repository.</p>
+<h2 id="source">Source and reuse</h2>
+<p>Data: <a href="https://eprel.ec.europa.eu/">EPREL</a>, the European Product Registry for Energy Labelling, © European Union.
+EU-owned content is reused under <a href="https://commission.europa.eu/legal-notice_en">the Commission's reuse policy</a> (CC BY 4.0).
+Changes made here: only the fields listed above are kept, contact details are removed, brand names are merged and the figures are aggregated by brand.</p>
+<p>As EPREL's own public data disclaimer says, the information for each model “has been provided directly by the suppliers, who are solely responsible for its accuracy”,
+and national market surveillance authorities enforce compliance. If you think a sheet is wrong, EPREL asks you to report it to
+<a href="https://ec.europa.eu/docsroom/documents/48955">the competent national authority</a> (sector 23, “Eco-design and energy labelling”), with the facts and the link to the model.</p>
+<p>The listing is read from the same public endpoint the EPREL website uses, about 30 requests a week with a pause between them. EPREL also offers a Public API with a key; the script will switch to it if an <code>EPREL_API_KEY</code> is set.</p>"""
 
 
 def load_checks(path):

@@ -4,6 +4,7 @@ Guarda una instantánea normalizada en data/snapshot.json, SIN datos de contacto
 (nombres, teléfonos, correos ni direcciones): solo los campos que usa el ranking.
 """
 import json
+import os
 import sys
 import time
 import urllib.request
@@ -21,10 +22,22 @@ HEADERS = {
 }
 
 
+def headers():
+    """Cabeceras de la petición. Con EPREL_API_KEY en el entorno se usa la clave
+    de la API pública (cabecera x-api-key); sin ella, el Referer de la web."""
+    h = dict(HEADERS)
+    key = os.environ.get("EPREL_API_KEY", "").strip()
+    if key:
+        h.pop("Referer", None)
+        h["x-api-key"] = key
+    return h
+
+
 def fetch_all(pause=1.0, max_pages=100):
     hits, size = [], None
+    h = headers()
     for page in range(1, max_pages + 1):
-        req = urllib.request.Request(LIST_URL.format(page=page), headers=HEADERS)
+        req = urllib.request.Request(LIST_URL.format(page=page), headers=h)
         with urllib.request.urlopen(req, timeout=60) as r:
             data = json.load(r)
         size = data.get("size")
