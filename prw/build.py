@@ -12,6 +12,8 @@ import sys
 from html import escape
 
 from .aggregate import LINK_KEYS, MIN_MODELS_RANKED, aggregate, link_state, totals
+from .chart import line_chart
+from .history import delta, load_history, series
 from .normalize import refresh
 
 EPREL_SHEET = "https://eprel.ec.europa.eu/screen/product/smartphonestablets20231669/{}"
@@ -57,11 +59,18 @@ def page(title, body, root=""):
 """
 
 
-def brand_table(brands, root="", checked=False):
+def _fmt_delta(d):
+    if d is None:
+        return "–"
+    return f"+{d}" if d > 0 else str(d)
+
+
+def brand_table(brands, root="", checked=False, deltas=None):
     head = ("<tr><th>Brand</th><th data-type=num>Models</th><th data-type=num>Avg. index</th>"
             + "".join(f"<th data-type=num>{e(LINK_LABEL[k])}: URL</th>" for k in LINK_KEYS)
             + "<th data-type=num>All three</th><th data-type=num>None</th>"
             + ("<th data-type=num>All three open</th><th data-type=num>Broken link</th>" if checked else "")
+            + ("<th data-type=num title=\"Change in “All three” since the previous week, in points\">Week Δ</th>" if deltas is not None else "")
             + "</tr>")
     rows = []
     for b in brands:
@@ -71,12 +80,24 @@ def brand_table(brands, root="", checked=False):
         cells += [f'<td>{b["all_three_pct"]}%</td>', f'<td>{b["none_pct"]}%</td>']
         if checked:
             cells += [f'<td>{b["all_three_ok_pct"]}%</td>', f'<td>{b["broken_pct"]}%</td>']
+        if deltas is not None:
+            cells.append(f'<td>{_fmt_delta(deltas.get(b["brand_key"]))}</td>')
         rows.append("<tr>" + "".join(cells) + "</tr>")
     return f'<table class="sortable"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table>'
 
 
-def ranking_page(records, device_type, label, fetched_at, checks=None, checked_at=None):
+def ranking_page(records, device_type, label, fetched_at, checks=None, checked_at=None, history=None):
     brands = aggregate(records, device_type, checks)
+    history = history or []
+    weeks = {h["week"] for h in history}
+    deltas = None
+    if len(weeks) >= 2:
+        deltas = {b["brand_key"]: delta(history, device_type, "all_three_pct", b["brand_key"]) for b in brands}
+    trend = ""
+    if history:
+        lines = [("URL in all three fields", series(history, device_type, "all_three_pct")),
+                 ("All three URLs open", series(history, device_type, "all_three_ok_pct"))]
+        trend = line_chart(lines, f"{label}: weekly share of models")
     t = totals(records, device_type, checks)
     ck = bool(checks)
     check_line = (f'<p class="stats"><b>{t["all_three_ok_pct"]}%</b> have all three URLs opening · '
@@ -90,16 +111,30 @@ spare-part prices, repair instructions and spare-part availability. This table s
 <p class="stats"><b>{t["models"]}</b> models from <b>{t["brands"]}</b> brands ·
 <b>{t["all_three_pct"]}%</b> give a URL in all three fields · <b>{t["none_pct"]}%</b> give none · snapshot {e(fetched_at[:10])}</p>
 {check_line}
+{trend}
 <h2>Brands with {MIN_MODELS_RANKED} or more models</h2>
-{brand_table(ranked, checked=ck)}
+{brand_table(ranked, checked=ck, deltas=deltas)}
 <h2>Brands with fewer than {MIN_MODELS_RANKED} models</h2>
-{brand_table(small, checked=ck)}
+{brand_table(small, checked=ck, deltas=deltas)}
 <p class="note">“URL” means the field contains something that looks like a web address. “Open” means it answered with HTTP 2xx when checked.
 Servers that refuse automated requests (401, 403, 429, login redirects) count as “not verifiable”, not as broken. See <a href="about.html">Method</a>.</p>"""
     return page(label, body), brands
 
 
-def brand_page(key, recs, checks=None):
+def brand_trends(key, recs, history):
+    if not history:
+        return ""
+    out = []
+    for dtype, _, label in PAGES:
+        if not any(r.get("device_type") == dtype for r in recs):
+            continue
+        lines = [("URL in all three fields", series(history, dtype, "all_three_pct", key)),
+                 ("All three URLs open", series(history, dtype, "all_three_ok_pct", key))]
+        out.append(line_chart(lines, f"{label}: weekly share of this brand's models"))
+    return "".join(out)
+
+
+def brand_page(key, recs, checks=None, history=None):
     name = aggregate(recs)[0]["brand"]
     rows = []
     for r in sorted(recs, key=lambda r: (r["device_type"] or "", r["model"] or "")):
@@ -120,6 +155,7 @@ def brand_page(key, recs, checks=None):
             + "".join(f"<th>{e(LINK_LABEL[k])}</th>" for k in LINK_KEYS)
             + "<th>User-replaceable battery</th></tr>")
     body = (f"<h1>{e(name)}</h1><p>{len(recs)} models in EPREL. Model names link to the official EPREL sheet.</p>"
+            + brand_trends(key, recs, history) +
             f'<table class="sortable"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table>')
     return page(name, body, root="../")
 
@@ -137,6 +173,8 @@ It counts as “opens” with HTTP 2xx, “404” with 404 or 410, “not verifi
 A URL that opens may still not show the information the rule asks for; this check does not read the page.</p>
 <p>Brand names are typed by hand in EPREL, so the same maker can appear as “DOOGEE” and “Shenzhen DOOGEE Hengtong Technology Co., Ltd”.
 Names are merged ignoring case, punctuation and legal suffixes, plus a short reviewed alias list in <code>prw/brands.py</code>.</p>
+<p>Each weekly update also saves a small summary per brand in <code>data/history/</code> (one file per ISO week; a second run in the same week replaces it).
+The charts and the “Week Δ” column (change in “All three”, in percentage points) come from those files. If a brand name is merged differently later, its older weeks keep the old name.</p>
 <p>The ranking orders brands by “All three”, then by average repairability index. Brands with fewer than three models are listed separately.</p>
 <p>EPREL sheets include the contact details of the person who registered them. This project drops them before saving anything.</p>
 <p>This site describes what manufacturers declared. It does not check compliance and does not say that any company breaks the law.
@@ -151,11 +189,12 @@ def load_checks(path):
     return c.get("checked") or None, c.get("updated_at")
 
 
-def build(snapshot_path, out_dir, checks_path=None):
+def build(snapshot_path, out_dir, checks_path=None, history_dir=None):
     with open(snapshot_path, encoding="utf-8") as f:
         snap = json.load(f)
     records = refresh(snap["records"])
     checks, checked_at = load_checks(checks_path)
+    history = load_history(history_dir)
     if os.path.isdir(out_dir):
         shutil.rmtree(out_dir)
     os.makedirs(os.path.join(out_dir, "brand"))
@@ -163,7 +202,7 @@ def build(snapshot_path, out_dir, checks_path=None):
     data = {"fetched_at": snap["fetched_at"], "links_checked_at": checked_at,
             "source": snap["source"], "device_types": {}}
     for dtype, fname, label in PAGES:
-        html, brands = ranking_page(records, dtype, label, snap["fetched_at"], checks, checked_at)
+        html, brands = ranking_page(records, dtype, label, snap["fetched_at"], checks, checked_at, history)
         with open(os.path.join(out_dir, fname), "w", encoding="utf-8") as f:
             f.write(html)
         data["device_types"][dtype] = {"totals": totals(records, dtype, checks), "brands": brands}
@@ -172,11 +211,14 @@ def build(snapshot_path, out_dir, checks_path=None):
         by_brand.setdefault(r["brand_key"], []).append(r)
     for key, recs in by_brand.items():
         with open(os.path.join(out_dir, "brand", f"{key}.html"), "w", encoding="utf-8") as f:
-            f.write(brand_page(key, recs, checks))
+            f.write(brand_page(key, recs, checks, history))
     with open(os.path.join(out_dir, "about.html"), "w", encoding="utf-8") as f:
         f.write(page("Method", ABOUT))
     with open(os.path.join(out_dir, "data", "brands.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    if history:
+        with open(os.path.join(out_dir, "data", "history.json"), "w", encoding="utf-8") as f:
+            json.dump(history, f, ensure_ascii=False, separators=(",", ":"))
     for name in ("style.css", "sort.js"):
         shutil.copy(os.path.join(STATIC, name), out_dir)
     return len(by_brand)
@@ -186,5 +228,6 @@ if __name__ == "__main__":
     snap = sys.argv[1] if len(sys.argv) > 1 else "data/snapshot.json"
     out = sys.argv[2] if len(sys.argv) > 2 else "site"
     chk = sys.argv[3] if len(sys.argv) > 3 else "data/linkcheck.json"
-    n = build(snap, out, chk)
+    hist = sys.argv[4] if len(sys.argv) > 4 else "data/history"
+    n = build(snap, out, chk, hist)
     print(f"site/ built: {n} brand pages")

@@ -8,7 +8,7 @@ It only describes what manufacturers declared. It does not claim that any compan
 
 ## Status
 
-Work in progress. Done: download, normalisation and link classification (piece 1); per-brand totals and the static site (piece 2); link checker and brand aliases (piece 3). Next: weekly history.
+Work in progress. Done: download, normalisation and link classification (piece 1); per-brand totals and the static site (piece 2); link checker and brand aliases (piece 3); weekly history and trend charts (piece 4). Next: weekly workflow and launch.
 
 First snapshot (2026-11-27): 2,554 sheets, 1,128 of them smartphones. For the spare-part prices field, 508 phones give a URL, 513 give a placeholder such as `/` or `-`, 95 say "See Manual" and 5 point to a marketplace.
 
@@ -17,6 +17,7 @@ First snapshot (2026-11-27): 2,554 sheets, 1,128 of them smartphones. For the sp
 ```
 python3 -m prw.fetch            # writes data/snapshot.json
 python3 -m prw.checklinks       # checks every distinct URL, cache in data/linkcheck.json
+python3 -m prw.history          # saves this week's summary in data/history/AAAA-Www.json
 python3 -m prw.build            # writes the static site to site/
 python3 -m unittest             # tests, standard library only
 ```
@@ -32,6 +33,10 @@ No dependencies beyond Python 3.10+.
 `prw/checklinks.py` requests each distinct URL once (HEAD, then GET), two seconds apart per site, and caches the result for a week. States: `ok` (2xx), `not_found` (404/410), `blocked` (401/403/429 or a redirect loop: the site refuses robots, so it is not verifiable), `http_error` and `unreachable` (DNS, TLS, timeout). A failure is only counted as broken after two checks at least 20 hours apart.
 
 First run (2026-11-27): 287 distinct URLs; 228 open, 27 return 404, 21 are not verifiable, 10 do not respond and 1 is a redirect loop.
+
+## History
+
+`prw/history.py` keeps one small JSON file per ISO week in `data/history/` (about 50 kB: totals and a few numbers per brand, no model records). Running it twice in a week replaces that week. The site draws an inline SVG chart per page (no JavaScript) and, from the second week on, adds a "Week Δ" column with the change in "All three" in percentage points. `site/data/history.json` has all weeks.
 
 ## Brand names
 

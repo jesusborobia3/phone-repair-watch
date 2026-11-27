@@ -19,3 +19,9 @@ footer{max-width:1100px;margin:2rem auto;padding:0 1.2rem;color:#555;font-size:1
 .st-ok{background:#e3f4e3}.st-not_found,.st-http_error,.st-unreachable{background:#f8dcdc}
 .st-blocked,.st-unchecked{background:#eee}
 .st-unconfirmed{background:#fdf0d5}
+.trend{margin:1rem 0;max-width:600px}
+.trend figcaption{font-weight:600;font-size:14px}
+.chart{width:100%;height:auto;background:#fff;border:1px solid #e5e7eb}
+.chart text{font-size:10px;fill:#555}
+.chart .grid{stroke:#e5e7eb}
+.legend{font-size:13px;color:#333}
