@@ -1,10 +1,11 @@
 {
  "checked": {
   "http://thomson-accessories.com/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -17,10 +18,11 @@
    "state": "ok"
   },
   "http://www.iget.eu/helpdesk": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -33,12 +35,13 @@
    "state": "blocked"
   },
   "http://www.jckkcfug.com/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
-   "code": null,
-   "error": "TimeoutError: timed out",
-   "final_url": null,
-   "state": "unreachable"
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
+   "code": 200,
+   "error": null,
+   "fail_streak": 0,
+   "final_url": "http://www.jckkcfug.com/",
+   "state": "ok"
   },
   "http://www.redmagic.gg/": {
    "checked_at": "2026-11-27",
@@ -129,58 +132,65 @@
    "state": "ok"
   },
   "https://danew.fr/product/dslide-1025/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-1096/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-115-128go/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-116/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-117": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-118": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/origin-1010/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -193,10 +203,11 @@
    "state": "ok"
   },
   "https://elkjop-nordic.webflow.io/why-and-how#sustainability": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -257,10 +268,11 @@
    "state": "ok"
   },
   "https://help.boox.com/hc/en-us": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -470,15 +482,16 @@
    "code": 302,
    "error": null,
    "final_url": null,
-   "state": "http_error"
+   "state": "blocked"
   },
   "https://repair.spc.es/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
-   "code": null,
-   "error": "gaierror: [Errno -2] Name or service not known",
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
+   "code": 403,
+   "error": null,
+   "fail_streak": 0,
    "final_url": null,
-   "state": "unreachable"
+   "state": "blocked"
   },
   "https://rhinomobility.com/support": {
    "checked_at": "2026-11-27",
@@ -753,10 +766,11 @@
    "state": "ok"
   },
   "https://ww.mptech.eu": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -817,34 +831,38 @@
    "state": "ok"
   },
   "https://www.aiyizhuo.com/pricing": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "ConnectionRefusedError: [Errno 111] Connection refused",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.aiyizhuo.com/repair-guide": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "ConnectionRefusedError: [Errno 111] Connection refused",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.aiyizhuo.com/spare-parts": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "ConnectionRefusedError: [Errno 111] Connection refused",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.amazon.com/2025-Autel-MaxiCOM-Ultra-Lite/dp/B0DSWCB4PS?ref_=ast_sto_dp&th=1&psc=1": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -937,10 +955,11 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSYS-MS908CV-II-Programming/dp/B0D6F6JVQ1?ref_=ast_sto_dp": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -969,10 +988,11 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-MS919-Intelligent-Diagnostics/dp/B09TH45RMD?ref_=ast_sto_dp": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -985,10 +1005,11 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Programmer-Upgrade-Bi-Directional-Services/dp/B0B1LBNHJB?ref_=ast_sto_dp&th=1": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -1025,10 +1046,11 @@
    "state": "ok"
   },
   "https://www.amazon.com/dp/B0GX6614HN": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -1505,10 +1527,11 @@
    "state": "ok"
   },
   "https://www.ihut.ro": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -1553,10 +1576,11 @@
    "state": "ok"
   },
   "https://www.jcbphone.com/support": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -1617,10 +1641,11 @@
    "state": "blocked"
   },
   "https://www.lexy.hk": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -1649,10 +1674,11 @@
    "state": "ok"
   },
   "https://www.motorola.replacebase.eu/": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -1793,10 +1819,11 @@
    "state": "ok"
   },
   "https://www.rugone.net/pages/support-centers": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -1857,18 +1884,20 @@
    "state": "ok"
   },
   "https://www.sonimtech.com/our-difference/esg/repairability/spareparts": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.sony.co.uk/electronics/support/articles/00287579": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -1993,42 +2022,47 @@
    "state": "ok"
   },
   "https://www.tracer.pl/TRABAT47820": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT47821": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT47822": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT47823": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT48006": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -2097,18 +2131,20 @@
    "state": "ok"
   },
   "https://www.xp-pen.com/statement/magicdrawing-pad-mdp1221.htm": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.xp-pen.com/statement/magicnote-pad.html": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -2129,10 +2165,11 @@
    "state": "ok"
   },
   "https://www.xp-pen.fr/statement/magic-notepad.html": {
-   "checked_at": "2026-11-27",
-   "checked_ts": 1795819687,
+   "checked_at": "2026-11-28",
+   "checked_ts": 1795893925,
    "code": 404,
    "error": null,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -2297,5 +2334,5 @@
    "state": "ok"
   }
  },
- "updated_at": "2026-11-27T22:48:07Z"
+ "updated_at": "2026-11-28T19:25:25Z"
 }

@@ -90,6 +90,14 @@ class ConfirmTest(unittest.TestCase):
         cl.run([url], cache, now=1000 + 30 * 86400, checker=ok, sleep=lambda s: None)
         self.assertEqual(cache["checked"][url]["fail_streak"], 0)
 
+    def test_legacy_entry_without_streak(self):
+        # cachés de la primera versión: fallo guardado sin fail_streak
+        url = "https://old.test/"
+        bad = lambda u: {"state": "not_found", "code": 404, "final_url": None, "error": None}
+        cache = {"checked": {url: {"state": "not_found", "code": 404, "checked_ts": 1000}}}
+        cl.run([url], cache, now=1000 + 21 * 3600, checker=bad, sleep=lambda s: None)
+        self.assertEqual(cache["checked"][url]["fail_streak"], 2)
+
 
 def rec(brand, urls, dtype="SMARTPHONE", eid="1"):
     links = {k: ({"kind": "url", "url": u} if u else {"kind": "placeholder", "url": None})

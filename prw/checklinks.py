@@ -139,7 +139,8 @@ def run(urls, cache, max_age_days=7, now=None, checker=check_url, sleep=time.sle
         last_hit[host] = time.time()
         prev = cache["checked"].get(url) or {}
         if res["state"] in BROKEN:
-            res["fail_streak"] = prev.get("fail_streak", 0) + 1 if prev.get("state") in BROKEN else 1
+            # Las entradas antiguas no traen fail_streak: si fallaron, cuentan como 1.
+            res["fail_streak"] = prev.get("fail_streak", 1) + 1 if prev.get("state") in BROKEN else 1
         else:
             res["fail_streak"] = 0
         res["checked_ts"] = int(now)
