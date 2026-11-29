@@ -53,6 +53,10 @@ EPREL brand names are free text, so one maker shows up as "DOOGEE" and "Shenzhen
 - The listing is read from the public endpoint the EPREL website uses (about 30 requests a week). If the `EPREL_API_KEY` environment variable or repository secret is set, `prw/fetch.py` sends it instead (header `x-api-key`, not yet tested with a real key).
 - EPREL records include contact details of the person who registered the product. **This project drops them**: the snapshot keeps only the fields listed in `prw/normalize.py` (`KEEP`), and a test checks it.
 
+## Related
+
+- [repair-price-index](https://github.com/jesusborobia3/repair-price-index): what an official screen or battery repair costs, as a share of the launch price. This repo checks whether brands *declare* repair information in EPREL; that one measures what the repair *costs*.
+
 ## Licence
 
 Code: MIT. Data derived from EPREL, © European Union.
