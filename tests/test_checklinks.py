@@ -127,17 +127,23 @@ class AggregateChecksTest(unittest.TestCase):
         self.assertNotIn("broken_pct", aggregate(self.recs, "SMARTPHONE")[0])
 
     def test_site_shows_states(self):
+        pending = "https://pending.test/"
+        records = self.recs + [rec("Acme", (pending, None, None), eid="5")]
+        checks = {**self.checks, pending: {"state": "http_error", "fail_streak": 1}}
         with tempfile.TemporaryDirectory() as d:
             snap, chk = os.path.join(d, "s.json"), os.path.join(d, "c.json")
-            json.dump({"fetched_at": "2026-11-27T00:00:00Z", "source": "EPREL", "records": self.recs}, open(snap, "w"))
-            json.dump({"updated_at": "2026-11-28T00:00:00Z", "checked": self.checks}, open(chk, "w"))
+            json.dump({"fetched_at": "2026-11-27T00:00:00Z", "source": "EPREL", "records": records}, open(snap, "w"))
+            json.dump({"updated_at": "2026-11-28T00:00:00Z", "checked": checks}, open(chk, "w"))
             build(snap, d + "/site", chk)
             index = open(d + "/site/index.html").read()
             self.assertIn("All three open", index)
             self.assertIn("links checked 2026-11-28", index)
             page = open(d + "/site/brand/acme.html").read()
-            self.assertIn('class="st st-not_found">404', page)
+            self.assertIn('href="https://dead.test/" rel="nofollow noopener">URL</a> '
+                          '<span class="st st-not_found">Broken link (404)</span></td>', page)
+            self.assertEqual(page.count("Broken link"), 1)
             self.assertIn("not verifiable", page)
+            self.assertIn("failed once, recheck pending", page)
 
 
 if __name__ == "__main__":
