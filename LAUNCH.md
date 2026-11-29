@@ -13,7 +13,7 @@ Target: public repo `phone-repair-watch` on the project's GitHub account, site o
 
 1. Create the public repo, push `main`.
 2. Settings → Pages → Source: **GitHub Actions**.
-3. Actions → "Weekly update" → Run workflow (first deploy). It commits `data/` and publishes `site/`.
+3. First deploy: the push to `main` runs `pages.yml` (build from committed data). The weekly workflow runs on its Monday/Tuesday schedule.
 4. `curl -sI https://<account>.github.io/phone-repair-watch/` returns 200; `about.html` and one brand page open.
 5. Open the issues in `ISSUES.md` with the label `good first issue`.
 6. Optional: repository secret `EPREL_API_KEY` if an official EPREL Public API key is ever obtained.
