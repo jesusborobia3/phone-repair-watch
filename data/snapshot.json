@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-11-27T22:26:59Z",
- "raw_hits": 2554,
+ "fetched_at": "2026-11-30T16:53:16Z",
+ "raw_hits": 2552,
  "records": [
   {
    "battery_user_replaceable": false,
@@ -2224,6 +2224,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "AGM MOBILE LIMITED",
+   "brand_key": "agm",
+   "core_id": 2372812,
+   "device_type": "SMARTPHONE",
+   "energy_class": "C",
+   "eprel_id": "2370395",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "AGM_H6",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.66,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "AGM",
    "brand_key": "agm",
    "core_id": 2383422,
@@ -2246,6 +2276,36 @@
    },
    "min_years_updates": 5,
    "model": "AGM_H6",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.66,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "AGM MOBILE LIMITED",
+   "brand_key": "agm",
+   "core_id": 2820828,
+   "device_type": "SMARTPHONE",
+   "energy_class": "C",
+   "eprel_id": "2818135",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "AGM_H6_PRO",
    "repair_info_score": "NO_COST",
    "repairability_class": "B",
    "repairability_index": 3.66,
@@ -2283,6 +2343,126 @@
    "version": 1
   },
   {
+   "battery_user_replaceable": true,
+   "brand": "AGM MOBILE LIMITED",
+   "brand_key": "agm",
+   "core_id": 2820895,
+   "device_type": "SMARTPHONE",
+   "energy_class": "C",
+   "eprel_id": "2818206",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 7,
+   "model": "AGM_H_MAX_PRO",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.64,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "AGM MOBILE LIMITED",
+   "brand_key": "agm",
+   "core_id": 2726710,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2724176",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.agmmobile.com/pages/product-manual-download"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.agmmobile.com/pages/product-manual-download"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.agmmobile.com/pages/product-manual-download"
+    }
+   },
+   "min_years_updates": 7,
+   "model": "AGM_NOTE_N2",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.79,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
+   "version": 2
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "AGM MOBILE LIMITED",
+   "brand_key": "agm",
+   "core_id": 2772035,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2769435",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://eu.agmmobile.com"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://eu.agmmobile.com"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://eu.agmmobile.com"
+    }
+   },
+   "min_years_updates": 6,
+   "model": "AGM_P3_COMPACT",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.55,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "AGM MOBILE LIMITED",
+   "brand_key": "agm",
+   "core_id": 2373935,
+   "device_type": "SMARTPHONE",
+   "energy_class": "G",
+   "eprel_id": "2371497",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "AGM_PAD_P2W",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.48,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
    "battery_user_replaceable": false,
    "brand": "AGM",
    "brand_key": "agm",
@@ -2315,187 +2495,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
-   "core_id": 2372812,
-   "device_type": "SMARTPHONE",
-   "energy_class": "C",
-   "eprel_id": "2370395",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "AGM_H6",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.66,
-   "spare_part_score": "PRIORITY",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
-   "core_id": 2820828,
-   "device_type": "SMARTPHONE",
-   "energy_class": "C",
-   "eprel_id": "2818135",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "AGM_H6_PRO",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.66,
-   "spare_part_score": "PRIORITY",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": true,
-   "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
-   "core_id": 2820895,
-   "device_type": "SMARTPHONE",
-   "energy_class": "C",
-   "eprel_id": "2818206",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "AGM_H_MAX_PRO",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.64,
-   "spare_part_score": "PRIORITY",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
-   "core_id": 2726710,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2724176",
-   "links": {
-    "parts": {
-     "kind": "url",
-     "url": "https://www.agmmobile.com/pages/product-manual-download"
-    },
-    "prices": {
-     "kind": "url",
-     "url": "https://www.agmmobile.com/pages/product-manual-download"
-    },
-    "repair": {
-     "kind": "url",
-     "url": "https://www.agmmobile.com/pages/product-manual-download"
-    }
-   },
-   "min_years_updates": 7,
-   "model": "AGM_NOTE_N2",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.79,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
-   "core_id": 2772035,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2769435",
-   "links": {
-    "parts": {
-     "kind": "url",
-     "url": "https://eu.agmmobile.com"
-    },
-    "prices": {
-     "kind": "url",
-     "url": "https://eu.agmmobile.com"
-    },
-    "repair": {
-     "kind": "url",
-     "url": "https://eu.agmmobile.com"
-    }
-   },
-   "min_years_updates": 6,
-   "model": "AGM_P3_COMPACT",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.55,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
-   "core_id": 2373935,
-   "device_type": "SMARTPHONE",
-   "energy_class": "G",
-   "eprel_id": "2371497",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "AGM_PAD_P2W",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.48,
-   "spare_part_score": "PRIORITY",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
+   "brand_key": "agm",
    "core_id": 2807052,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -2525,7 +2525,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "AGM MOBILE LIMITED",
-   "brand_key": "agmmobilelimited",
+   "brand_key": "agm",
    "core_id": 2808748,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -7985,7 +7985,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Batna Sp.z o.o",
-   "brand_key": "batnaspzoo",
+   "brand_key": "batna",
    "core_id": 2586848,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -8015,7 +8015,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Batna Sp.z o.o",
-   "brand_key": "batnaspzoo",
+   "brand_key": "batna",
    "core_id": 2586868,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -8824,6 +8824,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "Blackshark Technologies (Nanchang) Co., Ltd",
+   "brand_key": "blackshark",
+   "core_id": 2428713,
+   "device_type": "TABLET",
+   "energy_class": "C",
+   "eprel_id": "2426290",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "BSM1",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 3.14,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "BLACK SHARK",
    "brand_key": "blackshark",
    "core_id": 2429782,
@@ -8936,36 +8966,6 @@
    },
    "min_years_updates": 5,
    "model": "BSM4",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.14,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Blackshark Technologies (Nanchang) Co., Ltd",
-   "brand_key": "blacksharktechnologiesnanchangcoltd",
-   "core_id": 2428713,
-   "device_type": "TABLET",
-   "energy_class": "C",
-   "eprel_id": "2426290",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "BSM1",
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "C",
    "repairability_index": 3.14,
@@ -12725,7 +12725,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "BUILDTOSELL S.R.L.",
-   "brand_key": "buildtosellsrl",
+   "brand_key": "buildtosell",
    "core_id": 2388502,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -12785,7 +12785,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "BYD Auto Industry Company Limited",
-   "brand_key": "bydautoindustrycompanylimited",
+   "brand_key": "bydautoindustry",
    "core_id": 2613734,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -13182,16 +13182,16 @@
    "eprel_id": "2692212",
    "links": {
     "parts": {
-     "kind": "url",
-     "url": "https://example.com/spare-parts"
+     "kind": "placeholder",
+     "url": null
     },
     "prices": {
-     "kind": "url",
-     "url": "https://example.com/pre-tax-prices"
+     "kind": "placeholder",
+     "url": null
     },
     "repair": {
-     "kind": "url",
-     "url": "https://example.com/repair-instructions"
+     "kind": "placeholder",
+     "url": null
     }
    },
    "min_years_updates": 5,
@@ -13302,16 +13302,16 @@
    "eprel_id": "2692213",
    "links": {
     "parts": {
-     "kind": "url",
-     "url": "https://example.com/spare-parts"
+     "kind": "placeholder",
+     "url": null
     },
     "prices": {
-     "kind": "url",
-     "url": "https://example.com/pre-tax-prices"
+     "kind": "placeholder",
+     "url": null
     },
     "repair": {
-     "kind": "url",
-     "url": "https://example.com/repair-instructions"
+     "kind": "placeholder",
+     "url": null
     }
    },
    "min_years_updates": 5,
@@ -13955,7 +13955,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "CHITECH SHENZHEN TECHNOLOGY CO.,LTD",
-   "brand_key": "chitechshenzhentechnologycoltd",
+   "brand_key": "chitechshenzhentechnology",
    "core_id": 2383977,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -13985,7 +13985,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "CHITECH SHENZHEN TECHNOLOGY CO.,LTD",
-   "brand_key": "chitechshenzhentechnologycoltd",
+   "brand_key": "chitechshenzhentechnology",
    "core_id": 2383976,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -14015,7 +14015,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "CHITECH SHENZHEN TECHNOLOGY CO.,LTD",
-   "brand_key": "chitechshenzhentechnologycoltd",
+   "brand_key": "chitechshenzhentechnology",
    "core_id": 2421256,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -14045,7 +14045,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "CHITECH SHENZHEN TECHNOLOGY CO.,LTD",
-   "brand_key": "chitechshenzhentechnologycoltd",
+   "brand_key": "chitechshenzhentechnology",
    "core_id": 2421247,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -14075,7 +14075,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "CHUWl Innovation And Technology (ShenZhen)co.,Ltd.",
-   "brand_key": "chuwlinnovationandtechnologyshenzhencoltd",
+   "brand_key": "chuwi",
    "core_id": 2539208,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -14105,7 +14105,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "CHUWl Innovation And Technology (ShenZhen)co.,Ltd.",
-   "brand_key": "chuwlinnovationandtechnologyshenzhencoltd",
+   "brand_key": "chuwi",
    "core_id": 2539218,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -14165,7 +14165,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Creature Information(Guangzhou)Technology Co., Limited",
-   "brand_key": "creatureinformationguangzhoutechnologycolimited",
+   "brand_key": "creatureinformationguangzhoutechnology",
    "core_id": 2363032,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -14195,7 +14195,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Creature Information(Guangzhou)Technology Co., Limited",
-   "brand_key": "creatureinformationguangzhoutechnologycolimited",
+   "brand_key": "creatureinformationguangzhoutechnology",
    "core_id": 2363036,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -14225,7 +14225,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Creature Information(Guangzhou)Technology Co., Limited",
-   "brand_key": "creatureinformationguangzhoutechnologycolimited",
+   "brand_key": "creatureinformationguangzhoutechnology",
    "core_id": 2466416,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -14255,7 +14255,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Creature Information(Guangzhou)Technology Co., Limited",
-   "brand_key": "creatureinformationguangzhoutechnologycolimited",
+   "brand_key": "creatureinformationguangzhoutechnology",
    "core_id": 2363020,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -14885,7 +14885,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "CTW GmbH",
-   "brand_key": "ctwgmbh",
+   "brand_key": "ctw",
    "core_id": 2832234,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -17224,6 +17224,66 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
+   "brand_key": "doogee",
+   "core_id": 2821808,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2819093",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Blade30",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.45,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
+   "brand_key": "doogee",
+   "core_id": 2821727,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2819034",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Blade30 Pro",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.45,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "DOOGEE",
    "brand_key": "doogee",
    "core_id": 2408706,
@@ -18094,6 +18154,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
+   "brand_key": "doogee",
+   "core_id": 2780538,
+   "device_type": "SMARTPHONE",
+   "energy_class": "D",
+   "eprel_id": "2777920",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Note56 X",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.39,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "DOOGEE",
    "brand_key": "doogee",
    "core_id": 2763282,
@@ -18146,6 +18236,36 @@
    },
    "min_years_updates": 6,
    "model": "Note56X Plus",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.39,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
+   "brand_key": "doogee",
+   "core_id": 2782315,
+   "device_type": "SMARTPHONE",
+   "energy_class": "D",
+   "eprel_id": "2779682",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Note56X Pro",
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "B",
    "repairability_index": 3.39,
@@ -18479,6 +18599,66 @@
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "B",
    "repairability_index": 3.36,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 2
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
+   "brand_key": "doogee",
+   "core_id": 2821849,
+   "device_type": "SMARTPHONE",
+   "energy_class": "D",
+   "eprel_id": "2819156",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Note70 Pro",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.39,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 3
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
+   "brand_key": "doogee",
+   "core_id": 2821840,
+   "device_type": "SMARTPHONE",
+   "energy_class": "D",
+   "eprel_id": "2819140",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Note70 X",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.39,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 2
   },
@@ -20885,7 +21065,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Edis AV limited",
-   "brand_key": "edisavlimited",
+   "brand_key": "edisav",
    "core_id": 2490550,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -20945,7 +21125,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473154,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -20975,7 +21155,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473153,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21005,7 +21185,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473156,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21035,7 +21215,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2478732,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21065,7 +21245,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2478729,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21095,7 +21275,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473157,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21125,7 +21305,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473151,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21155,7 +21335,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473149,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21185,7 +21365,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2478715,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21215,7 +21395,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473162,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -21245,7 +21425,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Emdoor Information Co.,Ltd.",
-   "brand_key": "emdoorinformationcoltd",
+   "brand_key": "emdoorinformation",
    "core_id": 2473163,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -22686,36 +22866,6 @@
    "battery_user_replaceable": false,
    "brand": "FOSSIBOT",
    "brand_key": "fossibot",
-   "core_id": 2557442,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2554994",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "S5",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.69,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "FOSSIBOT",
-   "brand_key": "fossibot",
    "core_id": 2610347,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -23795,7 +23945,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Guangzhou Shangke Information Technology Co., Ltd.",
-   "brand_key": "guangzhoushangkeinformationtechnologycoltd",
+   "brand_key": "guangzhoushangkeinformationtechnology",
    "core_id": 2389298,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -23825,7 +23975,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Guangzhou Shangke Information Technology Co., Ltd.",
-   "brand_key": "guangzhoushangkeinformationtechnologycoltd",
+   "brand_key": "guangzhoushangkeinformationtechnology",
    "core_id": 2389335,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -23855,7 +24005,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Guangzhou Shangke Information Technology Co., Ltd.",
-   "brand_key": "guangzhoushangkeinformationtechnologycoltd",
+   "brand_key": "guangzhoushangkeinformationtechnology",
    "core_id": 2389254,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -23885,7 +24035,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Guangzhou Shangke Information Technology Co., Ltd.",
-   "brand_key": "guangzhoushangkeinformationtechnologycoltd",
+   "brand_key": "guangzhoushangkeinformationtechnology",
    "core_id": 2390329,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -23915,7 +24065,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Guangzhou Shangke Information Technology Co., Ltd.",
-   "brand_key": "guangzhoushangkeinformationtechnologycoltd",
+   "brand_key": "guangzhoushangkeinformationtechnology",
    "core_id": 2389312,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -23945,7 +24095,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Guangzhou Shangke Information Technology Co., Ltd.",
-   "brand_key": "guangzhoushangkeinformationtechnologycoltd",
+   "brand_key": "guangzhoushangkeinformationtechnology",
    "core_id": 2374005,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -23975,7 +24125,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Guangzhou Transnext lmport & Export Co., Ltd.",
-   "brand_key": "guangzhoutransnextlmportexportcoltd",
+   "brand_key": "guangzhoutransnextlmportexport",
    "core_id": 2436344,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -29854,36 +30004,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "iGET",
-   "brand_key": "iget",
-   "core_id": 2557449,
-   "device_type": "SMARTPHONE",
-   "energy_class": "A",
-   "eprel_id": "2555005",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "T2",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.15,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "iHunt Strong",
    "brand_key": "ihuntstrong",
    "core_id": 2409611,
@@ -30545,7 +30665,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "iKKO Technology Co., Limited",
-   "brand_key": "ikkotechnologycolimited",
+   "brand_key": "ikkotechnology",
    "core_id": 2568391,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -31384,6 +31504,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "JCB Phone",
+   "brand_key": "jcb",
+   "core_id": 2635096,
+   "device_type": "TABLET",
+   "energy_class": "B",
+   "eprel_id": "2632623",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.jcbphone.com"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.jcbphone.com"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.jcbphone.com/support"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "JCB TP T1",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "E",
+   "repairability_index": 2,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "JCB",
    "brand_key": "jcb",
    "core_id": 2791391,
@@ -31415,37 +31565,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "JCB Phone",
-   "brand_key": "jcbphone",
-   "core_id": 2635096,
-   "device_type": "TABLET",
-   "energy_class": "B",
-   "eprel_id": "2632623",
-   "links": {
-    "parts": {
-     "kind": "url",
-     "url": "https://www.jcbphone.com"
-    },
-    "prices": {
-     "kind": "url",
-     "url": "https://www.jcbphone.com"
-    },
-    "repair": {
-     "kind": "url",
-     "url": "https://www.jcbphone.com/support"
-    }
-   },
-   "min_years_updates": 5,
-   "model": "JCB TP T1",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "E",
-   "repairability_index": 2,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "JCB Phone",
-   "brand_key": "jcbphone",
+   "brand_key": "jcb",
    "core_id": 2368533,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -31475,7 +31595,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "JCB Phone",
-   "brand_key": "jcbphone",
+   "brand_key": "jcb",
    "core_id": 2632516,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -31505,7 +31625,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "JCB Phone",
-   "brand_key": "jcbphone",
+   "brand_key": "jcb",
    "core_id": 2393492,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -31535,7 +31655,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "JCB Phone",
-   "brand_key": "jcbphone",
+   "brand_key": "jcb",
    "core_id": 2393545,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -33124,6 +33244,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "Shenzhen Lagenio Technology Co., Ltd",
+   "brand_key": "lagenio",
+   "core_id": 2729846,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2727314",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Eagle Pro",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.42,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "LAGENIO",
    "brand_key": "lagenio",
    "core_id": 2419604,
@@ -33209,6 +33359,36 @@
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "B",
    "repairability_index": 3.7,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Shenzhen Lagenio Technology Co., Ltd",
+   "brand_key": "lagenio",
+   "core_id": 2607090,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2604644",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "Rhino1 PRO",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 3.15,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
   },
@@ -34655,7 +34835,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LISTENING ELECTRONICS LIMITED",
-   "brand_key": "listeningelectronicslimited",
+   "brand_key": "listeningelectronics",
    "core_id": 2894185,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -34685,7 +34865,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "LISTENING ELECTRONICS LIMITED  ·",
-   "brand_key": "listeningelectronicslimited",
+   "brand_key": "listeningelectronics",
    "core_id": 2895088,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -34715,7 +34895,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LISTENING ELECTRONICS LIMITED",
-   "brand_key": "listeningelectronicslimited",
+   "brand_key": "listeningelectronics",
    "core_id": 2894189,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -34745,7 +34925,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LISTENING ELECTRONICS LIMITED",
-   "brand_key": "listeningelectronicslimited",
+   "brand_key": "listeningelectronics",
    "core_id": 2894200,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -34775,7 +34955,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "LISTENING ELECTRONICS LIMITED  ·",
-   "brand_key": "listeningelectronicslimited",
+   "brand_key": "listeningelectronics",
    "core_id": 2895096,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -35135,7 +35315,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2687529,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -35165,7 +35345,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2776804,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -35195,7 +35375,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2681782,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -35225,7 +35405,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2702943,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -35255,7 +35435,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2681178,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -35285,7 +35465,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2707883,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -35315,7 +35495,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2702963,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -35345,7 +35525,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2704117,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -35375,7 +35555,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2707867,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -35405,7 +35585,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2699549,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -35435,7 +35615,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2704077,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -35465,7 +35645,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2846683,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -35495,7 +35675,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2846678,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -35525,7 +35705,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2707912,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -35555,7 +35735,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "LUZHENG TECHNOLOGY HONGKONG LIMITED",
-   "brand_key": "luzhengtechnologyhongkonglimited",
+   "brand_key": "luzhengtechnologyhongkong",
    "core_id": 2704078,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -39964,6 +40144,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "Nubia Technology Co., Ltd.",
+   "brand_key": "nubia",
+   "core_id": 2824951,
+   "device_type": "TABLET",
+   "energy_class": "A",
+   "eprel_id": "2822228",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.nubia.com"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.nubia.com"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.nubia.com"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "NT01",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 3,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "nubia",
    "brand_key": "nubia",
    "core_id": 2382602,
@@ -40226,36 +40436,6 @@
    },
    "min_years_updates": 5,
    "model": "Z2587N",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Nubia Technology Co., Ltd.",
-   "brand_key": "nubiatechnologycoltd",
-   "core_id": 2824951,
-   "device_type": "TABLET",
-   "energy_class": "A",
-   "eprel_id": "2822228",
-   "links": {
-    "parts": {
-     "kind": "url",
-     "url": "https://www.nubia.com"
-    },
-    "prices": {
-     "kind": "url",
-     "url": "https://www.nubia.com"
-    },
-    "repair": {
-     "kind": "url",
-     "url": "https://www.nubia.com"
-    }
-   },
-   "min_years_updates": 5,
-   "model": "NT01",
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "C",
    "repairability_index": 3,
@@ -48274,6 +48454,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "Shenzhen Peicheng Technology Co.,Ltd",
+   "brand_key": "peicheng",
+   "core_id": 2389851,
+   "device_type": "TABLET",
+   "energy_class": "C",
+   "eprel_id": "2387426",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "CP20 Pro",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "PEICHENG",
    "brand_key": "peicheng",
    "core_id": 2376896,
@@ -54815,7 +55025,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shanghai LovDream Communication Technology Co.,Ltd",
-   "brand_key": "shanghailovdreamcommunicationtechnologycoltd",
+   "brand_key": "shanghailovdreamcommunicationtechnology",
    "core_id": 2846359,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -54845,7 +55055,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shanghai LovDream Communication Technology Co.,Ltd",
-   "brand_key": "shanghailovdreamcommunicationtechnologycoltd",
+   "brand_key": "shanghailovdreamcommunicationtechnology",
    "core_id": 2846381,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -54875,7 +55085,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Aimson Technology Co.,Ltd",
-   "brand_key": "shenzhenaimsontechnologycoltd",
+   "brand_key": "shenzhenaimsontechnology",
    "core_id": 2435199,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -54905,7 +55115,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Aimson Technology Co.,Ltd",
-   "brand_key": "shenzhenaimsontechnologycoltd",
+   "brand_key": "shenzhenaimsontechnology",
    "core_id": 2435198,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -54935,7 +55145,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Aiyizhuo Information Technology Co., Ltd.",
-   "brand_key": "shenzhenaiyizhuoinformationtechnologycoltd",
+   "brand_key": "shenzhenaiyizhuoinformationtechnology",
    "core_id": 2818476,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -54965,7 +55175,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen AiYizhuo Information Technology Co., Ltd.",
-   "brand_key": "shenzhenaiyizhuoinformationtechnologycoltd",
+   "brand_key": "shenzhenaiyizhuoinformationtechnology",
    "core_id": 2430650,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -54995,7 +55205,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen AiYizhuo Information Technology Co., Ltd.",
-   "brand_key": "shenzhenaiyizhuoinformationtechnologycoltd",
+   "brand_key": "shenzhenaiyizhuoinformationtechnology",
    "core_id": 2430734,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55025,7 +55235,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Ai zuo Technology Innovation Co., Ltd",
-   "brand_key": "shenzhenaizuotechnologyinnovationcoltd",
+   "brand_key": "shenzhenaizuotechnologyinnovation",
    "core_id": 2685152,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55055,7 +55265,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Ai zuo Technology Innovation Co., Ltd",
-   "brand_key": "shenzhenaizuotechnologyinnovationcoltd",
+   "brand_key": "shenzhenaizuotechnologyinnovation",
    "core_id": 2731221,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55085,7 +55295,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Ai zuo Technology Innovation Co., Ltd",
-   "brand_key": "shenzhenaizuotechnologyinnovationcoltd",
+   "brand_key": "shenzhenaizuotechnologyinnovation",
    "core_id": 2731222,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55115,7 +55325,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Ai zuo Technology Innovation Co., Ltd",
-   "brand_key": "shenzhenaizuotechnologyinnovationcoltd",
+   "brand_key": "shenzhenaizuotechnologyinnovation",
    "core_id": 2742051,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55145,7 +55355,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Aobeishi Intelligent Technology Co., Ltd.",
-   "brand_key": "shenzhenaobeishiintelligenttechnologycoltd",
+   "brand_key": "shenzhenaobeishiintelligenttechnology",
    "core_id": 2901669,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55175,7 +55385,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Aobeishi Intelligent Technology Co., Ltd.",
-   "brand_key": "shenzhenaobeishiintelligenttechnologycoltd",
+   "brand_key": "shenzhenaobeishiintelligenttechnology",
    "core_id": 2885120,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55205,7 +55415,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Baijin Technology Co., Ltd",
-   "brand_key": "shenzhenbaijintechnologycoltd",
+   "brand_key": "shenzhenbaijintechnology",
    "core_id": 2364593,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -55235,7 +55445,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Baitai Network Technology Co., Ltd",
-   "brand_key": "shenzhenbaitainetworktechnologycoltd",
+   "brand_key": "shenzhenbaitainetworktechnology",
    "core_id": 2535771,
    "device_type": "SMARTPHONE",
    "energy_class": "E",
@@ -55265,7 +55475,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Baitai Network Technology Co., Ltd",
-   "brand_key": "shenzhenbaitainetworktechnologycoltd",
+   "brand_key": "shenzhenbaitainetworktechnology",
    "core_id": 2535767,
    "device_type": "SMARTPHONE",
    "energy_class": "E",
@@ -55295,7 +55505,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Baitai Network Technology Co., Ltd",
-   "brand_key": "shenzhenbaitainetworktechnologycoltd",
+   "brand_key": "shenzhenbaitainetworktechnology",
    "core_id": 2505311,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -55325,7 +55535,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Baitai Network Technology Co., Ltd",
-   "brand_key": "shenzhenbaitainetworktechnologycoltd",
+   "brand_key": "shenzhenbaitainetworktechnology",
    "core_id": 2505313,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -55355,7 +55565,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Baitai Network Technology Co., Ltd",
-   "brand_key": "shenzhenbaitainetworktechnologycoltd",
+   "brand_key": "shenzhenbaitainetworktechnology",
    "core_id": 2391481,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -55385,7 +55595,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Benton Technology Co. , Ltd.",
-   "brand_key": "shenzhenbentontechnologycoltd",
+   "brand_key": "shenzhenbentontechnology",
    "core_id": 2381892,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -55415,7 +55625,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Benton Technology Co. , Ltd.",
-   "brand_key": "shenzhenbentontechnologycoltd",
+   "brand_key": "shenzhenbentontechnology",
    "core_id": 2382019,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55445,7 +55655,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Benton Technology Co. , Ltd.",
-   "brand_key": "shenzhenbentontechnologycoltd",
+   "brand_key": "shenzhenbentontechnology",
    "core_id": 2406367,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55475,7 +55685,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Benton Technology Co. , Ltd.",
-   "brand_key": "shenzhenbentontechnologycoltd",
+   "brand_key": "shenzhenbentontechnology",
    "core_id": 2382016,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55505,7 +55715,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SHENZHEN BENTON TECHNOLOGY CO.,LTD.",
-   "brand_key": "shenzhenbentontechnologycoltd",
+   "brand_key": "shenzhenbentontechnology",
    "core_id": 2382028,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55535,7 +55745,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Benton Technology Co. , Ltd.",
-   "brand_key": "shenzhenbentontechnologycoltd",
+   "brand_key": "shenzhenbentontechnology",
    "core_id": 2382529,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55565,7 +55775,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Benton Technology Co. , Ltd.",
-   "brand_key": "shenzhenbentontechnologycoltd",
+   "brand_key": "shenzhenbentontechnology",
    "core_id": 2381888,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -55595,7 +55805,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Binhai Rongchuang Technology Co., Ltd.",
-   "brand_key": "shenzhenbinhairongchuangtechnologycoltd",
+   "brand_key": "shenzhenbinhairongchuangtechnology",
    "core_id": 2395165,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55625,7 +55835,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bobang Intelligent Co., Ltd",
-   "brand_key": "shenzhenbobangintelligentcoltd",
+   "brand_key": "shenzhenbobangintelligent",
    "core_id": 2398922,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -55655,7 +55865,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bokelai Technology Co., Ltd.",
-   "brand_key": "shenzhenbokelaitechnologycoltd",
+   "brand_key": "shenzhenbokelaitechnology",
    "core_id": 2387254,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -55685,7 +55895,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2653916,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55715,7 +55925,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2735090,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -55745,7 +55955,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620852,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55775,7 +55985,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620939,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55805,7 +56015,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2438268,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55835,7 +56045,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2735110,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -55865,7 +56075,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2438274,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55895,7 +56105,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2653869,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -55925,7 +56135,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620863,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55955,7 +56165,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620947,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -55985,7 +56195,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620943,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56015,7 +56225,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620834,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56045,7 +56255,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620856,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56075,7 +56285,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620879,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56105,7 +56315,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2438290,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -56135,7 +56345,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2438138,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -56165,7 +56375,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2409215,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56195,7 +56405,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2438248,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -56225,7 +56435,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2653552,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -56255,7 +56465,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2409190,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56285,7 +56495,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2438092,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -56315,7 +56525,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Bu Dong Feng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2438305,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -56345,7 +56555,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620859,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56375,7 +56585,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620876,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56405,7 +56615,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620914,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56435,7 +56645,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620934,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56465,7 +56675,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen BuDongFeng Technology Co., Ltd",
-   "brand_key": "shenzhenbudongfengtechnologycoltd",
+   "brand_key": "shenzhenbudongfengtechnology",
    "core_id": 2620903,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56495,7 +56705,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Connectech Technology Co., Ltd.",
-   "brand_key": "shenzhenconnectechtechnologycoltd",
+   "brand_key": "shenzhenconnectechtechnology",
    "core_id": 2818872,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56525,7 +56735,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Connectech Technology Co., Ltd.",
-   "brand_key": "shenzhenconnectechtechnologycoltd",
+   "brand_key": "shenzhenconnectechtechnology",
    "core_id": 2776178,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56555,7 +56765,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Connectech Technology Co., Ltd.",
-   "brand_key": "shenzhenconnectechtechnologycoltd",
+   "brand_key": "shenzhenconnectechtechnology",
    "core_id": 2818852,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56585,7 +56795,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Connectech Technology Co., Ltd.",
-   "brand_key": "shenzhenconnectechtechnologycoltd",
+   "brand_key": "shenzhenconnectechtechnology",
    "core_id": 2818851,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56615,7 +56825,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Connectech Technology Co., Ltd.",
-   "brand_key": "shenzhenconnectechtechnologycoltd",
+   "brand_key": "shenzhenconnectechtechnology",
    "core_id": 2818850,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56645,7 +56855,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Connectech Technology Co., Ltd.",
-   "brand_key": "shenzhenconnectechtechnologycoltd",
+   "brand_key": "shenzhenconnectechtechnology",
    "core_id": 2818849,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56675,7 +56885,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Connectech Technology Co., Ltd.",
-   "brand_key": "shenzhenconnectechtechnologycoltd",
+   "brand_key": "shenzhenconnectechtechnology",
    "core_id": 2818848,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56705,7 +56915,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen DEALWIN Technology Co.Ltd",
-   "brand_key": "shenzhendealwintechnologycoltd",
+   "brand_key": "shenzhendealwintechnology",
    "core_id": 2435200,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -56735,7 +56945,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Deqi Investment Consulting Co., Ltd",
-   "brand_key": "shenzhendeqiinvestmentconsultingcoltd",
+   "brand_key": "shenzhendeqiinvestmentconsulting",
    "core_id": 2489976,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -56764,188 +56974,8 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
-   "brand_key": "shenzhendoogeehengtongtechnologycoltd",
-   "core_id": 2821808,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2819093",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "Blade30",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
-   "brand_key": "shenzhendoogeehengtongtechnologycoltd",
-   "core_id": 2821727,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2819034",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "Blade30 Pro",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
-   "brand_key": "shenzhendoogeehengtongtechnologycoltd",
-   "core_id": 2780538,
-   "device_type": "SMARTPHONE",
-   "energy_class": "D",
-   "eprel_id": "2777920",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "Note56 X",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.39,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
-   "brand_key": "shenzhendoogeehengtongtechnologycoltd",
-   "core_id": 2782315,
-   "device_type": "SMARTPHONE",
-   "energy_class": "D",
-   "eprel_id": "2779682",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "Note56X Pro",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.39,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
-   "brand_key": "shenzhendoogeehengtongtechnologycoltd",
-   "core_id": 2821849,
-   "device_type": "SMARTPHONE",
-   "energy_class": "D",
-   "eprel_id": "2819156",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "Note70 Pro",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.39,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 3
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen DOOGEE Hengtong Technology CO.,LTD",
-   "brand_key": "shenzhendoogeehengtongtechnologycoltd",
-   "core_id": 2821840,
-   "device_type": "SMARTPHONE",
-   "energy_class": "D",
-   "eprel_id": "2819140",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "Note70 X",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.39,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462073,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -56975,7 +57005,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462074,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57005,7 +57035,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462061,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57035,7 +57065,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462063,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57065,7 +57095,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462066,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57095,7 +57125,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462046,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57125,7 +57155,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462047,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57155,7 +57185,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462067,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57185,7 +57215,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462064,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57215,7 +57245,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462065,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57245,7 +57275,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2792418,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -57275,7 +57305,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462077,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57305,7 +57335,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462079,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57335,7 +57365,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2753463,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -57365,7 +57395,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462075,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57395,7 +57425,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2611419,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57425,7 +57455,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613044,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57455,7 +57485,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613047,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57485,7 +57515,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2611459,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57515,7 +57545,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2611458,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57545,7 +57575,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2611456,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57575,7 +57605,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2611449,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57605,7 +57635,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2796334,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57635,7 +57665,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2682318,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57665,7 +57695,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2682382,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57695,7 +57725,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613021,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57725,7 +57755,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2546503,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57755,7 +57785,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2546502,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57785,7 +57815,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2685123,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57815,7 +57845,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2614421,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57845,7 +57875,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2612908,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57875,7 +57905,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613046,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57905,7 +57935,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2682383,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57935,7 +57965,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613042,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57965,7 +57995,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613031,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -57995,7 +58025,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613027,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58025,7 +58055,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462068,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58055,7 +58085,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2682384,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58085,7 +58115,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462070,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58115,7 +58145,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2462071,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58145,7 +58175,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2611434,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58175,7 +58205,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2753464,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58205,7 +58235,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2685155,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58235,7 +58265,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2612945,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58265,7 +58295,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2612858,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58295,7 +58325,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2612840,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58325,7 +58355,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2731233,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58355,7 +58385,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613016,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58385,7 +58415,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613024,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58415,7 +58445,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2613013,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58445,7 +58475,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2612978,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58475,7 +58505,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Efercro Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenefercroelectronictechnologycoltd",
+   "brand_key": "shenzhenefercroelectronictechnology",
    "core_id": 2680053,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58505,7 +58535,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen FirstLight Digital Technology Co., Ltd.",
-   "brand_key": "shenzhenfirstlightdigitaltechnologycoltd",
+   "brand_key": "shenzhenfirstlightdigitaltechnology",
    "core_id": 2744521,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58535,7 +58565,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen FirstLight Digital Technology Co., Ltd.",
-   "brand_key": "shenzhenfirstlightdigitaltechnologycoltd",
+   "brand_key": "shenzhenfirstlightdigitaltechnology",
    "core_id": 2392467,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58565,7 +58595,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen FirstLight Digital Technology Co., Ltd.",
-   "brand_key": "shenzhenfirstlightdigitaltechnologycoltd",
+   "brand_key": "shenzhenfirstlightdigitaltechnology",
    "core_id": 2529510,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -58595,7 +58625,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2397387,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58625,7 +58655,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2397396,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58655,7 +58685,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2409270,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58685,7 +58715,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2409283,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58715,7 +58745,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2674754,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58745,7 +58775,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2674791,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58775,7 +58805,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2397405,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58805,7 +58835,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2397420,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58835,7 +58865,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2409273,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58865,7 +58895,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2409268,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58895,7 +58925,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2469159,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58925,7 +58955,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haifuan Intelligent Manufacturing Co.,Ltd",
-   "brand_key": "shenzhenhaifuanintelligentmanufacturingcoltd",
+   "brand_key": "shenzhenhaifuanintelligentmanufacturing",
    "core_id": 2511457,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -58955,7 +58985,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haimeilan TechnologyCo,Ltd",
-   "brand_key": "shenzhenhaimeilantechnologycoltd",
+   "brand_key": "shenzhenhaimeilantechnology",
    "core_id": 2857741,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -58985,7 +59015,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haimeilan TechnologyCo,Ltd",
-   "brand_key": "shenzhenhaimeilantechnologycoltd",
+   "brand_key": "shenzhenhaimeilantechnology",
    "core_id": 2865664,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -59015,7 +59045,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haimeilan Technology Co., Ltd",
-   "brand_key": "shenzhenhaimeilantechnologycoltd",
+   "brand_key": "shenzhenhaimeilantechnology",
    "core_id": 2431417,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -59045,7 +59075,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haimeilan Technology Co., Ltd",
-   "brand_key": "shenzhenhaimeilantechnologycoltd",
+   "brand_key": "shenzhenhaimeilantechnology",
    "core_id": 2395755,
    "device_type": "SMARTPHONE",
    "energy_class": "D",
@@ -59075,7 +59105,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haimeilan Technology Co., Ltd",
-   "brand_key": "shenzhenhaimeilantechnologycoltd",
+   "brand_key": "shenzhenhaimeilantechnology",
    "core_id": 2431446,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -59105,7 +59135,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haimeilan Technology Co., Ltd",
-   "brand_key": "shenzhenhaimeilantechnologycoltd",
+   "brand_key": "shenzhenhaimeilantechnology",
    "core_id": 2431439,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -59135,7 +59165,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Haimeilan TechnologyCo,Ltd",
-   "brand_key": "shenzhenhaimeilantechnologycoltd",
+   "brand_key": "shenzhenhaimeilantechnology",
    "core_id": 2853748,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -59165,7 +59195,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Hongmingcheng Technology Co., LTD.",
-   "brand_key": "shenzhenhongmingchengtechnologycoltd",
+   "brand_key": "shenzhenhongmingchengtechnology",
    "core_id": 2796729,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -59195,7 +59225,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Hualing Times Trading Co.,Ltd.",
-   "brand_key": "shenzhenhualingtimestradingcoltd",
+   "brand_key": "shenzhenhualingtimestrading",
    "core_id": 2720930,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -59225,7 +59255,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Huanyu Ruisheng Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenhuanyuruishengelectronictechnologycoltd",
+   "brand_key": "shenzhenhuanyuruishengelectronictechnology",
    "core_id": 2525230,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -59255,7 +59285,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Huowang E-commerce Co., LTD",
-   "brand_key": "shenzhenhuowangecommercecoltd",
+   "brand_key": "shenzhenhuowangecommerce",
    "core_id": 2461964,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -59285,7 +59315,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Huowang E-commerce Co., LTD",
-   "brand_key": "shenzhenhuowangecommercecoltd",
+   "brand_key": "shenzhenhuowangecommerce",
    "core_id": 2826867,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -59315,7 +59345,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Huowang E-commerce Co., LTD",
-   "brand_key": "shenzhenhuowangecommercecoltd",
+   "brand_key": "shenzhenhuowangecommerce",
    "core_id": 2826878,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -59345,7 +59375,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Jiaqi Technology Co., Ltd.",
-   "brand_key": "shenzhenjiaqitechnologycoltd",
+   "brand_key": "shenzhenjiaqitechnology",
    "core_id": 2358435,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -59375,7 +59405,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Jiaqi Technology Co., Ltd.",
-   "brand_key": "shenzhenjiaqitechnologycoltd",
+   "brand_key": "shenzhenjiaqitechnology",
    "core_id": 2360935,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -59405,7 +59435,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Jiaqi Technology Co., Ltd.",
-   "brand_key": "shenzhenjiaqitechnologycoltd",
+   "brand_key": "shenzhenjiaqitechnology",
    "core_id": 2399157,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -59435,7 +59465,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Jiaqi Technology Co., Ltd.",
-   "brand_key": "shenzhenjiaqitechnologycoltd",
+   "brand_key": "shenzhenjiaqitechnology",
    "core_id": 2340127,
    "device_type": "SMARTPHONE",
    "energy_class": "F",
@@ -59465,7 +59495,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Jiaqi Technology Co., Ltd.",
-   "brand_key": "shenzhenjiaqitechnologycoltd",
+   "brand_key": "shenzhenjiaqitechnology",
    "core_id": 2837533,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -59495,7 +59525,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "SHENZHEN JUKWAN TECHNOLOGYCO., LTD",
-   "brand_key": "shenzhenjukwantechnologycoltd",
+   "brand_key": "shenzhenjukwantechnology",
    "core_id": 2437087,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -59525,7 +59555,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Jumper Technology Co.,Ltd.",
-   "brand_key": "shenzhenjumpertechnologycoltd",
+   "brand_key": "shenzhenjumpertechnology",
    "core_id": 2627814,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -59555,7 +59585,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2428840,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -59585,7 +59615,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2440948,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -59615,7 +59645,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2585343,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -59645,7 +59675,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2585392,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -59675,7 +59705,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2585395,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -59705,7 +59735,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2428861,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -59735,7 +59765,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2486910,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -59765,7 +59795,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Juxinhe Technology Co., Ltd.",
-   "brand_key": "shenzhenjuxinhetechnologycoltd",
+   "brand_key": "shenzhenjuxinhetechnology",
    "core_id": 2428856,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -59795,7 +59825,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2400003,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -59825,7 +59855,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399489,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -59855,7 +59885,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399501,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -59885,7 +59915,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399510,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -59915,7 +59945,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399508,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -59945,7 +59975,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399974,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -59975,7 +60005,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2392761,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60005,7 +60035,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2400002,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60035,7 +60065,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399477,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60065,7 +60095,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399384,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60095,7 +60125,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399491,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60125,7 +60155,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399496,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60155,7 +60185,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen KaiDa technology digital co,LTD",
-   "brand_key": "shenzhenkaidatechnologydigitalcoltd",
+   "brand_key": "shenzhenkaidatechnologydigital",
    "core_id": 2399492,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60185,7 +60215,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391490,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60215,7 +60245,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391489,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60245,7 +60275,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391464,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60275,7 +60305,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391462,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60305,7 +60335,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391485,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60335,7 +60365,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391487,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60365,7 +60395,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391465,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60395,7 +60425,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391482,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60425,7 +60455,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391506,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60455,7 +60485,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen kehuitong Technology Co., Ltd.",
-   "brand_key": "shenzhenkehuitongtechnologycoltd",
+   "brand_key": "shenzhenkehuitongtechnology",
    "core_id": 2391507,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60485,7 +60515,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SHENZHEN KENXINDA TECHNOLOGY CO.,LTD",
-   "brand_key": "shenzhenkenxindatechnologycoltd",
+   "brand_key": "shenzhenkenxindatechnology",
    "core_id": 2890354,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -60515,7 +60545,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Kingtex Technology Co.,Ltd",
-   "brand_key": "shenzhenkingtextechnologycoltd",
+   "brand_key": "shenzhenkingtextechnology",
    "core_id": 2411434,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60545,7 +60575,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Kinstone D&T Develop Co., Ltd",
-   "brand_key": "shenzhenkinstonedtdevelopcoltd",
+   "brand_key": "shenzhenkinstonedtdevelop",
    "core_id": 2481976,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60575,7 +60605,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Kinstone D&T Develop Co., Ltd",
-   "brand_key": "shenzhenkinstonedtdevelopcoltd",
+   "brand_key": "shenzhenkinstonedtdevelop",
    "core_id": 2481977,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -60604,12 +60634,12 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "Shenzhen Lagenio Technology Co., Ltd",
-   "brand_key": "shenzhenlageniotechnologycoltd",
-   "core_id": 2729846,
-   "device_type": "SMARTPHONE",
-   "energy_class": "A",
-   "eprel_id": "2727314",
+   "brand": "shenzhenshi langweishun dianzikeji Co.,Ltd",
+   "brand_key": "shenzhenlangweishunelectronictechnology",
+   "core_id": 2376566,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2374135",
    "links": {
     "parts": {
      "kind": "placeholder",
@@ -60624,48 +60654,18 @@
      "url": null
     }
    },
-   "min_years_updates": 6,
-   "model": "Eagle Pro",
+   "min_years_updates": 5,
+   "model": "K708",
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "B",
-   "repairability_index": 3.42,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen Lagenio Technology Co., Ltd",
-   "brand_key": "shenzhenlageniotechnologycoltd",
-   "core_id": 2607090,
-   "device_type": "SMARTPHONE",
-   "energy_class": "A",
-   "eprel_id": "2604644",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "Rhino1 PRO",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.15,
+   "repairability_index": 3.57,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
   },
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Langweishun Electronic Technology Co., Ltd.",
-   "brand_key": "shenzhenlangweishunelectronictechnologycoltd",
+   "brand_key": "shenzhenlangweishunelectronictechnology",
    "core_id": 2919998,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -60695,7 +60695,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Mafengwo Electronic Commerce Platform Co., Ltd.",
-   "brand_key": "shenzhenmafengwoelectroniccommerceplatformcoltd",
+   "brand_key": "shenzhenmafengwoelectroniccommerceplatform",
    "core_id": 2417506,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -60725,7 +60725,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Nanma Technology Co., Ltd",
-   "brand_key": "shenzhennanmatechnologycoltd",
+   "brand_key": "shenzhennanmatechnology",
    "core_id": 2417488,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -60755,7 +60755,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen NST Industry and Trade Co.,Ltd",
-   "brand_key": "shenzhennstindustryandtradecoltd",
+   "brand_key": "shenzhennstindustryandtrade",
    "core_id": 2367948,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -60784,38 +60784,8 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "Shenzhen Peicheng Technology Co.,Ltd",
-   "brand_key": "shenzhenpeichengtechnologycoltd",
-   "core_id": 2389851,
-   "device_type": "TABLET",
-   "energy_class": "C",
-   "eprel_id": "2387426",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "CP20 Pro",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "Shenzhen Pengwaisheng Technology Co., Ltd.",
-   "brand_key": "shenzhenpengwaishengtechnologycoltd",
+   "brand_key": "shenzhenpengwaishengtechnology",
    "core_id": 2743560,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -60845,7 +60815,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Pinjin Technology Co., Ltd.",
-   "brand_key": "shenzhenpinjintechnologycoltd",
+   "brand_key": "shenzhenpinjintechnology",
    "core_id": 2545817,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -60875,7 +60845,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Pinjin Technology Co., Ltd.",
-   "brand_key": "shenzhenpinjintechnologycoltd",
+   "brand_key": "shenzhenpinjintechnology",
    "core_id": 2545876,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -60905,7 +60875,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Pinjin Technology Co., Ltd.",
-   "brand_key": "shenzhenpinjintechnologycoltd",
+   "brand_key": "shenzhenpinjintechnology",
    "core_id": 2545809,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -60935,7 +60905,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "SHENZHEN PLOYER ELECTRONICS CO.,LTD.",
-   "brand_key": "shenzhenployerelectronicscoltd",
+   "brand_key": "shenzhenployerelectronics",
    "core_id": 2815220,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -60965,7 +60935,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "SHENZHEN PLOYER ELECTRONICS CO.,LTD.",
-   "brand_key": "shenzhenployerelectronicscoltd",
+   "brand_key": "shenzhenployerelectronics",
    "core_id": 2815866,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -60995,7 +60965,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SHENZHEN PLOYER ELECTRONICS CO.,LTD",
-   "brand_key": "shenzhenployerelectronicscoltd",
+   "brand_key": "shenzhenployerelectronics",
    "core_id": 2620322,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -61025,7 +60995,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "SHENZHEN PLOYER ELECTRONICS CO.,LTD.",
-   "brand_key": "shenzhenployerelectronicscoltd",
+   "brand_key": "shenzhenployerelectronics",
    "core_id": 2815916,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -61055,7 +61025,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Redbeat Technology Co., LTD",
-   "brand_key": "shenzhenredbeattechnologycoltd",
+   "brand_key": "shenzhenredbeattechnology",
    "core_id": 2508239,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61085,7 +61055,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Redbeat Technology Co., LTD",
-   "brand_key": "shenzhenredbeattechnologycoltd",
+   "brand_key": "shenzhenredbeattechnology",
    "core_id": 2508274,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61115,7 +61085,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Redbeat Technology Co., LTD",
-   "brand_key": "shenzhenredbeattechnologycoltd",
+   "brand_key": "shenzhenredbeattechnology",
    "core_id": 2508211,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61145,7 +61115,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Redbeat Technology Co., LTD",
-   "brand_key": "shenzhenredbeattechnologycoltd",
+   "brand_key": "shenzhenredbeattechnology",
    "core_id": 2508219,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61175,7 +61145,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Redbeat Technology Co., LTD",
-   "brand_key": "shenzhenredbeattechnologycoltd",
+   "brand_key": "shenzhenredbeattechnology",
    "core_id": 2400873,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61205,7 +61175,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Redbeat Technology Co., LTD",
-   "brand_key": "shenzhenredbeattechnologycoltd",
+   "brand_key": "shenzhenredbeattechnology",
    "core_id": 2400964,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -61235,7 +61205,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Redbeat Technology Co., LTD",
-   "brand_key": "shenzhenredbeattechnologycoltd",
+   "brand_key": "shenzhenredbeattechnology",
    "core_id": 2372639,
    "device_type": "SMARTPHONE",
    "energy_class": "D",
@@ -61265,7 +61235,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828441,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61295,7 +61265,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828434,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61325,7 +61295,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2440521,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61355,7 +61325,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828450,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61385,7 +61355,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828470,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61415,7 +61385,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828455,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61445,7 +61415,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828468,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61475,7 +61445,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2440523,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61505,7 +61475,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828427,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61535,7 +61505,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2440568,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61565,7 +61535,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828452,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61595,7 +61565,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2683489,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -61625,7 +61595,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828439,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61655,7 +61625,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Rongfengyuan Technology Co., Ltd.",
-   "brand_key": "shenzhenrongfengyuantechnologycoltd",
+   "brand_key": "shenzhenrongfengyuantechnology",
    "core_id": 2828444,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -61685,7 +61655,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Shengle  digital Technology  Co.,Ltd",
-   "brand_key": "shenzhenshengledigitaltechnologycoltd",
+   "brand_key": "shenzhenshengledigitaltechnology",
    "core_id": 2433979,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -61715,7 +61685,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Shengle  digital Technology  Co.,Ltd",
-   "brand_key": "shenzhenshengledigitaltechnologycoltd",
+   "brand_key": "shenzhenshengledigitaltechnology",
    "core_id": 2433988,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -61745,7 +61715,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "ShenzhenshihongxiangxinxingkejiColtd",
-   "brand_key": "shenzhenshihongxiangxinxingkejicoltd",
+   "brand_key": "shenzhenshihongxiangxinxingkeji",
    "core_id": 2437455,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -61775,7 +61745,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "ShenzhenshihongxiangxinxingkejiColtd",
-   "brand_key": "shenzhenshihongxiangxinxingkejicoltd",
+   "brand_key": "shenzhenshihongxiangxinxingkeji",
    "core_id": 2558449,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -61805,7 +61775,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "ShenzhenshihongxiangxinxingkejiColtd",
-   "brand_key": "shenzhenshihongxiangxinxingkejicoltd",
+   "brand_key": "shenzhenshihongxiangxinxingkeji",
    "core_id": 2437460,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -61831,36 +61801,6 @@
    "repairability_index": 3.57,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "shenzhenshi langweishun dianzikeji Co.,Ltd",
-   "brand_key": "shenzhenshilangweishundianzikejicoltd",
-   "core_id": 2376566,
-   "device_type": "TABLET",
-   "energy_class": "F",
-   "eprel_id": "2374135",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "K708",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.57,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
   },
   {
    "battery_user_replaceable": false,
@@ -61895,7 +61835,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhenshi Oukaitaibo Technology Co Ltd",
-   "brand_key": "shenzhenshioukaitaibotechnologycoltd",
+   "brand_key": "shenzhenshioukaitaibotechnology",
    "core_id": 2768863,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -61955,7 +61895,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhenshi yingjie Digital Technology Co., LTD",
-   "brand_key": "shenzhenshiyingjiedigitaltechnologycoltd",
+   "brand_key": "shenzhenshiyingjiedigitaltechnology",
    "core_id": 2398311,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -61985,7 +61925,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhenshizhibochuangtongxinjishu Co., Ltd.",
-   "brand_key": "shenzhenshizhibochuangtongxinjishucoltd",
+   "brand_key": "shenzhenshizhibochuangtongxinjishu",
    "core_id": 2805134,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -62015,7 +61955,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tailefeng Communications Co., Ltd.",
-   "brand_key": "shenzhentailefengcommunicationscoltd",
+   "brand_key": "shenzhentailefengcommunications",
    "core_id": 2838028,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -62045,7 +61985,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tailefeng Communications Co., Ltd.",
-   "brand_key": "shenzhentailefengcommunicationscoltd",
+   "brand_key": "shenzhentailefengcommunications",
    "core_id": 2834801,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -62075,7 +62015,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tailongfeng Communication Co., Ltd.",
-   "brand_key": "shenzhentailongfengcommunicationcoltd",
+   "brand_key": "shenzhentailongfengcommunication",
    "core_id": 2647860,
    "device_type": "SMARTPHONE",
    "energy_class": "D",
@@ -62105,7 +62045,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tailongfeng Communication Co., Ltd.",
-   "brand_key": "shenzhentailongfengcommunicationcoltd",
+   "brand_key": "shenzhentailongfengcommunication",
    "core_id": 2647434,
    "device_type": "SMARTPHONE",
    "energy_class": "D",
@@ -62135,7 +62075,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tailongfeng Communication Co., Ltd.",
-   "brand_key": "shenzhentailongfengcommunicationcoltd",
+   "brand_key": "shenzhentailongfengcommunication",
    "core_id": 2647859,
    "device_type": "SMARTPHONE",
    "energy_class": "D",
@@ -62165,7 +62105,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tailongfeng Communication Co., Ltd.",
-   "brand_key": "shenzhentailongfengcommunicationcoltd",
+   "brand_key": "shenzhentailongfengcommunication",
    "core_id": 2647810,
    "device_type": "SMARTPHONE",
    "energy_class": "D",
@@ -62195,7 +62135,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SHENZHEN TENG HAO DAINDUSTRIAL Co..Ltd",
-   "brand_key": "shenzhentenghaodaindustrialcoltd",
+   "brand_key": "shenzhentenghaodaindustrial",
    "core_id": 2592534,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -62225,7 +62165,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tenxinbona Technology Co., Ltd",
-   "brand_key": "shenzhentenxinbonatechnologycoltd",
+   "brand_key": "shenzhentenxinbonatechnology",
    "core_id": 2900453,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -62255,7 +62195,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Tuohai Times Technology Co., Ltd.",
-   "brand_key": "shenzhentuohaitimestechnologycoltd",
+   "brand_key": "shenzhentuohaitimestechnology",
    "core_id": 2442534,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -62285,7 +62225,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Tuohai Times Technology Co., Ltd.",
-   "brand_key": "shenzhentuohaitimestechnologycoltd",
+   "brand_key": "shenzhentuohaitimestechnology",
    "core_id": 2442540,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -62315,7 +62255,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tuohai Times Technology Co., Ltd.",
-   "brand_key": "shenzhentuohaitimestechnologycoltd",
+   "brand_key": "shenzhentuohaitimestechnology",
    "core_id": 2395833,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -62345,7 +62285,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Tuohai Times Technology Co., Ltd.",
-   "brand_key": "shenzhentuohaitimestechnologycoltd",
+   "brand_key": "shenzhentuohaitimestechnology",
    "core_id": 2442515,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -62375,7 +62315,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Tuohai Times Technology Co., Ltd.",
-   "brand_key": "shenzhentuohaitimestechnologycoltd",
+   "brand_key": "shenzhentuohaitimestechnology",
    "core_id": 2385644,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -62405,7 +62345,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "Shenzhen Tuohai Times Technology Co., Ltd.",
-   "brand_key": "shenzhentuohaitimestechnologycoltd",
+   "brand_key": "shenzhentuohaitimestechnology",
    "core_id": 2442477,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -62434,68 +62374,8 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "ShenZhen Viqee Technology Co., Ltd",
-   "brand_key": "shenzhenviqeetechnologycoltd",
-   "core_id": 2585297,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2582886",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "S25 Ultra",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.86,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "ShenZhen Viqee Technology Co., Ltd",
-   "brand_key": "shenzhenviqeetechnologycoltd",
-   "core_id": 2585292,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2582880",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "S26 Ultra",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.86,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "Shenzhen Viwoods Technology & Design Co., Ltd.",
-   "brand_key": "shenzhenviwoodstechnologydesigncoltd",
+   "brand_key": "shenzhenviwoodstechnologydesign",
    "core_id": 2915402,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -62525,7 +62405,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Viwoods Technology & Design Co., Ltd.",
-   "brand_key": "shenzhenviwoodstechnologydesigncoltd",
+   "brand_key": "shenzhenviwoodstechnologydesign",
    "core_id": 2911062,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -62555,7 +62435,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Viwoods Technology & Design Co., Ltd.",
-   "brand_key": "shenzhenviwoodstechnologydesigncoltd",
+   "brand_key": "shenzhenviwoodstechnologydesign",
    "core_id": 2915390,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -62585,7 +62465,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Viwoods Technology & Design Co., Ltd.",
-   "brand_key": "shenzhenviwoodstechnologydesigncoltd",
+   "brand_key": "shenzhenviwoodstechnologydesign",
    "core_id": 2911046,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -62615,7 +62495,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Wufang Technology Co., Ltd.",
-   "brand_key": "shenzhenwufangtechnologycoltd",
+   "brand_key": "shenzhenwufangtechnology",
    "core_id": 2558553,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -62645,7 +62525,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Xindali Technology Co.,Ltd",
-   "brand_key": "shenzhenxindalitechnologycoltd",
+   "brand_key": "shenzhenxindalitechnology",
    "core_id": 2406892,
    "device_type": "SMARTPHONE",
    "energy_class": "E",
@@ -62675,7 +62555,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Xindali Technology Co., LTD",
-   "brand_key": "shenzhenxindalitechnologycoltd",
+   "brand_key": "shenzhenxindalitechnology",
    "core_id": 2375301,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -62705,7 +62585,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen xinjihui e-commerce Co., LTd",
-   "brand_key": "shenzhenxinjihuiecommercecoltd",
+   "brand_key": "shenzhenxinjihuiecommerce",
    "core_id": 2474314,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -62735,7 +62615,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen xinjihui e-commerce Co., LTd",
-   "brand_key": "shenzhenxinjihuiecommercecoltd",
+   "brand_key": "shenzhenxinjihuiecommerce",
    "core_id": 2474319,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -62765,7 +62645,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen xinjihui e-commerce Co., LTd",
-   "brand_key": "shenzhenxinjihuiecommercecoltd",
+   "brand_key": "shenzhenxinjihuiecommerce",
    "core_id": 2437542,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -62795,7 +62675,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Xin times chain technology Co.,LTD",
-   "brand_key": "shenzhenxintimeschaintechnologycoltd",
+   "brand_key": "shenzhenxintimeschaintechnology",
    "core_id": 2449166,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -62825,7 +62705,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Xin times chain technology Co.,LTD",
-   "brand_key": "shenzhenxintimeschaintechnologycoltd",
+   "brand_key": "shenzhenxintimeschaintechnology",
    "core_id": 2803935,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -62855,7 +62735,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Xunjia E-commerce Co.,Ltd",
-   "brand_key": "shenzhenxunjiaecommercecoltd",
+   "brand_key": "shenzhenxunjiaecommerce",
    "core_id": 2385702,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -62885,7 +62765,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Xunjia E-commerce Co.,Ltd",
-   "brand_key": "shenzhenxunjiaecommercecoltd",
+   "brand_key": "shenzhenxunjiaecommerce",
    "core_id": 2354831,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -62915,7 +62795,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Xunxinming Technology Co., Ltd.",
-   "brand_key": "shenzhenxunxinmingtechnologycoltd",
+   "brand_key": "shenzhenxunxinmingtechnology",
    "core_id": 2440012,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -62945,7 +62825,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yikeyou Electronics Technology Co., Ltd.",
-   "brand_key": "shenzhenyikeyouelectronicstechnologycoltd",
+   "brand_key": "shenzhenyikeyouelectronicstechnology",
    "core_id": 2388640,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -62975,7 +62855,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902498,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63005,7 +62885,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902500,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63035,7 +62915,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902465,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63065,7 +62945,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902631,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -63095,7 +62975,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902744,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63125,7 +63005,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902493,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63155,7 +63035,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902518,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63185,7 +63065,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902616,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -63215,7 +63095,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902651,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -63245,7 +63125,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902707,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -63275,7 +63155,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902729,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63305,7 +63185,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902508,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63335,7 +63215,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902504,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63365,7 +63245,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902505,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63395,7 +63275,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902535,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63425,7 +63305,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingxing Electronics Co., Ltd",
-   "brand_key": "shenzhenyingxingelectronicscoltd",
+   "brand_key": "shenzhenyingxingelectronics",
    "core_id": 2902538,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63455,7 +63335,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562189,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63485,7 +63365,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562190,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63515,7 +63395,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562192,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63545,7 +63425,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562193,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63575,7 +63455,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co, Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2887894,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63605,7 +63485,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2891130,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63635,7 +63515,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co, Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2887899,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63665,7 +63545,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2891132,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63695,7 +63575,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562188,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63725,7 +63605,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562187,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63755,7 +63635,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562175,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63785,7 +63665,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562185,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63815,7 +63695,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562183,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63845,7 +63725,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562184,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63875,7 +63755,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562161,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63905,7 +63785,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yingzhi Technology Co., Ltd.",
-   "brand_key": "shenzhenyingzhitechnologycoltd",
+   "brand_key": "shenzhenyingzhitechnology",
    "core_id": 2562194,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -63935,7 +63815,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yishunxing Technology Co.，Ltd",
-   "brand_key": "shenzhenyishunxingtechnologycoltd",
+   "brand_key": "shenzhenyishunxingtechnology",
    "core_id": 2418032,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -63965,7 +63845,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SHENZHEN YNC ELECTRONIC CO., LTD",
-   "brand_key": "shenzhenyncelectroniccoltd",
+   "brand_key": "shenzhenyncelectronic",
    "core_id": 2874720,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -63995,7 +63875,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youchuang Cloud Technology Co., Ltd",
-   "brand_key": "shenzhenyouchuangcloudtechnologycoltd",
+   "brand_key": "shenzhenyouchuangcloudtechnology",
    "core_id": 2487661,
    "device_type": "TABLET",
    "energy_class": "C",
@@ -64025,7 +63905,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2485919,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64055,7 +63935,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2485894,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64085,7 +63965,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387771,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64115,7 +63995,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2485931,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64145,7 +64025,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387754,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64175,7 +64055,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387764,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64205,7 +64085,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387760,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64235,7 +64115,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387775,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64265,7 +64145,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387768,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64295,7 +64175,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387776,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64325,7 +64205,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387719,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64355,7 +64235,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Youhengxing Technology Co., Ltd.",
-   "brand_key": "shenzhenyouhengxingtechnologycoltd",
+   "brand_key": "shenzhenyouhengxingtechnology",
    "core_id": 2387779,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64385,7 +64265,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SHENZHEN YUNJI INTELLIGENT TECHNOLOGY CO.,LTD",
-   "brand_key": "shenzhenyunjiintelligenttechnologycoltd",
+   "brand_key": "shenzhenyunjiintelligenttechnology",
    "core_id": 2770830,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -64415,7 +64295,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SHENZHEN YUNJI INTELLIGENT TECHNOLOGY CO.,LTD",
-   "brand_key": "shenzhenyunjiintelligenttechnologycoltd",
+   "brand_key": "shenzhenyunjiintelligenttechnology",
    "core_id": 2770835,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -64445,7 +64325,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Yutianhuayang Technology Co.",
-   "brand_key": "shenzhenyutianhuayangtechnologyco",
+   "brand_key": "shenzhenyutianhuayangtechnology",
    "core_id": 2502790,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64475,7 +64355,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zhenshang Youxuan Media Co., LTD",
-   "brand_key": "shenzhenzhenshangyouxuanmediacoltd",
+   "brand_key": "shenzhenzhenshangyouxuanmedia",
    "core_id": 2467615,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64505,7 +64385,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zhong Qing Chuang Technology Co.,Ltd",
-   "brand_key": "shenzhenzhongqingchuangtechnologycoltd",
+   "brand_key": "shenzhenzhongqingchuangtechnology",
    "core_id": 2552202,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -64535,7 +64415,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2737517,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64565,7 +64445,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2792414,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64595,7 +64475,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2792417,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -64625,7 +64505,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2792390,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64655,7 +64535,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2403135,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64685,7 +64565,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2824892,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64715,7 +64595,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2798735,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64745,7 +64625,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2883157,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64775,7 +64655,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnologycoltd",
+   "brand_key": "shenzhenzuomengtechnology",
    "core_id": 2883160,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64805,7 +64685,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SICHUAN SOUTHWEST PROSPERITY COMMUNICATION TECHNOLOGY LIMITED",
-   "brand_key": "sichuansouthwestprosperitycommunicationtechnologylimited",
+   "brand_key": "sichuansouthwestprosperitycommunicationtechnology",
    "core_id": 2433148,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64835,7 +64715,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SICHUAN SOUTHWEST PROSPERITY COMMUNICATION TECHNOLOGY LIMITED",
-   "brand_key": "sichuansouthwestprosperitycommunicationtechnologylimited",
+   "brand_key": "sichuansouthwestprosperitycommunicationtechnology",
    "core_id": 2433145,
    "device_type": "SMARTPHONE",
    "energy_class": "E",
@@ -64865,7 +64745,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SICHUAN SOUTHWEST PROSPERITY COMMUNICATION TECHNOLOGY LIMITED",
-   "brand_key": "sichuansouthwestprosperitycommunicationtechnologylimited",
+   "brand_key": "sichuansouthwestprosperitycommunicationtechnology",
    "core_id": 2433146,
    "device_type": "SMARTPHONE",
    "energy_class": "E",
@@ -64895,7 +64775,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SICHUAN SOUTHWEST PROSPERITY COMMUNICATION TECHNOLOGY LIMITED",
-   "brand_key": "sichuansouthwestprosperitycommunicationtechnologylimited",
+   "brand_key": "sichuansouthwestprosperitycommunicationtechnology",
    "core_id": 2433131,
    "device_type": "SMARTPHONE",
    "energy_class": "C",
@@ -64955,7 +64835,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SMARTCN LIMITED",
-   "brand_key": "smartcnlimited",
+   "brand_key": "smartcn",
    "core_id": 2395157,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -64985,7 +64865,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SMARTCN LIMITED",
-   "brand_key": "smartcnlimited",
+   "brand_key": "smartcn",
    "core_id": 2394495,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -65015,7 +64895,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SMARTCN LIMITED",
-   "brand_key": "smartcnlimited",
+   "brand_key": "smartcn",
    "core_id": 2394614,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -65045,7 +64925,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "SMARTCN LIMITED",
-   "brand_key": "smartcnlimited",
+   "brand_key": "smartcn",
    "core_id": 2395155,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -65405,7 +65285,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Solana Mobile lnc.",
-   "brand_key": "solanamobilelnc",
+   "brand_key": "solana",
    "core_id": 2385534,
    "device_type": "SMARTPHONE",
    "energy_class": "E",
@@ -65645,7 +65525,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "South Holdings Technology Co., Limited",
-   "brand_key": "southholdingstechnologycolimited",
+   "brand_key": "southholdingstechnology",
    "core_id": 2551665,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -68555,7 +68435,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Telcos s. r. o.",
-   "brand_key": "telcossro",
+   "brand_key": "telcos",
    "core_id": 2371835,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -68585,7 +68465,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Telcos s. r. o.",
-   "brand_key": "telcossro",
+   "brand_key": "telcos",
    "core_id": 2393550,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -68615,7 +68495,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Telcos s. r. o.",
-   "brand_key": "telcossro",
+   "brand_key": "telcos",
    "core_id": 2393567,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -68645,7 +68525,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Telcos s. r. o.",
-   "brand_key": "telcossro",
+   "brand_key": "telcos",
    "core_id": 2393552,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -68675,7 +68555,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Telcos s. r. o.",
-   "brand_key": "telcossro",
+   "brand_key": "telcos",
    "core_id": 2706831,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -68705,7 +68585,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Telcos s. r. o.",
-   "brand_key": "telcossro",
+   "brand_key": "telcos",
    "core_id": 2706878,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -68735,7 +68615,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Telcos s. r. o.",
-   "brand_key": "telcossro",
+   "brand_key": "telcos",
    "core_id": 2706869,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -69005,7 +68885,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "TIANSHI DIGITAL TECHNOLOGY DEVELOPMENT LIMITED",
-   "brand_key": "tianshidigitaltechnologydevelopmentlimited",
+   "brand_key": "tianshidigitaltechnologydevelopment",
    "core_id": 2474517,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -69275,7 +69155,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Toshiba Global Commerce Solutions, Inc.",
-   "brand_key": "toshibaglobalcommercesolutionsinc",
+   "brand_key": "toshibaglobalcommercesolutions",
    "core_id": 2594888,
    "device_type": "SMARTPHONE",
    "energy_class": "G",
@@ -69305,7 +69185,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Toshiba Global Commerce Solutions, Inc.",
-   "brand_key": "toshibaglobalcommercesolutionsinc",
+   "brand_key": "toshibaglobalcommercesolutions",
    "core_id": 2594883,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -69395,7 +69275,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "TPV Audio and Visual Technology (Shenzhen) Co., Ltd.",
-   "brand_key": "tpvaudioandvisualtechnologyshenzhencoltd",
+   "brand_key": "tpvaudioandvisualtechnologyshenzhen",
    "core_id": 2568363,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -69425,7 +69305,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "TPV Audio and Visual Technology (Shenzhen) Co., Ltd.",
-   "brand_key": "tpvaudioandvisualtechnologyshenzhencoltd",
+   "brand_key": "tpvaudioandvisualtechnologyshenzhen",
    "core_id": 2568364,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -69455,7 +69335,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "TPV Audio and Visual Technology (Shenzhen) Co., Ltd.",
-   "brand_key": "tpvaudioandvisualtechnologyshenzhencoltd",
+   "brand_key": "tpvaudioandvisualtechnologyshenzhen",
    "core_id": 2568365,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -72514,6 +72394,66 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "VALE GmbH",
+   "brand_key": "vale",
+   "core_id": 2427309,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2424916",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "V10A-4128",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.4,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "VALE GmbH",
+   "brand_key": "vale",
+   "core_id": 2427310,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2424918",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "V10A-464",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.4,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "VALE",
    "brand_key": "vale",
    "core_id": 2440845,
@@ -72690,66 +72630,6 @@
    "repairability_class": "B",
    "repairability_index": 3.89,
    "spare_part_score": "PRIORITY",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "VALE GmbH",
-   "brand_key": "valegmbh",
-   "core_id": 2427309,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2424916",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "V10A-4128",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.4,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "VALE GmbH",
-   "brand_key": "valegmbh",
-   "core_id": 2427310,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2424918",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "V10A-464",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.4,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
   },
   {
@@ -73085,7 +72965,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Vekfu1PC",
-   "brand_key": "vekfu1pc",
+   "brand_key": "vekfulpc",
    "core_id": 2396012,
    "device_type": "TABLET",
    "energy_class": "D",
@@ -73354,6 +73234,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "ShenZhen Viqee Technology Co., Ltd",
+   "brand_key": "viqee",
+   "core_id": 2585297,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2582886",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "S25 Ultra",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.86,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
+   "version": 2
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "VIQEE",
    "brand_key": "viqee",
    "core_id": 2584770,
@@ -73381,6 +73291,36 @@
    "repairability_index": 3.74,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 3
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ShenZhen Viqee Technology Co., Ltd",
+   "brand_key": "viqee",
+   "core_id": 2585292,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2582880",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "S26 Ultra",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.86,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
+   "version": 2
   },
   {
    "battery_user_replaceable": true,
@@ -74495,7 +74435,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "WiseQ B.V.",
-   "brand_key": "wiseqbv",
+   "brand_key": "wiseq",
    "core_id": 2789440,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -74823,6 +74763,36 @@
    "version": 1
   },
   {
+   "battery_user_replaceable": true,
+   "brand": "Xiaomi Communications Co., Ltd.",
+   "brand_key": "xiaomi",
+   "core_id": 2543115,
+   "device_type": "SMARTPHONE",
+   "energy_class": "D",
+   "eprel_id": "2540688",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "2409BRN2CL2409BRN2CA",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.67,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
    "battery_user_replaceable": false,
    "brand": "XIAOMI",
    "brand_key": "xiaomi",
@@ -75090,36 +75060,6 @@
    "repairability_class": "C",
    "repairability_index": 2.63,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": true,
-   "brand": "Xiaomi Communications Co., Ltd.",
-   "brand_key": "xiaomicommunicationscoltd",
-   "core_id": 2543115,
-   "device_type": "SMARTPHONE",
-   "energy_class": "D",
-   "eprel_id": "2540688",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "2409BRN2CL2409BRN2CA",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.67,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
   },
   {
@@ -75695,7 +75635,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "YUNSHENG TECHNOLOGY (HK) LIMITED",
-   "brand_key": "yunshengtechnologyhklimited",
+   "brand_key": "yunshengtechnologyhk",
    "core_id": 2894157,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -75725,7 +75665,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "YUNSHENG TECHNOLOGY (HK ) LIMITED",
-   "brand_key": "yunshengtechnologyhklimited",
+   "brand_key": "yunshengtechnologyhk",
    "core_id": 2895057,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -75755,7 +75695,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "YUNSHENG TECHNOLOGY (HK) LIMITED",
-   "brand_key": "yunshengtechnologyhklimited",
+   "brand_key": "yunshengtechnologyhk",
    "core_id": 2894163,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -75785,7 +75725,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "YUNSHENG TECHNOLOGY (HK) LIMITED",
-   "brand_key": "yunshengtechnologyhklimited",
+   "brand_key": "yunshengtechnologyhk",
    "core_id": 2894161,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -75815,7 +75755,7 @@
   {
    "battery_user_replaceable": true,
    "brand": "YUNSHENG TECHNOLOGY (HK ) LIMITED",
-   "brand_key": "yunshengtechnologyhklimited",
+   "brand_key": "yunshengtechnologyhk",
    "core_id": 2895078,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -75905,7 +75845,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Zhixing Technology (Shenzhen)Co.,Ltd",
-   "brand_key": "zhixingtechnologyshenzhencoltd",
+   "brand_key": "zhixingtechnologyshenzhen",
    "core_id": 2618437,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -75935,7 +75875,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Zhixing Technology (Shenzhen)Co.,Ltd",
-   "brand_key": "zhixingtechnologyshenzhencoltd",
+   "brand_key": "zhixingtechnologyshenzhen",
    "core_id": 2607170,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -75965,7 +75905,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Zhixing Technology (Shenzhen) Co., Ltd",
-   "brand_key": "zhixingtechnologyshenzhencoltd",
+   "brand_key": "zhixingtechnologyshenzhen",
    "core_id": 2697114,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -75995,7 +75935,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Zhixing Technology (Shenzhen)Co.,Ltd",
-   "brand_key": "zhixingtechnologyshenzhencoltd",
+   "brand_key": "zhixingtechnologyshenzhen",
    "core_id": 2607158,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -76025,7 +75965,7 @@
   {
    "battery_user_replaceable": false,
    "brand": "Zhongke Microelectronics Technology (Shenzhen) Co., LTD",
-   "brand_key": "zhongkemicroelectronicstechnologyshenzhencoltd",
+   "brand_key": "zhongkemicroelectronicstechnologyshenzhen",
    "core_id": 2658365,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -76623,6 +76563,6 @@
    "version": 2
   }
  ],
- "reported_size": 2554,
+ "reported_size": 2552,
  "source": "EPREL, https://eprel.ec.europa.eu/"
 }
