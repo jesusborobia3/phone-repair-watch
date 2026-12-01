@@ -22,8 +22,9 @@ KIND_LABEL = {
     "placeholder": "Placeholder (/, -, N/A)", "empty": "Empty", "other": "Other text",
 }
 STATE_LABEL = {
-    "ok": "opens", "not_found": "404", "blocked": "not verifiable", "http_error": "HTTP error",
-    "unreachable": "no response", "unchecked": "not checked yet",
+    "ok": "opens", "not_found": "Broken link (404)", "blocked": "not verifiable",
+    "http_error": "Broken link (HTTP error)", "unreachable": "Broken link (no response)",
+    "unchecked": "not checked yet",
     "unconfirmed": "failed once, recheck pending",
 }
 LINK_LABEL = {"prices": "Spare-part prices", "repair": "Repair instructions", "parts": "Parts availability"}
