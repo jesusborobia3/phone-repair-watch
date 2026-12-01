@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-11-30T16:53:16Z",
- "raw_hits": 2552,
+ "fetched_at": "2026-12-01T23:50:43Z",
+ "raw_hits": 2551,
  "records": [
   {
    "battery_user_replaceable": false,
@@ -61746,36 +61746,6 @@
    "battery_user_replaceable": false,
    "brand": "ShenzhenshihongxiangxinxingkejiColtd",
    "brand_key": "shenzhenshihongxiangxinxingkeji",
-   "core_id": 2558449,
-   "device_type": "TABLET",
-   "energy_class": "B",
-   "eprel_id": "2556021",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 6,
-   "model": "F13",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3.63,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "ShenzhenshihongxiangxinxingkejiColtd",
-   "brand_key": "shenzhenshihongxiangxinxingkeji",
    "core_id": 2437460,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -76563,6 +76533,6 @@
    "version": 2
   }
  ],
- "reported_size": 2552,
+ "reported_size": 2551,
  "source": "EPREL, https://eprel.ec.europa.eu/"
 }
