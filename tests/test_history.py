@@ -16,6 +16,11 @@ def snap(d, name, fetched_at, recs):
     return p
 
 
+
+def _read(path):
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
 class HistoryTest(unittest.TestCase):
     def test_iso_week(self):
         self.assertEqual(iso_week("2026-11-27T22:00:00Z"), "2026-W48")
@@ -70,10 +75,10 @@ class BuildWithHistoryTest(unittest.TestCase):
             record(s2, h)
             out = os.path.join(d, "site")
             build(s2, out, None, h)
-            index = open(os.path.join(out, "index.html")).read()
+            index = _read(os.path.join(out, "index.html"))
             self.assertIn("Week Δ", index)
             self.assertIn("<td>+33.3</td>", index)
-            self.assertIn("<polyline", open(os.path.join(out, "brand/acme.html")).read())
+            self.assertIn("<polyline", _read(os.path.join(out, "brand/acme.html")))
             self.assertEqual(len(json.load(open(os.path.join(out, "data/history.json")))), 2)
 
     def test_no_history_no_delta_column(self):
@@ -81,7 +86,7 @@ class BuildWithHistoryTest(unittest.TestCase):
             s = snap(d, "1.json", "2026-11-27T00:00:00Z", [rec("Acme", ("url",) * 3)])
             out = os.path.join(d, "site")
             build(s, out, None, os.path.join(d, "missing"))
-            index = open(os.path.join(out, "index.html")).read()
+            index = _read(os.path.join(out, "index.html"))
             self.assertNotIn("Week Δ", index)
             self.assertNotIn("<svg", index)
             self.assertFalse(os.path.exists(os.path.join(out, "data/history.json")))

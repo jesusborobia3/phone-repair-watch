@@ -10,6 +10,11 @@ from prw.brands import brand_key
 from prw.build import build
 
 
+
+def _read(path):
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
 class BrandKeyTest(unittest.TestCase):
     def test_case_punctuation_and_legal_suffix(self):
         self.assertEqual(brand_key("Shenzhen Haimeilan TechnologyCo,Ltd"),
@@ -135,10 +140,10 @@ class AggregateChecksTest(unittest.TestCase):
             json.dump({"fetched_at": "2026-11-27T00:00:00Z", "source": "EPREL", "records": records}, open(snap, "w"))
             json.dump({"updated_at": "2026-11-28T00:00:00Z", "checked": checks}, open(chk, "w"))
             build(snap, d + "/site", chk)
-            index = open(d + "/site/index.html").read()
+            index = _read(d + "/site/index.html")
             self.assertIn("All three open", index)
             self.assertIn("links checked 2026-11-28", index)
-            page = open(d + "/site/brand/acme.html").read()
+            page = _read(d + "/site/brand/acme.html")
             self.assertIn('href="https://dead.test/" rel="nofollow noopener">URL</a> '
                           '<span class="st st-not_found">Broken link (404)</span></td>', page)
             self.assertEqual(page.count("Broken link"), 1)

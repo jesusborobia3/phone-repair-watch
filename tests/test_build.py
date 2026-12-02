@@ -16,6 +16,11 @@ def rec(brand, kinds, idx=3.0, dtype="SMARTPHONE", eid="1", model="M"):
             "battery_user_replaceable": False}
 
 
+
+def _read(path):
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
 class AggregateTest(unittest.TestCase):
     def setUp(self):
         self.recs = [
@@ -62,8 +67,8 @@ class BuildTest(unittest.TestCase):
             for name in ("index.html", "tablets.html", "about.html", "style.css", "sort.js",
                          "data/brands.json", "brand/evilscript.html", "brand/acme.html"):
                 self.assertTrue(os.path.exists(os.path.join(out, name)), name)
-            index = open(os.path.join(out, "index.html")).read()
-            page = open(os.path.join(out, "brand/evilscript.html")).read()
+            index = _read(os.path.join(out, "index.html"))
+            page = _read(os.path.join(out, "brand/evilscript.html"))
             self.assertNotIn("<script>alert", index)
             self.assertNotIn("Evil<script>", index)
             self.assertIn("Evil&lt;script&gt;", index)
@@ -79,7 +84,7 @@ class BuildTest(unittest.TestCase):
             for root, _, files in os.walk(d + "/site"):
                 for fn in files:
                     if fn.endswith((".html", ".json")):
-                        self.assertNotIn("@", open(os.path.join(root, fn), encoding="utf-8").read(), fn)
+                        self.assertNotIn("@", _read(os.path.join(root, fn)), fn)
 
 
 if __name__ == "__main__":
