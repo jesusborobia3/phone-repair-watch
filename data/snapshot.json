@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-01T23:50:43Z",
- "raw_hits": 2551,
+ "fetched_at": "2026-12-07T16:57:26Z",
+ "raw_hits": 2565,
  "records": [
   {
    "battery_user_replaceable": false,
@@ -2616,36 +2616,6 @@
    "battery_user_replaceable": false,
    "brand": "Ainmel",
    "brand_key": "ainmel",
-   "core_id": 2444905,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2442483",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "G9",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.54,
-   "spare_part_score": "PRIORITY",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Ainmel",
-   "brand_key": "ainmel",
    "core_id": 2395745,
    "device_type": "TABLET",
    "energy_class": "G",
@@ -2886,6 +2856,36 @@
    "battery_user_replaceable": false,
    "brand": "ALLDOCUBE",
    "brand_key": "alldocube",
+   "core_id": 2924339,
+   "device_type": "TABLET",
+   "energy_class": "D",
+   "eprel_id": "2921522",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.51cube.com"
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.51cube.com"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "T1057",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.56,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ALLDOCUBE",
+   "brand_key": "alldocube",
    "core_id": 2416110,
    "device_type": "TABLET",
    "energy_class": "E",
@@ -2939,6 +2939,36 @@
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "B",
    "repairability_index": 3.37,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ALLDOCUBE",
+   "brand_key": "alldocube",
+   "core_id": 2924293,
+   "device_type": "TABLET",
+   "energy_class": "D",
+   "eprel_id": "2921476",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.51cube.com"
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.51cube.com"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "T1161S",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.56,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
   },
@@ -10116,6 +10146,36 @@
    "battery_user_replaceable": false,
    "brand": "Blackview",
    "brand_key": "blackview",
+   "core_id": 2921986,
+   "device_type": "TABLET",
+   "energy_class": "D",
+   "eprel_id": "2919182",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.blackview.hk"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.blackview.hk"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.blackview.hk"
+    }
+   },
+   "min_years_updates": 6,
+   "model": "MEGA 10",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.61,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Blackview",
+   "brand_key": "blackview",
    "core_id": 2584224,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -14703,6 +14763,36 @@
    "version": 2
   },
   {
+   "battery_user_replaceable": false,
+   "brand": "CROSSCALL",
+   "brand_key": "crosscall",
+   "core_id": 2882837,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2880077",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.crosscall.com/collections/pieces-detachees"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.crosscall.com/collections/pieces-detachees"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.crosscall.com/pages/manuels-d-utilisation"
+    }
+   },
+   "min_years_updates": 6,
+   "model": "CORE-X7",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "A",
+   "repairability_index": 4.14,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
    "battery_user_replaceable": true,
    "brand": "CROSSCALL",
    "brand_key": "crosscall",
@@ -16106,6 +16196,36 @@
    },
    "min_years_updates": 5,
    "model": "DSlide 117",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.96,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "DANEW",
+   "brand_key": "danew",
+   "core_id": 2915709,
+   "device_type": "TABLET",
+   "energy_class": "D",
+   "eprel_id": "2912932",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://danew.fr/produit/dslide-117_v2/"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://danew.fr/produit/dslide-117_v2/"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://danew.fr/produit/dslide-117_v2/"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "DSlide 117 V2",
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "C",
    "repairability_index": 2.96,
@@ -31083,6 +31203,36 @@
    "version": 1
   },
   {
+   "battery_user_replaceable": false,
+   "brand": "invens",
+   "brand_key": "invens",
+   "core_id": 2925661,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2922844",
+   "links": {
+    "parts": {
+     "kind": "manual",
+     "url": null
+    },
+    "prices": {
+     "kind": "manual",
+     "url": null
+    },
+    "repair": {
+     "kind": "manual",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "NOTE 18P",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.55,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
    "battery_user_replaceable": true,
    "brand": "invens",
    "brand_key": "invens",
@@ -33636,6 +33786,36 @@
    "battery_user_replaceable": false,
    "brand": "Lenovo",
    "brand_key": "lenovo",
+   "core_id": 2875642,
+   "device_type": "TABLET",
+   "energy_class": "D",
+   "eprel_id": "2872867",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://support.lenovo.com/us/en/solutions/HT515951"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://support.lenovo.com/us/en/solutions/HT515951"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://support.lenovo.com/us/en/solutions/HT515951"
+    }
+   },
+   "min_years_updates": 7,
+   "model": "Idea Tab One (TB312FU)",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "A",
+   "repairability_index": 4.06,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Lenovo",
+   "brand_key": "lenovo",
    "core_id": 2404902,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -33929,6 +34109,36 @@
    "repair_info_score": "NO_COST",
    "repairability_class": "A",
    "repairability_index": 4.09,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Lenovo",
+   "brand_key": "lenovo",
+   "core_id": 2875691,
+   "device_type": "TABLET",
+   "energy_class": "D",
+   "eprel_id": "2872936",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://support.lenovo.com/us/en/solutions/HT515951"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://support.lenovo.com/us/en/solutions/HT515951"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://support.lenovo.com/us/en/solutions/HT515951"
+    }
+   },
+   "min_years_updates": 7,
+   "model": "Tab K10 Gen 3 (TB312FU)",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "A",
+   "repairability_index": 4.06,
    "spare_part_score": "PRIORITY",
    "version": 1
   },
@@ -36121,6 +36331,36 @@
    "repairability_index": 2.73,
    "spare_part_score": "PRIORITY",
    "version": 3
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "MAXCOM",
+   "brand_key": "maxcom",
+   "core_id": 2901559,
+   "device_type": "SMARTPHONE",
+   "energy_class": "C",
+   "eprel_id": "2898799",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://maxcom.pl/ms653-bill-of-materials/"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://maxcom.pl/ms653-spare-parts-and-indicative-prices/"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://maxcom.pl/ms653_service_manual/"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "MS653",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.4,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
   },
   {
    "battery_user_replaceable": false,
@@ -48214,6 +48454,36 @@
   },
   {
    "battery_user_replaceable": false,
+   "brand": "PatePhone",
+   "brand_key": "patephone",
+   "core_id": 2891543,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2888788",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://pateplaylab.com/"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://pateplaylab.com/"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://pateplaylab.com/"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "PatePhone01",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.45,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
    "brand": "PEAQ",
    "brand_key": "peaq",
    "core_id": 2737489,
@@ -52676,11 +52946,11 @@
    },
    "min_years_updates": 5,
    "model": "C6-ROW",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.3,
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.87,
    "spare_part_score": "PRIORITY",
-   "version": 4
+   "version": 5
   },
   {
    "battery_user_replaceable": false,
@@ -68160,7 +68430,7 @@
    "repairability_class": "B",
    "repairability_index": 3.55,
    "spare_part_score": "PRIORITY",
-   "version": 1
+   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -68400,6 +68670,66 @@
    "repairability_class": "B",
    "repairability_index": 3.94,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "TECLAST",
+   "brand_key": "teclast",
+   "core_id": 2922474,
+   "device_type": "TABLET",
+   "energy_class": "B",
+   "eprel_id": "2919670",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "TR001",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 3.15,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "TeddiQ",
+   "brand_key": "teddiq",
+   "core_id": 2922445,
+   "device_type": "TABLET",
+   "energy_class": "C",
+   "eprel_id": "2919641",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "K7",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "C",
+   "repairability_index": 2.86,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
    "version": 1
   },
   {
@@ -70919,6 +71249,96 @@
    "repair_info_score": "NO_COST",
    "repairability_class": "C",
    "repairability_index": 3.1,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ulefone",
+   "brand_key": "ulefone",
+   "core_id": 2912440,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2909678",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "Armor X17",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "C",
+   "repairability_index": 3.28,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ulefone",
+   "brand_key": "ulefone",
+   "core_id": 2912441,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2909679",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "Armor X17 Pro",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "C",
+   "repairability_index": 3.28,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ulefone",
+   "brand_key": "ulefone",
+   "core_id": 2912442,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2909680",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "Armor X17 Ultra",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "C",
+   "repairability_index": 3.28,
    "spare_part_score": "PRIORITY",
    "version": 1
   },
@@ -76533,6 +76953,6 @@
    "version": 2
   }
  ],
- "reported_size": 2551,
+ "reported_size": 2565,
  "source": "EPREL, https://eprel.ec.europa.eu/"
 }
