@@ -1,17 +1,17 @@
 {
  "checked": {
   "http://thomson-accessories.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "http://www.Smartcnltd.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -19,17 +19,17 @@
    "state": "ok"
   },
   "http://www.iget.eu/helpdesk": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "http://www.incartech.cn/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -37,8 +37,8 @@
    "state": "blocked"
   },
   "http://www.jckkcfug.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -46,8 +46,8 @@
    "state": "ok"
   },
   "http://www.redmagic.gg/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -55,8 +55,8 @@
    "state": "ok"
   },
   "https://WWW.HOTWAV.COM": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -64,8 +64,8 @@
    "state": "ok"
   },
   "https://acepad.de/self-repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -73,8 +73,8 @@
    "state": "ok"
   },
   "https://amazon.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -82,8 +82,8 @@
    "state": "ok"
   },
   "https://angeltechtoys.nl/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -91,8 +91,8 @@
    "state": "ok"
   },
   "https://angeltechtoys.nl/products/angeltech-kindertablet-pro-max": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -100,8 +100,8 @@
    "state": "ok"
   },
   "https://angeltechtoys.nl/products/angeltech-kindertablet-xl": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -109,17 +109,26 @@
    "state": "ok"
   },
   "https://angeltechtoys.nl/products/angeltech-kindertablet-xl-pro-ii": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
    "final_url": "https://angeltechtoys.nl/products/angeltech-kindertablet-xl-pro-ii",
    "state": "ok"
   },
+  "https://b2b.conceptum.net/el/tablet-el/2358264-tablet-conceptum-12-tk-e108gcm-smartstyle-8gb128gb-4g-5200250817488.html?search_query=tablet+&results=28": {
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
+   "error": null,
+   "fail_streak": 0,
+   "final_url": "https://b2b.conceptum.net/el/tablet-el/2358264-tablet-conceptum-12-tk-e108gcm-smartstyle-8gb128gb-4g-5200250817488.html?search_query=tablet+&results=28",
+   "state": "ok"
+  },
   "https://cdn.shopify.com/s/files/1/0690/9961/8406/files/AIR2.pdf?v=1776410143": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -127,17 +136,26 @@
    "state": "ok"
   },
   "https://cdn.shopify.com/s/files/1/0690/9961/8406/files/T5.pdf?v=1776409599": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
    "final_url": "https://cdn.shopify.com/s/files/1/0690/9961/8406/files/T5.pdf?v=1776409599",
    "state": "ok"
   },
+  "https://conceptum.gr/tablet-conceptum-11-97-tk-e108gcm-smartstyle-8gb-128gb-4g": {
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
+   "error": null,
+   "fail_streak": 0,
+   "final_url": "https://conceptum.gr/tablet-conceptum-11-97-tk-e108gcm-smartstyle-8gb-128gb-4g",
+   "state": "ok"
+  },
   "https://consumer.huawei.com/en/support/self-repair/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -145,65 +163,65 @@
    "state": "ok"
   },
   "https://danew.fr/product/dslide-1025/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-1096/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-115-128go/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-116/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-117": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/dslide-118": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://danew.fr/product/origin-1010/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
@@ -217,8 +235,8 @@
    "state": "not_found"
   },
   "https://deplay.nl": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -226,17 +244,17 @@
    "state": "ok"
   },
   "https://elkjop-nordic.webflow.io/why-and-how#sustainability": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://en.accessoires-asus.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -244,8 +262,8 @@
    "state": "ok"
   },
   "https://en.accessoires-asus.com/laptop/cm3001/cm3001dm2a/asus-cm3001dm2a-74216-122433.htm": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -253,17 +271,17 @@
    "state": "ok"
   },
   "https://es.aliexpress.com/item/1005012242416363.html?gatewayAdapt=glo2esp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 200,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 302,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://es.aliexpress.com/item/1005012242416363.html?gatewayAdapt=glo2esp",
-   "state": "ok"
+   "final_url": null,
+   "state": "blocked"
   },
   "https://eu.agmmobile.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -271,8 +289,8 @@
    "state": "ok"
   },
   "https://eu.redmagic.gg/pages/commission-regulation-eu-2023-1670": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -280,17 +298,17 @@
    "state": "ok"
   },
   "https://g.co/pixelrepair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://store.google.com/magazine/repaircenter?hl=en-US",
+   "final_url": "https://store.google.com/us/magazine/repaircenter?hl=en-US",
    "state": "ok"
   },
   "https://g.co/repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -298,17 +316,17 @@
    "state": "ok"
   },
   "https://help.boox.com/hc/en-us": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://help.redmagic.gg/hc/en-us/articles/48412949020057-Where-is-the-repair-center-for-European-regions-and-countries": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -316,8 +334,8 @@
    "state": "blocked"
   },
   "https://help.redmagic.gg/hc/en-us/articles/48413647516057-Check-the-prices-of-spare-parts-for-European-regions-and-countries": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -325,8 +343,8 @@
    "state": "blocked"
   },
   "https://help.redmagic.gg/hc/en-us/articles/48418614524825-Check-the-prices-of-spare-parts-for-European-regions-and-countries": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -334,8 +352,8 @@
    "state": "blocked"
   },
   "https://honor.gsmnet.eu": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -343,8 +361,8 @@
    "state": "ok"
   },
   "https://honor.gsmnet.eu/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -352,8 +370,8 @@
    "state": "ok"
   },
   "https://iHunt.ro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -361,8 +379,8 @@
    "state": "ok"
   },
   "https://ihunt.ro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -370,8 +388,8 @@
    "state": "ok"
   },
   "https://iotmart.advantech.com.tw/Search.aspx?skey=aim-68s-201b00": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -379,8 +397,8 @@
    "state": "ok"
   },
   "https://kb.rhinomobility.com/support/disassembly-and-repair-sop-for-c6/c6-row": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -388,8 +406,8 @@
    "state": "ok"
   },
   "https://kurioworld.com/shop": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -397,8 +415,8 @@
    "state": "ok"
   },
   "https://kurioworld.com/shop/motion/prices/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -406,8 +424,8 @@
    "state": "ok"
   },
   "https://kurioworld.com/shop/motion/repair-instructions/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -415,8 +433,8 @@
    "state": "ok"
   },
   "https://linktr.ee/CanalToys": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -424,8 +442,8 @@
    "state": "ok"
   },
   "https://linote.fr/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -433,8 +451,8 @@
    "state": "ok"
   },
   "https://maxcom.pl": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -442,8 +460,8 @@
    "state": "ok"
   },
   "https://maxcom.pl/ms652-repair-guide/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -451,8 +469,8 @@
    "state": "ok"
   },
   "https://maxcom.pl/ms652-spare-parts-list/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -460,8 +478,8 @@
    "state": "ok"
   },
   "https://maxcom.pl/ms653-bill-of-materials/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -469,8 +487,8 @@
    "state": "ok"
   },
   "https://maxcom.pl/ms653-spare-parts-and-indicative-prices/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -478,8 +496,8 @@
    "state": "ok"
   },
   "https://maxcom.pl/ms653_service_manual/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -487,8 +505,8 @@
    "state": "ok"
   },
   "https://motorola.replacebase.eu/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 202,
    "error": null,
    "fail_streak": 0,
@@ -496,8 +514,8 @@
    "state": "ok"
   },
   "https://murena.com/fr/cart": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -505,8 +523,8 @@
    "state": "ok"
   },
   "https://neow-kids.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -514,8 +532,8 @@
    "state": "ok"
   },
   "https://neow-kids.com/pages/chatbot": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -523,8 +541,8 @@
    "state": "ok"
   },
   "https://neow-kids.com/products/le-safe": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -532,8 +550,8 @@
    "state": "ok"
   },
   "https://nothing.tech/pages/support-centre": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -541,26 +559,26 @@
    "state": "ok"
   },
   "https://pateplaylab.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 202,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
    "error": null,
    "fail_streak": 0,
    "final_url": "https://pateplaylab.com/",
    "state": "ok"
   },
   "https://pcsupport.lenovo.com/us/en/solutions/ht515951-tablet-product-self-repair-guidance": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 403,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": null,
-   "state": "blocked"
+   "final_url": "https://pcsupport.lenovo.com/us/en/solutions/ht515951-tablet-product-self-repair-guidance",
+   "state": "ok"
   },
   "https://prestigio-solutions.com/product/tablet-light-psta-111": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -568,8 +586,8 @@
    "state": "ok"
   },
   "https://q00enigbkuh.feishu.cn/drive/folder/PUtofaTNIlG3I7dt1ZBcBRUWn2g?from=from_copylink": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 302,
    "error": null,
    "fail_streak": 0,
@@ -586,8 +604,8 @@
    "state": "blocked"
   },
   "https://rhinomobility.com/support": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -595,8 +613,8 @@
    "state": "ok"
   },
   "https://rhinomobility.com/support/escalate": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -604,8 +622,8 @@
    "state": "ok"
   },
   "https://service.gigaset.com/de/support/solutions/75000005907": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -613,8 +631,8 @@
    "state": "ok"
   },
   "https://service.oneplus.com/global": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -622,8 +640,8 @@
    "state": "ok"
   },
   "https://service.oneplus.com/ie/search/search-detail?id=2210110": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -631,8 +649,8 @@
    "state": "ok"
   },
   "https://shop.archos.com/fr/13-pieces-detachees": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -640,8 +658,8 @@
    "state": "ok"
   },
   "https://shop.fairphone.com/shop/cart": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -649,8 +667,8 @@
    "state": "ok"
   },
   "https://shop.fairphone.com/shop/category/spare-parts-4?category=4": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -658,8 +676,8 @@
    "state": "ok"
   },
   "https://shop.fairphone.com/spare-parts": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -667,8 +685,8 @@
    "state": "ok"
   },
   "https://spare-parts.mi.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -685,8 +703,8 @@
    "state": "not_found"
   },
   "https://store.bigme.vip/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -694,17 +712,17 @@
    "state": "ok"
   },
   "https://store.google.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://store.google.com/?hl=en-US",
+   "final_url": "https://store.google.com/us/?hl=en-US",
    "state": "ok"
   },
   "https://storesp.tcl.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -712,8 +730,8 @@
    "state": "ok"
   },
   "https://sunstech.com/es/formulario-recambios": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -721,8 +739,8 @@
    "state": "ok"
   },
   "https://sunstech.com/es/tablets/32807-tab1015?search_query=tab1015&results=1": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -730,8 +748,8 @@
    "state": "ok"
   },
   "https://support.apple.com/self-service-repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -739,8 +757,8 @@
    "state": "ok"
   },
   "https://support.getac.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -748,26 +766,26 @@
    "state": "ok"
   },
   "https://support.lenovo.com/us/en/solutions/HT515951": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 403,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": null,
-   "state": "blocked"
+   "final_url": "https://support.lenovo.com/us/en/solutions/HT515951",
+   "state": "ok"
   },
   "https://support.lenovo.com/us/en/solutions/HT517110": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 403,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": null,
-   "state": "blocked"
+   "final_url": "https://support.lenovo.com/us/en/solutions/ht515951",
+   "state": "ok"
   },
   "https://support.mudita.com/en/support/solutions/articles/77000583349-spare-parts-catalogue": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -775,8 +793,8 @@
    "state": "ok"
   },
   "https://support.mudita.com/en/support/solutions/articles/77000583351-parts-replacement-instructions": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -784,8 +802,8 @@
    "state": "ok"
   },
   "https://support.oppo.com/en/answer/?aid=2204306": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -802,8 +820,8 @@
    "state": "blocked"
   },
   "https://support.wacom.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -811,8 +829,8 @@
    "state": "blocked"
   },
   "https://telesalon.pl/firm-eng-1639151509-Realme.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -829,8 +847,8 @@
    "state": "not_found"
   },
   "https://vivospareparts.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -838,8 +856,8 @@
    "state": "ok"
   },
   "https://vivospareparts.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -847,8 +865,8 @@
    "state": "ok"
   },
   "https://viwoods.com/pages/frequently-asked-questions-about-viwoods": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -856,8 +874,8 @@
    "state": "ok"
   },
   "https://volla.online/de/resources/Documents/Ersatzteile_Volla_Phone_X23.pdf": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -865,8 +883,8 @@
    "state": "ok"
   },
   "https://volla.online/de/resources/Documents/Ersatzteile_Volla_Tablet.pdf": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -874,8 +892,8 @@
    "state": "ok"
   },
   "https://volla.online/de/resources/Documents/Reparaturanleitung_Volla_Phone_X23.pdf": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -883,8 +901,8 @@
    "state": "ok"
   },
   "https://volla.online/de/resources/Documents/Volla-Tablet-Reparaturanleitung.pdf": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -892,17 +910,17 @@
    "state": "ok"
   },
   "https://ww.mptech.eu": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.51cube.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -910,8 +928,8 @@
    "state": "ok"
   },
   "https://www.Blackview.hk": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -919,8 +937,8 @@
    "state": "ok"
   },
   "https://www.OSCAL.hk": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -946,8 +964,8 @@
    "state": "unreachable"
   },
   "https://www.advantech.com/zh-tw/support/details/manual?id=1-34M60DX": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -955,8 +973,8 @@
    "state": "ok"
   },
   "https://www.agmmobile.com/pages/product-manual-download": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -964,35 +982,35 @@
    "state": "ok"
   },
   "https://www.aiyizhuo.com/pricing": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "ConnectionRefusedError: [Errno 111] Connection refused",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.aiyizhuo.com/repair-guide": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "ConnectionRefusedError: [Errno 111] Connection refused",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.aiyizhuo.com/spare-parts": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "ConnectionRefusedError: [Errno 111] Connection refused",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.amazon.com/2025-Autel-MaxiCOM-Ultra-Lite/dp/B0DSWCB4PS?ref_=ast_sto_dp&th=1&psc=1": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1009,8 +1027,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Elite-Programming-Bi-Directional-MV105/dp/B00RD6B6MU?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1018,8 +1036,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-High-Voltage-Analysis-MaxiFlash-Programming/dp/B0BHYJZB2P?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1027,8 +1045,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-IM608-Pro-IMKPA-Programming/dp/B08PNTTMQ8?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1036,8 +1054,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Intelligent-Diagnostics-Calibration-Topology/dp/B094XRTNPK?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1045,8 +1063,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MP808K-Automotive-Diagnostic-Programming/dp/B07VJKM2HV?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1054,8 +1072,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MS909EV-Automotive-High-Voltage-Programming/dp/B094VDVT9L?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1072,8 +1090,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiCOM-MK908-Automotive-Scan/dp/B07PDG5YR9?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1081,8 +1099,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiCheck-Automotive-Diagnostic-Diagnosis/dp/B08ML7T7KZ?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1090,8 +1108,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiPRO-Bidirectional-Advanced-Diagnostic/dp/B0BGJBJGQM?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1099,8 +1117,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSYS-MS908CV-II-Programming/dp/B0D6F6JVQ1?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1117,8 +1135,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-Diagnostic-Bidirectional-Diagnose/dp/B09JG9L1QC?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1135,8 +1153,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-MS919-Intelligent-Diagnostics/dp/B09TH45RMD?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1144,8 +1162,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-Ultra-Oscilloscope-Multi-Screen/dp/B08P47HP15?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1153,17 +1171,17 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Programmer-Upgrade-Bi-Directional-Services/dp/B0B1LBNHJB?ref_=ast_sto_dp&th=1": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 503,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
    "error": null,
-   "fail_streak": 3,
-   "final_url": null,
-   "state": "http_error"
+   "fail_streak": 0,
+   "final_url": "https://www.amazon.com/Autel-Programmer-Upgrade-Bi-Directional-Services/dp/B0B1LBNHJB?ref_=ast_sto_dp&th=1",
+   "state": "ok"
   },
   "https://www.amazon.com/Autel-Scanner-MaxiCOM-MK808-Bi-Directional/dp/B098TDC7FM?ref_=ast_sto_dp&th=1": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1180,8 +1198,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Ultra-ADAS-Intelligent-Calibration/dp/B0D8VMZL46?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1189,8 +1207,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/dp/B0GX6613HN": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1198,8 +1216,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/dp/B0GX6614HN": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1207,8 +1225,8 @@
    "state": "ok"
   },
   "https://www.amazon.de/dp/B0D3DWZCYK": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1216,8 +1234,8 @@
    "state": "ok"
   },
   "https://www.amazon.de/dp/B0FMJXNLDW?ref=myi_title_dp&th=1": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1225,8 +1243,8 @@
    "state": "ok"
   },
   "https://www.amazon.de/dp/B0FVL67HHY?ref=myi_title_dp&th=1": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1234,8 +1252,8 @@
    "state": "ok"
   },
   "https://www.amazon.de/dp/B0GQTMD4XN": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1243,8 +1261,8 @@
    "state": "ok"
   },
   "https://www.amazon.it/dp/B0DJSSPZWH": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1252,8 +1270,8 @@
    "state": "ok"
   },
   "https://www.archos.com/support/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1261,8 +1279,8 @@
    "state": "ok"
   },
   "https://www.ascom.com/products-and-services/mobile-devices/smartphones/repairability-smartphones/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1270,8 +1288,8 @@
    "state": "ok"
   },
   "https://www.asus.com/laptops/for-home/chromebook/asus-chromebook-cm30-detachable-cm3001/helpdesk_service_guide?model2Name=ASUS-Chromebook-CM30-Detachable-CM3001": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1279,8 +1297,8 @@
    "state": "ok"
   },
   "https://www.auteleshop.com/service/autel-ms908s-pro-ii-vs-ms908s-ii-vs-ms906ts-vs-ms906bt-vs-ms906.html?srsltid=AfmBOorlKqFQIi_5ax6tIWziOU-ZTqUNL6h45WIFBSEDescKYnceUhmC": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1288,8 +1306,8 @@
    "state": "ok"
   },
   "https://www.blackview.hk": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1297,8 +1315,8 @@
    "state": "ok"
   },
   "https://www.blackview.hk/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1306,8 +1324,8 @@
    "state": "ok"
   },
   "https://www.bmaxit.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1315,8 +1333,8 @@
    "state": "ok"
   },
   "https://www.brevi.it/support/winflex-pro-ks": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1324,8 +1342,8 @@
    "state": "blocked"
   },
   "https://www.brondi.it/centri-assistenza-brondi": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1333,8 +1351,8 @@
    "state": "blocked"
   },
   "https://www.brondi.it/contattaci": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1342,8 +1360,8 @@
    "state": "blocked"
   },
   "https://www.carlcare.com/ng/service-manal/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1351,8 +1369,8 @@
    "state": "ok"
   },
   "https://www.carlcare.com/ng/spare-parts-price/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1360,8 +1378,8 @@
    "state": "ok"
   },
   "https://www.carlcare.com/pl/service-manal/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1369,8 +1387,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-11B&s=parts": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1378,8 +1396,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-11B&s=prices": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1387,8 +1405,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-11B&s=repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1396,8 +1414,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-12B&s=parts": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1405,8 +1423,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-12B&s=prices": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1414,8 +1432,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-12B&s=repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1423,8 +1441,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-9D&s=parts": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1432,8 +1450,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-9D&s=prices": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1441,8 +1459,8 @@
    "state": "ok"
   },
   "https://www.cartft.com/eprel_service/?m=CTFPND-9D&s=repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1450,8 +1468,8 @@
    "state": "ok"
   },
   "https://www.chuwi.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1459,8 +1477,8 @@
    "state": "ok"
   },
   "https://www.cinno.pl/#/spare/center": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1468,8 +1486,8 @@
    "state": "ok"
   },
   "https://www.crosscall.com/collections/pieces-detachees": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1477,8 +1495,8 @@
    "state": "ok"
   },
   "https://www.crosscall.com/fr_FR/pieces-detachees.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1486,8 +1504,8 @@
    "state": "ok"
   },
   "https://www.crosscall.com/fr_FR/userguides/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1495,8 +1513,8 @@
    "state": "ok"
   },
   "https://www.crosscall.com/pages/manuels-d-utilisation": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1504,8 +1522,8 @@
    "state": "ok"
   },
   "https://www.currys.co.uk/product-manuals-kotsovolos.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1513,8 +1531,8 @@
    "state": "blocked"
   },
   "https://www.currys.co.uk/services/repairs-maintenance/product-service-manuals.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1522,8 +1540,8 @@
    "state": "blocked"
   },
   "https://www.cyrus-technology.de": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1531,8 +1549,8 @@
    "state": "ok"
   },
   "https://www.doro.com/repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1540,53 +1558,53 @@
    "state": "ok"
   },
   "https://www.ebay.com/itm/267078172742": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://www.ebay.com/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fitm%2F267078172742&iid=5824e455-b2a4-46f4-9451-675b12d8e48b&iim=aMy40Mh&iia=Cni4xNTEN&iiz=sZucuMTYwpLU",
+   "final_url": "https://www.ebay.com/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fitm%2F267078172742&iid=2c2f5be2-0fa8-4add-8f48-6cf98949eb68&iim=gNC4xNf&iia=ruTUuNjWX&iiz=NkwMuMTQ3wgy",
    "state": "ok"
   },
   "https://www.ebay.com/itm/306349449793": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://www.ebay.com/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fitm%2F306349449793&iid=76becd93-92cd-414a-a12d-570a6ddbf065&iim=rMy40MS&iia=BYi4xNTHI&iiz=pRPcuMTYwQNc",
+   "final_url": "https://www.ebay.com/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fitm%2F306349449793&iid=42404dac-d0a0-4659-8c8a-937c75fc9ec4&iim=jNC4xNo&iia=gCTUuNjzf&iiz=mjeMuMTQ3zgB",
    "state": "ok"
   },
   "https://www.ebay.de/itm/XXX/298527259598": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://www.ebay.de/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.de%2Fitm%2FXXX%2F298527259598&iid=0bf25151-c5bd-46cf-9b8d-3da36a80ad3a&iim=KMy40Ma&iia=lMi4xNTZI&iiz=GblcuMTYwjVI",
+   "final_url": "https://www.ebay.de/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.de%2Fitm%2FXXX%2F298527259598&iid=5c01a533-4dcb-4818-807b-994949ac539c&iim=YNC4xNN&iia=JTTUuNjwJ&iiz=RaWMuMTQ3QPO",
    "state": "ok"
   },
   "https://www.ebay.de/itm/XXX/298581245332": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://www.ebay.de/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.de%2Fitm%2FXXX%2F298581245332&iid=4678ccb8-20d6-4c43-b723-8b02924cf7b3&iim=iMy40MA&iia=iWi4xNTYw&iiz=GPYcuMTYwyoY",
+   "final_url": "https://www.ebay.de/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.de%2Fitm%2FXXX%2F298581245332&iid=ae8935d0-8ce1-4209-b560-0f5669353715&iim=oNC4xNo&iia=rpTUuNjcZ&iiz=RKmMuMTQ3WGG",
    "state": "ok"
   },
   "https://www.ebay.de/itm/XXX/358825025942": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://www.ebay.de/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.de%2Fitm%2FXXX%2F358825025942&iid=92b8a35d-6640-42d8-abfc-6aa34ccba873&iim=UMy40MH&iia=Yki4xNTLR&iiz=lhlcuMTYwcDk",
+   "final_url": "https://www.ebay.de/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.de%2Fitm%2FXXX%2F358825025942&iid=7c0b339a-9edd-44ee-b57d-d0a17b17f3ea&iim=vNC4xNh&iia=BCTUuNjDV&iiz=xOGMuMTQ3ldG",
    "state": "ok"
   },
   "https://www.egoboo.me": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1594,8 +1612,8 @@
    "state": "ok"
   },
   "https://www.emporiamobile.com/products/ersatzteile-smart-7mini-smart-7lite-me-7": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1603,8 +1621,8 @@
    "state": "ok"
   },
   "https://www.emporiamobile.com/products/ersatzteile-smart-8-me-8": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1612,8 +1630,8 @@
    "state": "ok"
   },
   "https://www.fairphone.com/en/2023/11/03/repairing-the-fairphone-5/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1621,8 +1639,8 @@
    "state": "ok"
   },
   "https://www.fairphone.com/tutorials": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1630,8 +1648,8 @@
    "state": "blocked"
   },
   "https://www.fossibot.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1639,8 +1657,8 @@
    "state": "ok"
   },
   "https://www.fossibot.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1648,8 +1666,8 @@
    "state": "ok"
   },
   "https://www.go-europe.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1657,8 +1675,8 @@
    "state": "ok"
   },
   "https://www.hanshow.com/en/smartcart": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1666,17 +1684,17 @@
    "state": "ok"
   },
   "https://www.headwolf.net/support": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 200,
-   "error": null,
-   "fail_streak": 0,
-   "final_url": "https://www.headwolf.net/support/",
-   "state": "ok"
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": null,
+   "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+   "fail_streak": 1,
+   "final_url": null,
+   "state": "unreachable"
   },
   "https://www.hmd.com/en_int/self-repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1684,8 +1702,8 @@
    "state": "ok"
   },
   "https://www.hmdglobal.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1693,8 +1711,8 @@
    "state": "ok"
   },
   "https://www.honor.com/de/support/self-repair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1702,8 +1720,8 @@
    "state": "ok"
   },
   "https://www.hotwav.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1711,8 +1729,8 @@
    "state": "ok"
   },
   "https://www.iHunt.ro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1720,8 +1738,8 @@
    "state": "ok"
   },
   "https://www.iget.eu": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1729,8 +1747,8 @@
    "state": "ok"
   },
   "https://www.ihunt.ro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1738,17 +1756,17 @@
    "state": "ok"
   },
   "https://www.ihut.ro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.imtron.eu/oekodesign": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1756,8 +1774,8 @@
    "state": "ok"
   },
   "https://www.isafe-mobile.com/de/support": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1765,8 +1783,8 @@
    "state": "ok"
   },
   "https://www.isen.ro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1774,8 +1792,8 @@
    "state": "ok"
   },
   "https://www.isen.ro/garantia-produselor": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1783,8 +1801,8 @@
    "state": "ok"
   },
   "https://www.jcbphone.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1792,17 +1810,17 @@
    "state": "ok"
   },
   "https://www.jcbphone.com/support": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.kaidagaoke.cn": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1810,8 +1828,8 @@
    "state": "ok"
   },
   "https://www.kaufland.de/product/465269820/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1819,8 +1837,8 @@
    "state": "blocked"
   },
   "https://www.kiddoboo.me": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1828,17 +1846,17 @@
    "state": "ok"
   },
   "https://www.kotsovolos.gr/household-appliances/antallaktika-leukwn-syskeuwn": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
-   "code": 403,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
+   "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": null,
-   "state": "blocked"
+   "final_url": "https://www.kotsovolos.gr/household-appliances/antallaktika-leukwn-syskeuwn",
+   "state": "ok"
   },
   "https://www.krugermatz.com/pl/searchquery/flow+12/1/phot/5?url=flow,12": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1846,8 +1864,8 @@
    "state": "ok"
   },
   "https://www.lechpol.pl/pl/product/27059,smartfon-kruger-matz-drive-11": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1855,8 +1873,8 @@
    "state": "ok"
   },
   "https://www.lechpol.pl/pl/product/27459,smartfon-kruger-matz-flow-12-black": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1864,17 +1882,17 @@
    "state": "ok"
   },
   "https://www.lexy.hk": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.logicom-europe.com/fr/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1882,8 +1900,8 @@
    "state": "ok"
   },
   "https://www.majstra.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1891,8 +1909,8 @@
    "state": "ok"
   },
   "https://www.meanit.hr/rubrika/79/Samostalni-izvanjamstveni-popravak": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1900,17 +1918,17 @@
    "state": "blocked"
   },
   "https://www.motorola.replacebase.eu/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.mptech.eu": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1918,8 +1936,8 @@
    "state": "ok"
   },
   "https://www.mptech.eu/support": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1927,8 +1945,8 @@
    "state": "ok"
   },
   "https://www.newmajestic.com/node/16": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1936,8 +1954,8 @@
    "state": "ok"
   },
   "https://www.nexall.hk/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1945,8 +1963,8 @@
    "state": "ok"
   },
   "https://www.nubia.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1954,8 +1972,8 @@
    "state": "ok"
   },
   "https://www.nubia.com/en/products/smartphones/nubia/nubia-neo-5-5g.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1963,8 +1981,8 @@
    "state": "ok"
   },
   "https://www.obd-tech.de/lng/en/pkw/profiwerkstatt-maxisys-maxidas/autel-maxisys-ms908s3.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -1972,8 +1990,8 @@
    "state": "blocked"
   },
   "https://www.oscal.hk": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1981,8 +1999,8 @@
    "state": "ok"
   },
   "https://www.oukitel.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1990,8 +2008,8 @@
    "state": "ok"
   },
   "https://www.partmaster.co.uk/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1999,8 +2017,8 @@
    "state": "ok"
   },
   "https://www.power.no": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2008,8 +2026,8 @@
    "state": "ok"
   },
   "https://www.power.no/kundeservice/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2017,8 +2035,8 @@
    "state": "ok"
   },
   "https://www.power.no/kundeservice/reparasjon-og-service": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2026,8 +2044,8 @@
    "state": "ok"
   },
   "https://www.power.no/kundeservice/reparasjon-og-service/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2035,8 +2053,8 @@
    "state": "ok"
   },
   "https://www.realme.com/global/support/user-manuals": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2044,8 +2062,8 @@
    "state": "ok"
   },
   "https://www.replacebase.eu/genuine-motorola-parts": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 202,
    "error": null,
    "fail_streak": 0,
@@ -2053,8 +2071,8 @@
    "state": "ok"
   },
   "https://www.replacebase.eu/motorola-guide": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 202,
    "error": null,
    "fail_streak": 0,
@@ -2062,17 +2080,17 @@
    "state": "ok"
   },
   "https://www.rugone.net/pages/support-centers": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.samsung.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2080,8 +2098,8 @@
    "state": "ok"
   },
   "https://www.samsung.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2089,8 +2107,8 @@
    "state": "ok"
   },
   "https://www.samsung.com/es/support/self-repair/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2098,8 +2116,8 @@
    "state": "ok"
   },
   "https://www.samsung.com/uk/support/self-repair-and-spare-parts/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2107,8 +2125,8 @@
    "state": "ok"
   },
   "https://www.smarttabbyboo.com/service/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2116,8 +2134,8 @@
    "state": "ok"
   },
   "https://www.sonimtech.com/our-difference/esg": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2125,8 +2143,8 @@
    "state": "ok"
   },
   "https://www.sonimtech.com/our-difference/esg/repairability": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2134,17 +2152,17 @@
    "state": "ok"
   },
   "https://www.sonimtech.com/our-difference/esg/repairability/spareparts": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.sony.co.uk/electronics/support/articles/00287579": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -2152,8 +2170,8 @@
    "state": "blocked"
   },
   "https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -2161,8 +2179,8 @@
    "state": "blocked"
   },
   "https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1-vii-256gb": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -2170,8 +2188,8 @@
    "state": "blocked"
   },
   "https://www.sunmi.com/en/sunmi-care/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2179,8 +2197,8 @@
    "state": "ok"
   },
   "https://www.swissvoice.net/en/reparability/s515/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2188,8 +2206,8 @@
    "state": "ok"
   },
   "https://www.tabwee.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2206,8 +2224,8 @@
    "state": "ok"
   },
   "https://www.teclast.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2215,8 +2233,8 @@
    "state": "ok"
   },
   "https://www.temu.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2224,8 +2242,8 @@
    "state": "ok"
   },
   "https://www.temu.com/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2233,8 +2251,8 @@
    "state": "ok"
   },
   "https://www.temu.com/i--g-601100485689672.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2242,8 +2260,8 @@
    "state": "ok"
   },
   "https://www.temu.com/i--g-601100685014501.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2251,8 +2269,8 @@
    "state": "ok"
   },
   "https://www.temu.com/i--g-601100759730555.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2260,8 +2278,8 @@
    "state": "ok"
   },
   "https://www.temu.com/us-zh-Hans/Mobix-m-634418218546979.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2269,8 +2287,8 @@
    "state": "ok"
   },
   "https://www.topdigital.bg": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2278,8 +2296,8 @@
    "state": "ok"
   },
   "https://www.topicon.hk": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2287,53 +2305,53 @@
    "state": "ok"
   },
   "https://www.tracer.pl/TRABAT47820": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT47821": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT47822": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT47823": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.tracer.pl/TRABAT48006": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.ulefone.com/pages/support-centers": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2341,8 +2359,8 @@
    "state": "ok"
   },
   "https://www.vale.de": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2350,8 +2368,8 @@
    "state": "ok"
   },
   "https://www.vivo.com/eu/view/support/aboutSelfServiceRepair?code=selfServiceRepair": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2359,8 +2377,8 @@
    "state": "ok"
   },
   "https://www.viwoods-eu.com": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2368,8 +2386,8 @@
    "state": "ok"
   },
   "https://www.wortmann.de/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2377,17 +2395,17 @@
    "state": "ok"
   },
   "https://www.wuerth.de/web/de/awkg/loesungen/lagermanagement/orsy_controller.php?CampaignName=loesungen&ref=lagermanagement": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
-   "final_url": "https://www.wuerth.de/?type=&provider=crypto&kix=challenge_215525&contenturl=&rt=&powstate=true&powduration=5&powcpu=false&ep=&bs=&rs=&ct=webclient&ou=/web/de/awkg/loesungen/lagermanagement/orsy_controller.php&om=HEAD&mo=1&ml=1&chn=eb9856198c18a1152a4e",
+   "final_url": "https://www.wuerth.de/web/de/awkg/loesungen/lagermanagement/orsy_controller.php?CampaignName=loesungen&ref=lagermanagement",
    "state": "ok"
   },
   "https://www.xoro.de/service/": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2395,8 +2413,8 @@
    "state": "ok"
   },
   "https://www.xp-pen.com/statement/magic-pro-13.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2404,26 +2422,26 @@
    "state": "ok"
   },
   "https://www.xp-pen.com/statement/magicdrawing-pad-mdp1221.htm": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.xp-pen.com/statement/magicnote-pad.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.xp-pen.de/statement/magic-drawing-pad-mdp1221.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2431,8 +2449,8 @@
    "state": "ok"
   },
   "https://www.xp-pen.fr/statement/magic-drawing-pad-mdp1221.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2440,17 +2458,17 @@
    "state": "ok"
   },
   "https://www.xp-pen.fr/statement/magic-notepad.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.xp-pen.it/statement/magic-note.pad.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2458,8 +2476,8 @@
    "state": "ok"
   },
   "https://www.zoomsmart.com.cn": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2467,8 +2485,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-a57": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2476,8 +2494,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-blade-a36": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2485,8 +2503,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-blade-a56": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2494,8 +2512,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-blade-a76-5g": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2503,8 +2521,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-blade-v70": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2512,8 +2530,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-v80-max": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2521,8 +2539,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-v80-pro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2530,8 +2548,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/blade/zte-v80-vita": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2539,8 +2557,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/nubia/nubia-air-pro": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2548,8 +2566,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/nubia/nubia-focus-2-5g": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2557,8 +2575,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/nubia/nubia-neo-5-gt-5g": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2566,8 +2584,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/nubia/nubia-neo-5-gt-5g-special-edition": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2575,8 +2593,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/smartphones/nubia/nubia-z70-ultra": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2584,8 +2602,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/tablet/blade/zte-blade-x1001": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2593,8 +2611,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/tablet/blade/zte-blade-x1102n": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2602,8 +2620,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/download.html?product=/content/ztedevices-product/products/global/tablet/blade/zte-blade-x8701": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2611,8 +2629,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/service-center.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2620,8 +2638,8 @@
    "state": "ok"
   },
   "https://www.ztedevices.com/en/support/spare-parts-price.html": {
-   "checked_at": "2026-12-07",
-   "checked_ts": 1796662646,
+   "checked_at": "2026-12-14",
+   "checked_ts": 1797287470,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2629,5 +2647,5 @@
    "state": "ok"
   }
  },
- "updated_at": "2026-12-08T16:39:53Z"
+ "updated_at": "2026-12-14T22:31:10Z"
 }

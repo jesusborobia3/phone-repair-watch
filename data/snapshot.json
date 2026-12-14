@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-08T16:39:53Z",
- "raw_hits": 2565,
+ "fetched_at": "2026-12-14T22:31:10Z",
+ "raw_hits": 2554,
  "records": [
   {
    "battery_user_replaceable": false,
@@ -1230,6 +1230,66 @@
    "repairability_class": "C",
    "repairability_index": 2.81,
    "spare_part_score": "DISPLAY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "acer",
+   "brand_key": "acer",
+   "core_id": 2922127,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2919323",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.acer.com/gb-en/support/Repairability"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.acer.com/gb-en/support/Repairability"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.acer.com/gb-en/support/Repairability"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "A26013",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 3.28,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "acer",
+   "brand_key": "acer",
+   "core_id": 2927944,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2925127",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.acer.com/gb-en/support/Repairability"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.acer.com/gb-en/support/Repairability"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.acer.com/gb-en/support/Repairability"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "A26017",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.46,
+   "spare_part_score": "PRIORITY",
    "version": 1
   },
   {
@@ -2496,6 +2556,36 @@
    "battery_user_replaceable": false,
    "brand": "AGM MOBILE LIMITED",
    "brand_key": "agm",
+   "core_id": 2930629,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2927801",
+   "links": {
+    "parts": {
+     "kind": "marketplace",
+     "url": "https://www.temu.com/"
+    },
+    "prices": {
+     "kind": "marketplace",
+     "url": "https://www.temu.com/"
+    },
+    "repair": {
+     "kind": "marketplace",
+     "url": "https://www.temu.com/"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "AGM_PAD_P5",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.51,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "AGM MOBILE LIMITED",
+   "brand_key": "agm",
    "core_id": 2807052,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -3576,6 +3666,36 @@
    "battery_user_replaceable": false,
    "brand": "Anyreal",
    "brand_key": "anyreal",
+   "core_id": 2932577,
+   "device_type": "SMARTPHONE",
+   "energy_class": "D",
+   "eprel_id": "2929743",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "A18 Pro",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.39,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyreal",
+   "brand_key": "anyreal",
    "core_id": 2910776,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -3599,6 +3719,36 @@
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "C",
    "repairability_index": 3.25,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyreal",
+   "brand_key": "anyreal",
+   "core_id": 2932430,
+   "device_type": "SMARTPHONE",
+   "energy_class": "F",
+   "eprel_id": "2929819",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "F11",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 3.19,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
   },
@@ -4351,6 +4501,306 @@
    "repairability_index": 3.4,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 2
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943811,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2940989",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "G140L",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.72,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943812,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2940990",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "K6PRO",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.49,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943813,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2940992",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "K6PROL",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.49,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943815,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2940999",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "KB1001",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.44,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943832,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2941001",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "KB1016",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.44,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943833,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2941002",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "KB1028",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.44,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943814,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2940994",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "KB10L",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.44,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943831,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2941000",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "X108",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.44,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943835,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2941004",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "X6Pro",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.44,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Anyway.Go",
+   "brand_key": "anywaygo",
+   "core_id": 2943834,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2941003",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "X6ProL",
+   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "D",
+   "repairability_index": 2.44,
+   "spare_part_score": "DISPLAY_BATTERY",
+   "version": 1
   },
   {
    "battery_user_replaceable": false,
@@ -8316,36 +8766,6 @@
    "battery_user_replaceable": false,
    "brand": "Bigme",
    "brand_key": "bigme",
-   "core_id": 2570433,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2567986",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "B751C",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 2.73,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Bigme",
-   "brand_key": "bigme",
    "core_id": 2652477,
    "device_type": "TABLET",
    "energy_class": "A",
@@ -9000,6 +9420,36 @@
    "repairability_class": "C",
    "repairability_index": 3.14,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "BLACK SHARK",
+   "brand_key": "blackshark",
+   "core_id": 2941061,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2938434",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 6,
+   "model": "BSP1",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.95,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
    "version": 1
   },
   {
@@ -13986,6 +14436,36 @@
    "battery_user_replaceable": true,
    "brand": "Cepter",
    "brand_key": "cepter",
+   "core_id": 2930166,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2927349",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.power.no/kundeservice/"
+    },
+    "prices": {
+     "kind": "other",
+     "url": null
+    },
+    "repair": {
+     "kind": "other",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "Z2581",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.39,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": true,
+   "brand": "Cepter",
+   "brand_key": "cepter",
    "core_id": 2748444,
    "device_type": "SMARTPHONE",
    "energy_class": "A",
@@ -14219,6 +14699,36 @@
    "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
    "repairability_class": "C",
    "repairability_index": 2.92,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "CONCEPTUM",
+   "brand_key": "conceptum",
+   "core_id": 2928408,
+   "device_type": "TABLET",
+   "energy_class": "G",
+   "eprel_id": "2925591",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://conceptum.gr/tablet-conceptum-11-97-tk-e108gcm-smartstyle-8gb-128gb-4g"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://b2b.conceptum.net/el/tablet-el/2358264-tablet-conceptum-12-tk-e108gcm-smartstyle-8gb128gb-4g-5200250817488.html?search_query=tablet+&results=28"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://conceptum.gr/tablet-conceptum-11-97-tk-e108gcm-smartstyle-8gb-128gb-4g"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "TABLET CONCEPTUM TK-E108GCM SMARTSTYLE 8GB/128GB 4G",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.95,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
   },
@@ -15246,6 +15756,36 @@
    "battery_user_replaceable": false,
    "brand": "CUBOT",
    "brand_key": "cubot",
+   "core_id": 2941032,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2938212",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "KINGKONG 13",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.6,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "CUBOT",
+   "brand_key": "cubot",
    "core_id": 2402014,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -15750,6 +16290,36 @@
    "repairability_class": "C",
    "repairability_index": 3.65,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "CUBOT",
+   "brand_key": "cubot",
+   "core_id": 2941176,
+   "device_type": "TABLET",
+   "energy_class": "D",
+   "eprel_id": "2938341",
+   "links": {
+    "parts": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "prices": {
+     "kind": "placeholder",
+     "url": null
+    },
+    "repair": {
+     "kind": "placeholder",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "MegaPad Air",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.6,
+   "spare_part_score": "PRIORITY",
    "version": 1
   },
   {
@@ -24030,7 +24600,7 @@
    "repairability_class": "B",
    "repairability_index": 3.79,
    "spare_part_score": "PRIORITY",
-   "version": 1
+   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -24060,6 +24630,66 @@
    "repairability_class": "B",
    "repairability_index": 3.57,
    "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Guangzhou Shangke Information Technology Co., LTD.",
+   "brand_key": "guangzhoushangkeinformationtechnology",
+   "core_id": 2942037,
+   "device_type": "TABLET",
+   "energy_class": "E",
+   "eprel_id": "2939213",
+   "links": {
+    "parts": {
+     "kind": "manual",
+     "url": null
+    },
+    "prices": {
+     "kind": "manual",
+     "url": null
+    },
+    "repair": {
+     "kind": "manual",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "T60Mini",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.7,
+   "spare_part_score": "DISPLAY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "Guangzhou Shangke Information Technology Co., LTD.",
+   "brand_key": "guangzhoushangkeinformationtechnology",
+   "core_id": 2942157,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2939334",
+   "links": {
+    "parts": {
+     "kind": "manual",
+     "url": null
+    },
+    "prices": {
+     "kind": "manual",
+     "url": null
+    },
+    "repair": {
+     "kind": "manual",
+     "url": null
+    }
+   },
+   "min_years_updates": 5,
+   "model": "T70Max",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "C",
+   "repairability_index": 2.57,
+   "spare_part_score": "DISPLAY",
    "version": 1
   },
   {
@@ -24240,36 +24870,6 @@
    "repairability_class": "B",
    "repairability_index": 3.93,
    "spare_part_score": "PRIORITY",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Guangzhou Transnext lmport & Export Co., Ltd.",
-   "brand_key": "guangzhoutransnextlmportexport",
-   "core_id": 2436344,
-   "device_type": "TABLET",
-   "energy_class": "B",
-   "eprel_id": "2433904",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "P9",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 2
   },
   {
@@ -30784,36 +31384,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "iKKO Technology Co., Limited",
-   "brand_key": "ikkotechnology",
-   "core_id": 2568391,
-   "device_type": "SMARTPHONE",
-   "energy_class": "A",
-   "eprel_id": "2565933",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "MindOne-D01",
-   "repair_info_score": "NO_COST",
-   "repairability_class": "B",
-   "repairability_index": 3,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "Infinix",
    "brand_key": "infinix",
    "core_id": 2662483,
@@ -31953,96 +32523,6 @@
    "version": 2
   },
   {
-   "battery_user_replaceable": false,
-   "brand": "JENBIZZ",
-   "brand_key": "jenbizz",
-   "core_id": 2444895,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2442478",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "G13",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.54,
-   "spare_part_score": "PRIORITY",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "JENBIZZ",
-   "brand_key": "jenbizz",
-   "core_id": 2444893,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2442472",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "G9",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.54,
-   "spare_part_score": "PRIORITY",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "JENBIZZ",
-   "brand_key": "jenbizz",
-   "core_id": 2389595,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2387170",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "MB1001",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.4,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 3
-  },
-  {
    "battery_user_replaceable": true,
    "brand": "JtQtJ",
    "brand_key": "jtqtj",
@@ -32434,36 +32914,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "KODAK",
-   "brand_key": "kodak",
-   "core_id": 2450982,
-   "device_type": "TABLET",
-   "energy_class": "B",
-   "eprel_id": "2448555",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "K10",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.15,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "KOOMDIGI",
    "brand_key": "koomdigi",
    "core_id": 2737581,
@@ -32636,36 +33086,6 @@
    },
    "min_years_updates": 5,
    "model": "C108",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.44,
-   "spare_part_score": "DISPLAY_BATTERY",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "kotsren",
-   "brand_key": "kotsren",
-   "core_id": 2446891,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2444466",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "C10L",
    "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
    "repairability_class": "D",
    "repairability_index": 2.44,
@@ -33661,96 +34081,6 @@
    "repairability_index": 2.21,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "LAMZIEN",
-   "brand_key": "lamzien",
-   "core_id": 2417454,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2415025",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "P5",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "LAMZIEN",
-   "brand_key": "lamzien",
-   "core_id": 2417401,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2415024",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "R6",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "LAMZIEN",
-   "brand_key": "lamzien",
-   "core_id": 2417453,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2415023",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "R7",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -35196,6 +35526,66 @@
    "battery_user_replaceable": false,
    "brand": "LOGICOM",
    "brand_key": "logicom",
+   "core_id": 2933245,
+   "device_type": "TABLET",
+   "energy_class": "E",
+   "eprel_id": "2930425",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.logicom-europe.com/fr/"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.logicom-europe.com/fr/"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.logicom-europe.com/fr/"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "E122",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.85,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": true,
+   "brand": "LOGICOM",
+   "brand_key": "logicom",
+   "core_id": 2933229,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2930406",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.logicom-europe.com/fr/"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.logicom-europe.com/fr/"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.logicom-europe.com/fr/"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "E670",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.82,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "LOGICOM",
+   "brand_key": "logicom",
    "core_id": 2421310,
    "device_type": "TABLET",
    "energy_class": "F",
@@ -36361,36 +36751,6 @@
    "repairability_index": 3.4,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "MAXLEGEN",
-   "brand_key": "maxlegen",
-   "core_id": 2409633,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2407205",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "M14",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.48,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -41793,6 +42153,66 @@
    "version": 1
   },
   {
+   "battery_user_replaceable": true,
+   "brand": "OPPO",
+   "brand_key": "oppo",
+   "core_id": 2792440,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2789825",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://support.oppo.com/en/answer/?aid=2204306"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://support.oppo.com/en/answer/?aid=2204306"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://support.oppo.com/en/answer/?aid=2204306"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "OPD2605",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.49,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "OPPO",
+   "brand_key": "oppo",
+   "core_id": 2792441,
+   "device_type": "TABLET",
+   "energy_class": "F",
+   "eprel_id": "2789826",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://support.oppo.com/en/answer/?aid=2204306"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://support.oppo.com/en/answer/?aid=2204306"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://support.oppo.com/en/answer/?aid=2204306"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "OPD2615",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.49,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
    "battery_user_replaceable": false,
    "brand": "ORCATAB",
    "brand_key": "orcatab",
@@ -42116,6 +42536,36 @@
    },
    "min_years_updates": 6,
    "model": "FLAT 3C Mini",
+   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
+   "repairability_class": "B",
+   "repairability_index": 3.57,
+   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "OSCAL",
+   "brand_key": "oscal",
+   "core_id": 2930262,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2927445",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.Blackview.hk"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.Blackview.hk"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.Blackview.hk"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "FLAT 5C",
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "B",
    "repairability_index": 3.57,
@@ -50134,66 +50584,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "Qubo",
-   "brand_key": "qubo",
-   "core_id": 2470422,
-   "device_type": "SMARTPHONE",
-   "energy_class": "A",
-   "eprel_id": "2467969",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "NEONW_4G",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.57,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 3
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Qubo",
-   "brand_key": "qubo",
-   "core_id": 2464922,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2462495",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "TKIDS-100",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.36,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "Raemond",
    "brand_key": "raemond",
    "core_id": 2444901,
@@ -51966,36 +52356,6 @@
    "battery_user_replaceable": false,
    "brand": "RebotAi",
    "brand_key": "rebotai",
-   "core_id": 2433071,
-   "device_type": "TABLET",
-   "energy_class": "F",
-   "eprel_id": "2430669",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "A11",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.28,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "RebotAi",
-   "brand_key": "rebotai",
    "core_id": 2894641,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -52266,36 +52626,6 @@
    "battery_user_replaceable": false,
    "brand": "RebotAi",
    "brand_key": "rebotai",
-   "core_id": 2455647,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2453216",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "EC873/A9",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.4,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "RebotAi",
-   "brand_key": "rebotai",
    "core_id": 2549473,
    "device_type": "TABLET",
    "energy_class": "B",
@@ -52503,66 +52833,6 @@
    "version": 1
   },
   {
-   "battery_user_replaceable": false,
-   "brand": "REDMI",
-   "brand_key": "redmi",
-   "core_id": 2473194,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2470759",
-   "links": {
-    "parts": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    },
-    "prices": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    },
-    "repair": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    }
-   },
-   "min_years_updates": 5,
-   "model": "25080RABDG",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 2.63,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": true,
-   "brand": "REDMI",
-   "brand_key": "redmi",
-   "core_id": 2478517,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2476088",
-   "links": {
-    "parts": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    },
-    "prices": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    },
-    "repair": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    }
-   },
-   "min_years_updates": 5,
-   "model": "25098RA98G",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 2.63,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 1
-  },
-  {
    "battery_user_replaceable": true,
    "brand": "REDMI",
    "brand_key": "redmi",
@@ -52616,36 +52886,6 @@
    },
    "min_years_updates": 5,
    "model": "2510DRA23E",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 2.63,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Redmi",
-   "brand_key": "redmi",
-   "core_id": 2473190,
-   "device_type": "SMARTPHONE",
-   "energy_class": "B",
-   "eprel_id": "2470751",
-   "links": {
-    "parts": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    },
-    "prices": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    },
-    "repair": {
-     "kind": "url",
-     "url": "https://spare-parts.mi.com"
-    }
-   },
-   "min_years_updates": 5,
-   "model": "2510ERA8BG",
    "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
    "repairability_class": "C",
    "repairability_index": 2.63,
@@ -55354,66 +55594,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "Shenzhen Aimson Technology Co.,Ltd",
-   "brand_key": "shenzhenaimsontechnology",
-   "core_id": 2435199,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2432769",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "P5",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen Aimson Technology Co.,Ltd",
-   "brand_key": "shenzhenaimsontechnology",
-   "core_id": 2435198,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2432766",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "R6",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "Shenzhen Aiyizhuo Information Technology Co., Ltd.",
    "brand_key": "shenzhenaiyizhuoinformationtechnology",
    "core_id": 2818476,
@@ -57181,36 +57361,6 @@
    "repairability_index": 2.44,
    "spare_part_score": "DISPLAY_BATTERY",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen DEALWIN Technology Co.Ltd",
-   "brand_key": "shenzhendealwintechnology",
-   "core_id": 2435200,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2432770",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "R7",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -62764,36 +62914,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "Shenzhen Xindali Technology Co.,Ltd",
-   "brand_key": "shenzhenxindalitechnology",
-   "core_id": 2406892,
-   "device_type": "SMARTPHONE",
-   "energy_class": "E",
-   "eprel_id": "2404479",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "S22U",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.24,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "Shenzhen Xindali Technology Co., LTD",
    "brand_key": "shenzhenxindalitechnology",
    "core_id": 2375301,
@@ -62881,66 +63001,6 @@
    "repairability_index": 3.66,
    "spare_part_score": "PRIORITY",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen xinjihui e-commerce Co., LTd",
-   "brand_key": "shenzhenxinjihuiecommerce",
-   "core_id": 2437542,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2435115",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "PRO12 MAX",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.4,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen Xin times chain technology Co.,LTD",
-   "brand_key": "shenzhenxintimeschaintechnology",
-   "core_id": 2449166,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2446743",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "A6",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -63060,6 +63120,66 @@
    "repairability_class": "C",
    "repairability_index": 3.14,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "SHENZHEN YIHENG INTELLIGENT CO., LTD",
+   "brand_key": "shenzhenyihengintelligent",
+   "core_id": 2931335,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2928511",
+   "links": {
+    "parts": {
+     "kind": "manual",
+     "url": null
+    },
+    "prices": {
+     "kind": "manual",
+     "url": null
+    },
+    "repair": {
+     "kind": "manual",
+     "url": null
+    }
+   },
+   "min_years_updates": 7,
+   "model": "POWER 1",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.64,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "SHENZHEN YIHENG INTELLIGENT CO., LTD",
+   "brand_key": "shenzhenyihengintelligent",
+   "core_id": 2931350,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2928529",
+   "links": {
+    "parts": {
+     "kind": "manual",
+     "url": null
+    },
+    "prices": {
+     "kind": "manual",
+     "url": null
+    },
+    "repair": {
+     "kind": "manual",
+     "url": null
+    }
+   },
+   "min_years_updates": 7,
+   "model": "POWER 1 Max",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.64,
+   "spare_part_score": "PRIORITY",
    "version": 1
   },
   {
@@ -64771,36 +64891,6 @@
    "repairability_index": 2.9,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Shenzhen Zuomeng Technology Co., Ltd.",
-   "brand_key": "shenzhenzuomengtechnology",
-   "core_id": 2403135,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2400704",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "Pad 7s pro",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 2.75,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER",
-   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -67594,66 +67684,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "TAKINURU",
-   "brand_key": "takinuru",
-   "core_id": 2472955,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2470705",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "E100",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.36,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2.001
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "TAKINURU",
-   "brand_key": "takinuru",
-   "core_id": 2472954,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2470704",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "E200",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.36,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "TCL",
    "brand_key": "tcl",
    "core_id": 2381402,
@@ -69574,96 +69604,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "TPV Audio and Visual Technology (Shenzhen) Co., Ltd.",
-   "brand_key": "tpvaudioandvisualtechnologyshenzhen",
-   "core_id": 2568363,
-   "device_type": "TABLET",
-   "energy_class": "E",
-   "eprel_id": "2565943",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "Philips T7305",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.5,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "TPV Audio and Visual Technology (Shenzhen) Co., Ltd.",
-   "brand_key": "tpvaudioandvisualtechnologyshenzhen",
-   "core_id": 2568364,
-   "device_type": "TABLET",
-   "energy_class": "E",
-   "eprel_id": "2565947",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "Philips T7305L",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.5,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "TPV Audio and Visual Technology (Shenzhen) Co., Ltd.",
-   "brand_key": "tpvaudioandvisualtechnologyshenzhen",
-   "core_id": 2568365,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2565948",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 7,
-   "model": "Philips T7310",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.5,
-   "spare_part_score": "PRIORITY",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "TRACER",
    "brand_key": "tracer",
    "core_id": 2603319,
@@ -71046,6 +70986,66 @@
    "battery_user_replaceable": false,
    "brand": "ulefone",
    "brand_key": "ulefone",
+   "core_id": 2912438,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2909676",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "Armor 36 Pro",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.68,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ulefone",
+   "brand_key": "ulefone",
+   "core_id": 2912437,
+   "device_type": "SMARTPHONE",
+   "energy_class": "B",
+   "eprel_id": "2909675",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.ulefone.com/pages/support-centers"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "Armor 36 Ultra",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "B",
+   "repairability_index": 3.68,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
+   "battery_user_replaceable": false,
+   "brand": "ulefone",
+   "brand_key": "ulefone",
    "core_id": 2396769,
    "device_type": "SMARTPHONE",
    "energy_class": "B",
@@ -71553,7 +71553,7 @@
    "version": 1
   },
   {
-   "battery_user_replaceable": false,
+   "battery_user_replaceable": true,
    "brand": "ulefone",
    "brand_key": "ulefone",
    "core_id": 2692562,
@@ -71580,10 +71580,10 @@
    "repairability_class": "A",
    "repairability_index": 4.03,
    "spare_part_score": "PRIORITY",
-   "version": 2
+   "version": 3
   },
   {
-   "battery_user_replaceable": false,
+   "battery_user_replaceable": true,
    "brand": "ulefone",
    "brand_key": "ulefone",
    "core_id": 2752888,
@@ -71610,7 +71610,7 @@
    "repairability_class": "B",
    "repairability_index": 3.7,
    "spare_part_score": "PRIORITY",
-   "version": 1
+   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -71973,7 +71973,7 @@
    "version": 2
   },
   {
-   "battery_user_replaceable": false,
+   "battery_user_replaceable": true,
    "brand": "ulefone",
    "brand_key": "ulefone",
    "core_id": 2438842,
@@ -72000,7 +72000,7 @@
    "repairability_class": "B",
    "repairability_index": 3.42,
    "spare_part_score": "PRIORITY",
-   "version": 2
+   "version": 3
   },
   {
    "battery_user_replaceable": false,
@@ -72664,66 +72664,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "urain",
-   "brand_key": "urain",
-   "core_id": 2433984,
-   "device_type": "TABLET",
-   "energy_class": "B",
-   "eprel_id": "2431555",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "KT802",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.15,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "urain",
-   "brand_key": "urain",
-   "core_id": 2433971,
-   "device_type": "TABLET",
-   "energy_class": "B",
-   "eprel_id": "2431551",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "QZ1095W",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.15,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "UXD",
    "brand_key": "uxd",
    "core_id": 2396992,
@@ -72751,36 +72691,6 @@
    "repairability_index": 3.46,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "UXD",
-   "brand_key": "uxd",
-   "core_id": 2438699,
-   "device_type": "TABLET",
-   "energy_class": "D",
-   "eprel_id": "2436269",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "A6",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.45,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -73471,36 +73381,6 @@
    "repairability_index": 3.37,
    "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Vekoy",
-   "brand_key": "vekoy",
-   "core_id": 2444906,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2442485",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "G13",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.54,
-   "spare_part_score": "PRIORITY",
-   "version": 2
   },
   {
    "battery_user_replaceable": false,
@@ -74223,6 +74103,36 @@
    "version": 1
   },
   {
+   "battery_user_replaceable": false,
+   "brand": "vivo",
+   "brand_key": "vivo",
+   "core_id": 2796402,
+   "device_type": "SMARTPHONE",
+   "energy_class": "A",
+   "eprel_id": "2793745",
+   "links": {
+    "parts": {
+     "kind": "url",
+     "url": "https://vivospareparts.com/"
+    },
+    "prices": {
+     "kind": "url",
+     "url": "https://vivospareparts.com/"
+    },
+    "repair": {
+     "kind": "url",
+     "url": "https://www.vivo.com/eu/view/support/aboutSelfServiceRepair?code=selfServiceRepair"
+    }
+   },
+   "min_years_updates": 5,
+   "model": "V2624",
+   "repair_info_score": "NO_COST",
+   "repairability_class": "C",
+   "repairability_index": 3.01,
+   "spare_part_score": "PRIORITY",
+   "version": 1
+  },
+  {
    "battery_user_replaceable": true,
    "brand": "vivo",
    "brand_key": "vivo",
@@ -74434,156 +74344,6 @@
   },
   {
    "battery_user_replaceable": false,
-   "brand": "Wainyok",
-   "brand_key": "wainyok",
-   "core_id": 2422386,
-   "device_type": "TABLET",
-   "energy_class": "C",
-   "eprel_id": "2419961",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "K7",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.5,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Wainyok",
-   "brand_key": "wainyok",
-   "core_id": 2422406,
-   "device_type": "TABLET",
-   "energy_class": "B",
-   "eprel_id": "2420008",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "K8",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.5,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Wainyok",
-   "brand_key": "wainyok",
-   "core_id": 2422469,
-   "device_type": "TABLET",
-   "energy_class": "C",
-   "eprel_id": "2420039",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "P10S",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.5,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Wainyok",
-   "brand_key": "wainyok",
-   "core_id": 2475700,
-   "device_type": "TABLET",
-   "energy_class": "C",
-   "eprel_id": "2473262",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "P10U",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.35,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Wainyok",
-   "brand_key": "wainyok",
-   "core_id": 2422465,
-   "device_type": "TABLET",
-   "energy_class": "C",
-   "eprel_id": "2420051",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "P10X",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "B",
-   "repairability_index": 3.5,
-   "spare_part_score": "PRIORITY",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
    "brand": "WEKYMES",
    "brand_key": "wekymes",
    "core_id": 2396948,
@@ -74670,36 +74430,6 @@
    "repairability_class": "D",
    "repairability_index": 2.44,
    "spare_part_score": "DISPLAY_BATTERY",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "Whitedeer",
-   "brand_key": "whitedeer",
-   "core_id": 2444918,
-   "device_type": "TABLET",
-   "energy_class": "G",
-   "eprel_id": "2442484",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "G13",
-   "repair_info_score": "REASONABLE_FEE_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "D",
-   "repairability_index": 2.54,
-   "spare_part_score": "PRIORITY",
    "version": 2
   },
   {
@@ -76891,68 +76621,8 @@
    "repairability_index": 2.75,
    "spare_part_score": "PRIORITY",
    "version": 1
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "zuleisy",
-   "brand_key": "zuleisy",
-   "core_id": 2420401,
-   "device_type": "TABLET",
-   "energy_class": "E",
-   "eprel_id": "2417995",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "E10A",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.26,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
-  },
-  {
-   "battery_user_replaceable": false,
-   "brand": "zuleisy",
-   "brand_key": "zuleisy",
-   "core_id": 2420419,
-   "device_type": "TABLET",
-   "energy_class": "E",
-   "eprel_id": "2417986",
-   "links": {
-    "parts": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "prices": {
-     "kind": "placeholder",
-     "url": null
-    },
-    "repair": {
-     "kind": "placeholder",
-     "url": null
-    }
-   },
-   "min_years_updates": 5,
-   "model": "E8A",
-   "repair_info_score": "NO_COST_PROFESSIONAL_REPAIRERS",
-   "repairability_class": "C",
-   "repairability_index": 3.26,
-   "spare_part_score": "DISPLAY_BATTERY_BACK_COVER_CAMERAS",
-   "version": 2
   }
  ],
- "reported_size": 2565,
+ "reported_size": 2554,
  "source": "EPREL, https://eprel.ec.europa.eu/"
 }
