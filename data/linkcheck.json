@@ -811,13 +811,13 @@
    "state": "ok"
   },
   "https://support.spc.es": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
-   "code": null,
-   "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 1,
+   "checked_at": "2026-12-21",
+   "checked_ts": 1797857771,
+   "code": 403,
+   "error": null,
+   "fail_streak": 0,
    "final_url": null,
-   "state": "unreachable"
+   "state": "blocked"
   },
   "https://support.wacom.com/": {
    "checked_at": "2026-12-14",
@@ -1018,13 +1018,13 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Bi-Directional-Technicians-Intelligent-Diagnostics/dp/B08P3CX6MY?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
-   "code": 503,
+   "checked_at": "2026-12-21",
+   "checked_ts": 1797857771,
+   "code": 200,
    "error": null,
-   "fail_streak": 1,
-   "final_url": null,
-   "state": "http_error"
+   "fail_streak": 0,
+   "final_url": "https://www.amazon.com/Autel-Bi-Directional-Technicians-Intelligent-Diagnostics/dp/B08P3CX6MY?ref_=ast_sto_dp",
+   "state": "ok"
   },
   "https://www.amazon.com/Autel-Elite-Programming-Bi-Directional-MV105/dp/B00RD6B6MU?ref_=ast_sto_dp": {
    "checked_at": "2026-12-14",
@@ -1081,13 +1081,13 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiCOM-MK808-Diagnostic-Diagnosis/dp/B0744B55QV?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
-   "code": 503,
+   "checked_at": "2026-12-21",
+   "checked_ts": 1797857771,
+   "code": 200,
    "error": null,
-   "fail_streak": 1,
-   "final_url": null,
-   "state": "http_error"
+   "fail_streak": 0,
+   "final_url": "https://www.amazon.com/Autel-MaxiCOM-MK808-Diagnostic-Diagnosis/dp/B0744B55QV?ref_=ast_sto_dp",
+   "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiCOM-MK908-Automotive-Scan/dp/B07PDG5YR9?ref_=ast_sto_dp": {
    "checked_at": "2026-12-14",
@@ -1144,13 +1144,13 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-MS908CV-Diagnostic-Bi-Directional/dp/B09FLP47CD?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
-   "code": 503,
+   "checked_at": "2026-12-21",
+   "checked_ts": 1797857771,
+   "code": 200,
    "error": null,
-   "fail_streak": 1,
-   "final_url": null,
-   "state": "http_error"
+   "fail_streak": 0,
+   "final_url": "https://www.amazon.com/Autel-MaxiSys-MS908CV-Diagnostic-Bi-Directional/dp/B09FLP47CD?ref_=ast_sto_dp",
+   "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-MS919-Intelligent-Diagnostics/dp/B09TH45RMD?ref_=ast_sto_dp": {
    "checked_at": "2026-12-14",
@@ -1189,13 +1189,13 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Scanner-Maxicom-MK908-II/dp/B07MV26KVM?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
-   "code": 503,
+   "checked_at": "2026-12-21",
+   "checked_ts": 1797857771,
+   "code": 200,
    "error": null,
-   "fail_streak": 1,
-   "final_url": null,
-   "state": "http_error"
+   "fail_streak": 0,
+   "final_url": "https://www.amazon.com/Autel-Scanner-Maxicom-MK908-II/dp/B07MV26KVM?ref_=ast_sto_dp",
+   "state": "ok"
   },
   "https://www.amazon.com/Autel-Ultra-ADAS-Intelligent-Calibration/dp/B0D8VMZL46?ref_=ast_sto_dp": {
    "checked_at": "2026-12-14",
@@ -1467,6 +1467,15 @@
    "final_url": "https://www.cartft.com/eprel_service/?m=CTFPND-9D&s=repair",
    "state": "ok"
   },
+  "https://www.cdiscount.com/mpv-422455-umw-tech-hub.html": {
+   "checked_at": "2026-12-21",
+   "checked_ts": 1797857771,
+   "code": 200,
+   "error": null,
+   "fail_streak": 0,
+   "final_url": "https://www.cdiscount.com/mpv-422455-umw-tech-hub.html",
+   "state": "ok"
+  },
   "https://www.chuwi.com": {
    "checked_at": "2026-12-14",
    "checked_ts": 1797287470,
@@ -1735,6 +1744,15 @@
    "error": null,
    "fail_streak": 0,
    "final_url": "https://www.ihunt.ro/oferta",
+   "state": "ok"
+  },
+  "https://www.iagona.com": {
+   "checked_at": "2026-12-21",
+   "checked_ts": 1797857771,
+   "code": 200,
+   "error": null,
+   "fail_streak": 0,
+   "final_url": "https://www.iagona.com",
    "state": "ok"
   },
   "https://www.iget.eu": {
@@ -2647,5 +2665,5 @@
    "state": "ok"
   }
  },
- "updated_at": "2026-12-16T01:08:40Z"
+ "updated_at": "2026-12-21T12:56:11Z"
 }
