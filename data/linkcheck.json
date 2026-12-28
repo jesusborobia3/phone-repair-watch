@@ -226,11 +226,11 @@
    "state": "not_found"
   },
   "https://danew.fr/produit/dslide-117_v2/": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
@@ -388,13 +388,13 @@
    "state": "blocked"
   },
   "https://iotmart.advantech.com.tw/Search.aspx?skey=aim-68s-201b00": {
-   "checked_at": "2026-12-22",
-   "checked_ts": 1797943179,
-   "code": 522,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
+   "code": 404,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
-   "state": "http_error"
+   "state": "not_found"
   },
   "https://kb.rhinomobility.com/support/disassembly-and-repair-sop-for-c6/c6-row": {
    "checked_at": "2026-12-22",
@@ -594,9 +594,18 @@
    "final_url": null,
    "state": "blocked"
   },
+  "https://repair.onspc.com/": {
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
+   "code": 403,
+   "error": null,
+   "fail_streak": 0,
+   "final_url": null,
+   "state": "blocked"
+  },
   "https://repair.spc.es/": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 403,
    "error": null,
    "fail_streak": 0,
@@ -694,11 +703,11 @@
    "state": "ok"
   },
   "https://spareparts.denver.eu/home": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
@@ -811,13 +820,13 @@
    "state": "ok"
   },
   "https://support.spc.es": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797857771,
-   "code": 403,
-   "error": null,
-   "fail_streak": 0,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
+   "code": null,
+   "error": "gaierror: [Errno -2] Name or service not known",
+   "fail_streak": 1,
    "final_url": null,
-   "state": "blocked"
+   "state": "unreachable"
   },
   "https://support.wacom.com/": {
    "checked_at": "2026-12-22",
@@ -838,11 +847,11 @@
    "state": "ok"
   },
   "https://tinyplay.nl/products/tinyplay-kindertablet-maxi-v2": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 404,
    "error": null,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "not_found"
   },
@@ -946,8 +955,8 @@
    "state": "ok"
   },
   "https://www.acer.com": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -955,8 +964,8 @@
    "state": "ok"
   },
   "https://www.acer.com/gb-en/support/Repairability": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1018,13 +1027,13 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Bi-Directional-Technicians-Intelligent-Diagnostics/dp/B08P3CX6MY?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797857771,
-   "code": 200,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
+   "code": 503,
    "error": null,
-   "fail_streak": 0,
-   "final_url": "https://www.amazon.com/Autel-Bi-Directional-Technicians-Intelligent-Diagnostics/dp/B08P3CX6MY?ref_=ast_sto_dp",
-   "state": "ok"
+   "fail_streak": 1,
+   "final_url": null,
+   "state": "http_error"
   },
   "https://www.amazon.com/Autel-Elite-Programming-Bi-Directional-MV105/dp/B00RD6B6MU?ref_=ast_sto_dp": {
    "checked_at": "2026-12-22",
@@ -1081,13 +1090,13 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiCOM-MK808-Diagnostic-Diagnosis/dp/B0744B55QV?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797857771,
-   "code": 200,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
+   "code": 503,
    "error": null,
-   "fail_streak": 0,
-   "final_url": "https://www.amazon.com/Autel-MaxiCOM-MK808-Diagnostic-Diagnosis/dp/B0744B55QV?ref_=ast_sto_dp",
-   "state": "ok"
+   "fail_streak": 1,
+   "final_url": null,
+   "state": "http_error"
   },
   "https://www.amazon.com/Autel-MaxiCOM-MK908-Automotive-Scan/dp/B07PDG5YR9?ref_=ast_sto_dp": {
    "checked_at": "2026-12-22",
@@ -1126,13 +1135,13 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-Bidirectional-Diagnostics-MX906MAX/dp/B0DRG4YXXJ?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
-   "code": 200,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
+   "code": 503,
    "error": null,
-   "fail_streak": 0,
-   "final_url": "https://www.amazon.com/Autel-MaxiSys-Bidirectional-Diagnostics-MX906MAX/dp/B0DRG4YXXJ?ref_=ast_sto_dp",
-   "state": "ok"
+   "fail_streak": 1,
+   "final_url": null,
+   "state": "http_error"
   },
   "https://www.amazon.com/Autel-MaxiSys-Diagnostic-Bidirectional-Diagnose/dp/B09JG9L1QC?ref_=ast_sto_dp": {
    "checked_at": "2026-12-22",
@@ -1144,8 +1153,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-MaxiSys-MS908CV-Diagnostic-Bi-Directional/dp/B09FLP47CD?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797857771,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1189,8 +1198,8 @@
    "state": "ok"
   },
   "https://www.amazon.com/Autel-Scanner-Maxicom-MK908-II/dp/B07MV26KVM?ref_=ast_sto_dp": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797857771,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1468,8 +1477,8 @@
    "state": "ok"
   },
   "https://www.cdiscount.com/mpv-422455-umw-tech-hub.html": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797857771,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -1693,13 +1702,13 @@
    "state": "ok"
   },
   "https://www.headwolf.net/support": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
-   "code": null,
-   "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-   "fail_streak": 2,
-   "final_url": null,
-   "state": "unreachable"
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
+   "code": 200,
+   "error": null,
+   "fail_streak": 0,
+   "final_url": "https://www.headwolf.net/support/",
+   "state": "ok"
   },
   "https://www.hmd.com/en_int/self-repair": {
    "checked_at": "2026-12-22",
@@ -1747,8 +1756,8 @@
    "state": "blocked"
   },
   "https://www.iagona.com": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797857771,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2233,8 +2242,8 @@
    "state": "ok"
   },
   "https://www.tcl.com/mobile-support": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797383320,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798467149,
    "code": 200,
    "error": null,
    "fail_streak": 0,
@@ -2665,5 +2674,5 @@
    "state": "ok"
   }
  },
- "updated_at": "2026-12-22T12:39:39Z"
+ "updated_at": "2026-12-28T14:12:29Z"
 }
