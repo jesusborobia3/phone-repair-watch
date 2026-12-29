@@ -32,6 +32,8 @@ See `ISSUES.md` for starter tasks: tumble dryers, translations, CSV export, bran
 
 `site/index.html` (smartphones) and `site/tablets.html` rank brands by the share of models with a URL in all three fields, then by average repairability index. Brands with fewer than 3 models are listed apart. Each brand has a page with its models, linked to the official EPREL sheet. `site/data/brands.json` has the same numbers. Plain HTML, readable without JavaScript; `sort.js` only adds column sorting.
 
+Both rankings link to `site/data/brands.csv`. Each row covers one brand and device type. The `link_url_pct` and `link_kinds` cells contain JSON, and a blank `avg_index` means no model had a numeric index.
+
 ## Link check
 
 `prw/checklinks.py` requests each distinct URL once (HEAD, then GET), two seconds apart per site, and caches the result for a week. States: `ok` (2xx), `not_found` (404/410), `blocked` (401/403/429 or a redirect loop: the site refuses robots, so it is not verifiable), `http_error` and `unreachable` (DNS, TLS, timeout). A failure is only counted as broken after two checks at least 20 hours apart.

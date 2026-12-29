@@ -1,3 +1,4 @@
+import csv
 import json
 import os
 import tempfile
@@ -55,6 +56,30 @@ class AggregateTest(unittest.TestCase):
 
 
 class BuildTest(unittest.TestCase):
+    def test_csv_matches_brand_rankings(self):
+        recs = [rec('Móvil, "One"', ("url",) * 3),
+                rec("Acme", ("placeholder",) * 3, idx=None, dtype="TABLET", eid="2")]
+        with tempfile.TemporaryDirectory() as d:
+            snap = os.path.join(d, "s.json")
+            with open(snap, "w") as f:
+                json.dump({"fetched_at": "2026-11-27T00:00:00Z", "source": "EPREL", "records": recs}, f)
+            out = os.path.join(d, "site")
+            build(snap, out)
+            for page in ("index.html", "tablets.html"):
+                self.assertIn('href="data/brands.csv"', _read(os.path.join(out, page)))
+            data = json.loads(_read(os.path.join(out, "data", "brands.json")))
+            with open(os.path.join(out, "data", "brands.csv"), encoding="utf-8", newline="") as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual([r["device_type"] for r in rows], ["SMARTPHONE", "TABLET"])
+            for row in rows:
+                brand = data["device_types"][row.pop("device_type")]["brands"][0]
+                self.assertEqual(row.keys(), brand.keys())
+                for key, value in brand.items():
+                    if isinstance(value, dict):
+                        self.assertEqual(json.loads(row[key]), value)
+                    else:
+                        self.assertEqual(row[key], "" if value is None else str(value))
+
     def test_build_site_and_escaping(self):
         recs = [rec("Evil<script>", ("url",) * 3, model='<img src=x onerror=1>'),
                 rec("Acme", ("placeholder",) * 3, dtype="TABLET", eid="2")]

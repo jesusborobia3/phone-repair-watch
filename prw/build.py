@@ -5,6 +5,7 @@
 Sin dependencias. El contenido va en HTML (se lee sin JavaScript); sort.js solo
 añade la ordenación de tablas.
 """
+import csv
 import json
 import os
 import shutil
@@ -112,6 +113,7 @@ spare-part prices, repair instructions and spare-part availability. This table s
 <p class="stats"><b>{t["models"]}</b> models from <b>{t["brands"]}</b> brands ·
 <b>{t["all_three_pct"]}%</b> give a URL in all three fields · <b>{t["none_pct"]}%</b> give none · snapshot {e(fetched_at[:10])}</p>
 {check_line}
+<p><a href="data/brands.csv" download>Download smartphone and tablet rankings (CSV)</a></p>
 {trend}
 <h2>Brands with {MIN_MODELS_RANKED} or more models</h2>
 {brand_table(ranked, checked=ck, deltas=deltas)}
@@ -198,6 +200,20 @@ def load_checks(path):
     return c.get("checked") or None, c.get("updated_at")
 
 
+def write_brands_csv(path, device_types):
+    rows = [dict(device_type=dtype, **brand) for dtype, group in device_types.items()
+            for brand in group["brands"]]
+    fields = list(rows[0]) if rows else ["device_type", "brand_key", "brand", "models", "avg_index",
+                                         "link_url_pct", "link_kinds", "all_three_pct", "none_pct",
+                                         "battery_user_pct", "ranked"]
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({k: json.dumps(v, ensure_ascii=False) if isinstance(v, dict) else v
+                             for k, v in row.items()})
+
+
 def build(snapshot_path, out_dir, checks_path=None, history_dir=None):
     with open(snapshot_path, encoding="utf-8") as f:
         snap = json.load(f)
@@ -225,6 +241,7 @@ def build(snapshot_path, out_dir, checks_path=None, history_dir=None):
         f.write(page("Method", ABOUT))
     with open(os.path.join(out_dir, "data", "brands.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    write_brands_csv(os.path.join(out_dir, "data", "brands.csv"), data["device_types"])
     if history:
         with open(os.path.join(out_dir, "data", "history.json"), "w", encoding="utf-8") as f:
             json.dump(history, f, ensure_ascii=False, separators=(",", ":"))
